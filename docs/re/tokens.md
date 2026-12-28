@@ -32,7 +32,10 @@ border and inside the 159 columns the game clears; ink in the 160th stays on the
 U+A000-A05F are the ASCII glyphs at 68 percent width, appended to the font. `english.fitted` and `english.tokenise`
 use them for record names, descriptions and message-table lines that are too wide for the tightest window they are
 shown in. Event text (Shift-JIS) can't use them. U+A060-A0BF are a second set at 58 percent, which `fitted` takes only
-when the first is still too wide (so far one label: "Weapon" in the 40 px gear list).
+when the first is still too wide ("Weapon" in the 40 px gear list, three monster names in the mimicry title).
+
+The advance of ’ (the mark on the fake crests) is 7 px, not 16: its ink is 5 px wide, and the full cell left a gap
+before the period or quote behind it. One byte of the glyph's header, in `english.with_condensed`.
 
 ## Positions changed in the code
 `strtokens.SINGLE` lists single instructions with a new x: the element names of the item catalog and the monster's name

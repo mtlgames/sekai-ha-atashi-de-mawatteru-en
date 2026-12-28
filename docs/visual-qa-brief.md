@@ -60,7 +60,13 @@ Standing non-bugs, `ok`:
 - scrolling credits cut at the edge of a tile: the next tile starts at once beside it, so two names seem to run together;
 - "MAG" on the battle icon (the original's own English lettering), "Mister" and "Arms Shop Mister" (what Elise calls him),
   "Training Hall" (a room, not the training grounds), "the haunted house" (Elise's words for the mansion);
-- a quote or bracket that opens on the tile before (`_p1`) and closes on this one;
+- a quote or bracket that opens on the tile before (`_p1`) and closes on this one; a sentence that stops at the end of
+  a sheet's last tile (the next sheet goes on with it);
+- a header that starts over the edge of Elise's portrait ("Elise's Gear", "I hate this area!"), and the cursor's tip
+  touching "Weapon": the original's layout, and the text is on top;
+- `tips`: the loading bubble held over the field, so its portrait stands on the field's button help;
+- a battle window without its text in the one frame after it opens (`battle_status`, `battle_starts`);
+- `Crest’` with the mark: the fake crests; the mark is the joke;
 - "A scoop named Scoop" (a joke), "Left" for a count still needed, and "Hm..." beside Elise on the page of a find;
 - a quest giver's name printed across the portrait, and HP/MP/PP labels over a portrait: the original's layout;
 - two screens in one tile's fade: a list closing while a menu opens;

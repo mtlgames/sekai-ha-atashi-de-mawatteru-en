@@ -32,7 +32,7 @@ Names of monsters, items, gear, spells, attacks, dishes, quests, places and Pout
 | アンジェラ | Elise | | the heroine, 15, a noble's daughter | Angela, Angella, Alice |
 | ピンク | Pinky | | her mimic slime sidekick | Pink |
 | パロ | Paro | | parrot that learns spells and repeats them in capitals | Parro, Polly |
-| ネロ | Nero | | the fighter her father hired | Neero |
+| ネロ | Nero | | the warrior her father hired; 戦士ネロ in captions and credits: Nero the Warrior | Neero |
 | アレン | Owen | | dungeon merchant, Kate's husband-to-be | Allen, Alan |
 | メイミ | Kate | | cheerful dungeon saleswoman | Meimi, Mami |
 | オウル | Owl / Owly | | the Sage Owl | Oul |

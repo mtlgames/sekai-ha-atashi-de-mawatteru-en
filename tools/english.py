@@ -30,6 +30,7 @@ PAGE = 3
 TEXT_X = 108
 NARROW, SCALE = 0xA000, 0.68  # condensed letters, for UTF-16 text that is too wide for its window
 TIGHT, TIGHT_SCALE = 0xA060, 0.58  # for a one-line label that is too wide even so ("Weapon" in the gear list)
+MARK_ADVANCE = 7  # of ’, whose ink is 5 px wide
 WIDE_NAME = 161  # wider names get a line of their own
 NAME_COLOUR = "%C006"  # the quote marks of the original are gone, so the colour separates name and speech
 NO_NAME = f"%X0004%n%X{TEXT_X:04}"
@@ -89,8 +90,11 @@ def boxes():
 
 
 def with_condensed(font):
-    """The font with both sets of condensed letters added."""
-    return fontbin.Font(font.condensed(NARROW, SCALE)).condensed(TIGHT, TIGHT_SCALE)
+    """The font with both sets of condensed letters added, and a ’ (the mark of the fake crests) as wide as its ink:
+    16 px, a full-width cell, left a gap before the period or quote behind it."""
+    out = bytearray(fontbin.Font(font.condensed(NARROW, SCALE)).condensed(TIGHT, TIGHT_SCALE))
+    out[font.table[ord("’")] + 4] = MARK_ADVANCE
+    return bytes(out)
 
 
 @cache
