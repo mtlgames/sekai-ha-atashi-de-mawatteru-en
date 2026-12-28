@@ -34,6 +34,7 @@ WIDE_NAME = 161  # wider names get a line of their own
 NAME_COLOUR = "%C006"  # the quote marks of the original are gone, so the colour separates name and speech
 NO_NAME = f"%X0004%n%X{TEXT_X:04}"
 SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
+GATHER = (2, 4, 7, 13, 14, 15, 17, 18, 26, 27, 31, 34, 40, 44, 45)  # town quests of type 1 (u16 at record + 0x78)
 SPECIAL = {
     "m037_082": ("list_label", 36, 1),  # the count heading of the quest list starts 36 px from the frame
     # red line under a Pout's description of up to five lines: the game breaks it by character
@@ -56,6 +57,8 @@ SPECIAL = {
     **{f"m036_{n:03d}": ("mimic_line", 208, 1) for n in range(42, 80)},  # x40, frame at x252
     # what a mimicked part can do: the mimicry page writes it from x56, frame at x252 (in a battle's banner any width fits)
     **{f"r007_{n:03d}_000": ("skill", 190, 1) for n in range(592)},
+    # quests that ask for finds: the page "You found an item." writes the name from x32, "Left" at x192
+    **{f"r000_{n:03d}_000": ("quest_found", 155, 1) for n in GATHER},
     "m043_030": ("price_label", 60, 1),  # the price starts 64 px to the right of it (item book)
     "m041_069": ("price_head", 36, 1),  # shop list: x260, the comparison pane starts at x300
     # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)

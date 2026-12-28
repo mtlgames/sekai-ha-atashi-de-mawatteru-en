@@ -300,11 +300,12 @@ def stress(t):
         t.do("tap cross", "60 -", f"tap down {STEP}")
 
 
-def plaza(t):
-    """The plaza stall of later towns, opened from the item shop: script instructions 45 (goods) and 2E 5 (shop)."""
+def plaza(t, kind=5):
+    """The plaza stall of later towns, opened from the item shop: script instructions 45 (goods) and 2E 5 (shop).
+    Kind 9 is the small village's inn, which sells items too: six lines."""
     t.do(*TOWN, "20 left", "90 -", "20 left", "90 -", "tap circle", "200 -")
     at = t.game.u32(drive.SCRIPT_BASES) + viewer.SCRATCH
-    t.game.write(at, struct.pack("<7I", 0x45, 0, 0x2E, 5, 4, 5, viewer.SCRATCH + 16))
+    t.game.write(at, struct.pack("<7I", 0x45, 0, 0x2E, kind, 4, 5, viewer.SCRATCH + 16))
     t.poke(t.game.thread() + 4, "I", at)
     t.do("tap circle 20 180")
     t.shot("menu")
@@ -340,7 +341,9 @@ def hush(t):
     fight(t)
     t.do(f"tap right {STEP}", f"tap right {STEP}", "tap circle 20 40", f"tap down {STEP}", "tap circle 20 40",
          "tap circle 10 10")
-    film(t, "hush", 300)
+    film(t, "hush", 60)
+    t.do("640 -")  # her turn over, the enemy is on the screen again
+    film(t, "bubble", 120, 20)
 
 
 def paro_learns(t):
@@ -357,13 +360,68 @@ def paro_learns(t):
             t.do("tap circle 10 20")
 
 
-def field_emote(t):
-    """Elise's "Hm" over her head when she looks around."""
+FIELD_PAGE = 0x088EB38C  # the field's own struct: +0x3C column and row of the cell, +0x84 quest records (r000)
+FINDS = 0x2FD5C  # what lies on each cell of the land: u16, 8 a row; 3000 + n is find n of a quest
+
+
+def gather(t):
+    """The page of a quest's find ("Hm..." beside Elise): every quest that asks for finds, then one with none left."""
     t.do(*FIELD)
+    page = t.game.u32(FIELD_PAGE)
+    column, row = struct.unpack("<hh", t.game.mem(page + 0x3C, 4))
+    records = t.game.mem(t.game.u32(page + 0x84), 128 * 50)
+    for left in (5, 1):
+        for n in english.GATHER if left > 1 else english.GATHER[:1]:
+            kind, find = struct.unpack_from("<hh", records, 128 * n + 0x78)
+            if kind != 1:
+                raise ValueError(f"quest {n} asks for no finds")
+            t.poke(t.vm + 0x301B0, "2h", n, left)  # the one quest taken on, and how many it still needs
+            t.poke(t.vm + 0x301CC, "h", 1)
+            t.poke(t.vm + FINDS + 16 * row + 2 * column, "h", 3000 + find)
+            t.do("tap circle 10 80")
+            t.shot(f"quest{n:02d}_{left}")
+            if "m038_009" not in t.drawn():
+                raise ValueError(f"quest {n}: no page")
+            t.do("tap circle 10 80")
+
+
+def companions_heal(t):
+    """Menu and healing page with both friends along, each with every spell."""
+    t.do(*FIELD)
+    companions(t, (1, 2))
+    for n in (1, 2):
+        t.poke(t.vm + tour.PARTY + n * tour.MEMBER + 0x1C, "I", 0x3FFFFFFF)
+    t.do("tap triangle", "60 -")
+    t.shot("menu")
+    t.do("tap cross", "60 -", "tap cross", "60 -")
+    t.shot("heal")
+    for n in range(8):
+        t.do(f"tap down {STEP}")
+        t.shot(f"heal{n}")
+
+
+def mimic_again(t):
+    """The mimicry page of a battle when the slime has a part there already: the old one stands below the new."""
+    fight(t, friend=True)
+    t.poke(t.vm + tour.PARTY + tour.MEMBER + 0x72, "4h", 127, 93, 39, 125)  # long skills
+    until(t, "m036_098", most=20, shots="win")
+    t.poke(0x08879528, "I", 0)  # as in mimic(): the page again, for the next part
+    battle = t.game.u32(0x088E936C)
+    for n in range(4):
+        t.shot(f"part{n}")
+        t.poke(battle + 0x1C, "I", 0x2F)
+        t.poke(battle, "I", 0)
+        t.do("90 -")
+
+
+def pouts_none(t):
+    """The Pout command of a battle before Elise knows any."""
+    fight(t)
+    t.poke(t.vm + 0x306AC, "2I", 0, 0)
+    t.do(f"tap right {STEP}", f"tap right {STEP}", "tap circle 20 40")
     for n in range(3):
-        t.do("tap circle 10 2")
-        film(t, f"look{n}_", 90)
-        t.do("tap cross", "60 -", "20 down", "40 -")
+        t.shot(f"list{n}")
+        t.do(f"tap down {STEP}")
 
 
 def companions(t, who=(1,)):
@@ -1075,7 +1133,11 @@ SCENES = {
     "vixen": ("field", vixen),
     "hush": ("field", hush),
     "paro_learns": ("field", paro_learns),
-    "field_emote": ("field", field_emote),
+    "gather": ("field", gather),
+    "companions_heal": ("field", companions_heal),
+    "mimic_again": ("field", mimic_again),
+    "pouts_none": ("field", pouts_none),
+    "village_inn": ("field", functools.partial(plaza, kind=9)),
     "menu_magic": ("field", menu_magic),
     "menu_town": ("field", menu_town),
     "terrains": ("field", terrains),
