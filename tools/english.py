@@ -33,6 +33,7 @@ WIDE_NAME = 161  # wider names get a line of their own
 NAME_COLOUR = "%C006"  # the quote marks of the original are gone, so the colour separates name and speech
 NO_NAME = f"%X0004%n%X{TEXT_X:04}"
 SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
+TIGHTER = {"m037_082": 36}  # the count heading of the quest list starts 36 px from the frame
 BLANK = "{blank}"  # counter words after a number: nothing in English
 WORDS = ("_description", "_source")
 
@@ -65,6 +66,8 @@ def narrow(text):
 
 def limits(row):
     """[(group, px, lines)] of every window the row is shown in, tightest first."""
+    if row["id"] in TIGHTER:
+        return [("list_label", TIGHTER[row["id"]], 1)]
     return sorted(((g, *boxes()[g]) for g in layout.groups(row["id"], row["box"], row["jp"])), key=lambda x: x[1])
 
 

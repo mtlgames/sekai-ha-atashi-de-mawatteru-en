@@ -336,7 +336,7 @@ s000_07B8C	007B8C	52	人馬	%X0004%n人馬%X0108「%T008いや、降りろと言
 s000_07BD4	007BD4	100	%s000	%X0004%n%s000%X0108「%T010大体ね、%w030冒険の旅って%w030\　自分の足で歩くから楽しいし有意義なのよ」	[%s000] %T010Look,%w030 half the fun of an adventure%w030 is walking on your own two feet. That's what makes it worthwhile!	dialogue
 s000_07C4C	007C4C	48	人馬	%X0004%n人馬%X0108「%T008これは私の足なのだが」	[Centaur] %T008But these ARE my own feet.	dialogue
 s000_07C90	007C90	84	%s000	%X0004%n%s000%X0108「%T008そうそう、%w030\　騎士って%w015みんな同じこと言うわね」	[%s000] %T008Yeah, yeah.%w030 You knights%w015 all say the same thing.	dialogue
-s000_07CF8	007CF8	60	%s000	%X0004%n%s000%X0108「%T008馬はわしの足同然！%w015\　って」	[%s000] %T008"My horse's legs are as good as my own!"%w015 Right?	dialogue
+s000_07CF8	007CF8	60	%s000	%X0004%n%s000%X0108「%T008馬はわしの足同然！%w015\　って」	[%s000] %T008"My horse's legs are practically my own!"%w015 Right?	dialogue
 s000_07D48	007D48	104	%s000	%X0004%n%s000%X0108「%T007疲れることは馬にまかせておいて、%w015\　自分はまたがっているだけじゃない」	[%s000] %T007You leave all the tiring stuff to the horse,%w015 and you just sit there.	dialogue
 s000_07DC4	007DC4	60	%s000	%X0004%n%s000%X0108「%T007いいかげん、降りなさいってば」	[%s000] %T007Get off already, would you?	dialogue
 s000_07E14	007E14	64	人馬	%X0004%n人馬%X0108「%T007だからね、%w015これは%w015私の足で」	[Centaur] %T007As I said,%w015 these%w015 are my legs...	dialogue
@@ -405,7 +405,7 @@ s000_0957C	00957C	136	%s000	%X0004%n%s000%X0108「%T008もしかしてどっか�
 s000_09618	009618	164	%s000	%X0004%n%s000%X0108「%T008そこには%w015ドラゴンの王もいるし、%w030王に仕える\　家来ドラゴンもいるし、%w030王の身の回りの世話\　をするメイドのドラゴンもいるんだわ」	[%s000] %T008They'd have%w015 a dragon king,%w030 dragon retainers to serve him,%w030 and dragon maids to look after him.	dialogue
 s000_096D0	0096D0	116	%s000	%X0004%n%s000%X0108「%T008町では商売をするドラゴンもいるのよね、%w030\　肉屋ドラゴンとか%w030八百屋ドラゴンとか」	[%s000] %T008In town there'd be dragons who run shops,%w030 like butcher dragons%w030 and greengrocer dragons.	dialogue
 s000_09758	009758	56	%s000	%X0004%n%s000%X0108「%T008銀行ドラゴンもいたりしてさ」	[%s000] %T008Maybe even bank dragons.	dialogue
-s000_097A4	0097A4	152	%s000	%X0004%n%s000%X0108「%T008で、%w015今あたしの目の前にいるのは、%w015\　銀行ドラゴンを襲って役人ドラゴンに\　追われてる%w015、強盗ドラゴンに違いないわ」	[%s000] %T008So%w015 this one here%w015 must be a robber dragon%w015 who hit a bank dragon and is fleeing the cop dragons.	dialogue
+s000_097A4	0097A4	152	%s000	%X0004%n%s000%X0108「%T008で、%w015今あたしの目の前にいるのは、%w015\　銀行ドラゴンを襲って役人ドラゴンに\　追われてる%w015、強盗ドラゴンに違いないわ」	[%s000] %T008So%w015 this one here%w015 held up a bank dragon and has the cop dragons on its tail. It must be%w015 a robber dragon!	dialogue
 s000_09850	009850	92	%s000	%X0004%n%s000%X0108「%T007ドラゴンの国から逃げ出してきたのね！%w015\　なんて悪い奴でしょ」	[%s000] %T007You fled here from the dragon country, didn't you!?%w015 You're so bad!	dialogue
 s000_098C0	0098C0	84	%s000	%X0004%n%s000%X0108「%T008裁判官ドラゴンに代わって、\　あたしが成敗してくれる！」	[%s000] %T008On behalf of the judge dragon, I shall punish you!	dialogue
 s000_09944	009944	40	%s000	%X0004%n%s000%X0108「%T008わー・・・」	[%s000] %T008Wow...	dialogue
@@ -509,7 +509,7 @@ s000_0BB38	00BB38	92	プリンセスカオス	%X0004%nプリンセスカオス%X
 s000_0BBA8	00BBA8	116	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008この世を%w015混沌の地獄にさせまいと、%w015\　あたしを倒しに来たのでしょう？」	[Princess Chaos] %T008Didn't you come to defeat me%w015 so that this world%w015 wouldn't become a hell of chaos?	dialogue
 s000_0BC30	00BC30	36	%s000	%X0004%n%s000%X0108「%T008そーよ」	[%s000] %T008Well, yeah.	dialogue
 s000_0BC68	00BC68	116	%s000	%X0004%n%s000%X0108「%T008あたしの世界はね、%w015\　%T010女の子が%w015安心して恋できる、\　平和な世界でなきゃダメ」	[%s000] %T008See, my world%w015 %T010has to be a peaceful one, where girls%w015 can fall in love without a care.	dialogue
-s000_0BCF0	00BCF0	92	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008そんな理由だけで%w030\　命がけの冒険をしてきたの？」	[Princess Chaos] %T008You risked your life on an adventure%w030 for no more reason than that?	dialogue
+s000_0BCF0	00BCF0	92	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008そんな理由だけで%w030\　命がけの冒険をしてきたの？」	[Princess Chaos] %T008You risked your life on this whole adventure%w030 just for that?	dialogue
 s000_0BD60	00BD60	68	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T007エキセントリックね、あなた」	[Princess Chaos] %T007You're eccentric, aren't you?	dialogue
 s000_0BDB8	00BDB8	48	%s000	%X0004%n%s000%X0108「%T006うん、良く言われる」	[%s000] %T006Yeah, I get that a lot.	dialogue
 s000_0BDFC	00BDFC	92	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008あなたが思い描くほど、%w030\　世界は単純ではないわ」	[Princess Chaos] %T008The world isn't as simple%w030 as you imagine it to be.	dialogue
@@ -526,7 +526,7 @@ s000_0C20C	00C20C	76	プリンセスカオス	%X0004%nプリンセスカオス%X
 s000_0C26C	00C26C	112	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008間違いなくあなたこそが、%w030\　%T010世界の平和を守る勇者ってやつだわ」	[Princess Chaos] %T008There's no mistake.%w030 You really are %T010the hero who protects the peace of the world.	dialogue
 s000_0C2F0	00C2F0	52	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008ミズ・%s000」	[Princess Chaos] %T008Ms. %s000.	dialogue
 s000_0C338	00C338	92	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008あなたが勇者で、%w060\　あたしは悪魔だから―――」	[Princess Chaos] %T008You're the hero,%w060 and I'm the demon, so--	dialogue
-s000_0C3A8	00C3A8	72	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008これから、%w060命がけで戦うのね」	[Princess Chaos] %T008Now%w060 we fight to the death, don't we?	dialogue
+s000_0C3A8	00C3A8	72	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008これから、%w060命がけで戦うのね」	[Princess Chaos] %T008So now%w060 we risk our lives fighting each other, don't we?	dialogue
 s000_0C404	00C404	72	プリンセスカオス	%X0004%nプリンセスカオス%X0108\「%T008話し合いでは解決できないのね？」	[Princess Chaos] %T008We can't settle this by talking, can we?	dialogue
 s000_0C460	00C460	44	%s000	%X0004%n%s000%X0108「%T008そうみたいね」	[%s000] %T008Doesn't look like it.	dialogue
 s000_0C4A0	00C4A0	52	%s000	%X0004%n%s000%X0108「%T008楽しく戦わせてもらうわ」	[%s000] %T008I'm going to enjoy this fight.	dialogue
@@ -535,5 +535,5 @@ s000_0C554	00C554	60	プリンセスカオス	%X0004%nプリンセスカオス%X
 s000_0C5A4	00C5A4	48	%s000	%X0004%n%s000%X0108「%T006あたしのセリフよ！」	[%s000] %T006That's MY line!	dialogue
 s000_0C604	00C604	80	%s000	%X0004%n%s000%X0108「%T004いた、いた、%w030\　%T006こいつがショーグンウルフね」	[%s000] %T004There you are!%w030 %T006So this is the Shogun Wolf.	dialogue
 s000_0C668	00C668	120	%s000	%X0004%n%s000%X0108「%T006こいつを倒したら、%w015\　軍配を探して、%w015\　書いてある字を読まなくちゃいけないのよね」	[%s000] %T006Once I beat this one,%w015 I have to find the war fan%w015 and read what's written on it, right?	dialogue
-s000_0C6F4	00C6F4	64	%s000	%X0004%n%s000%X0108「%T006んじゃ、%w015さっさと倒しましょか」	[%s000] %T006Okay,%w015 let's get this beating over with.	dialogue
+s000_0C6F4	00C6F4	64	%s000	%X0004%n%s000%X0108「%T006んじゃ、%w015さっさと倒しましょか」	[%s000] %T006Okay,%w015 let's make quick work of him.	dialogue
 s000_0C748	00C748	40	%s000	%X0004%n%s000%X0108「%T006たのもー☆」	[%s000] %T006I challenge youuu☆	dialogue

@@ -61,6 +61,7 @@ Names of monsters, items, gear, spells, attacks, dishes, quests, places and Pout
 | 天下統一 | Unify the Realm | | written on the Shogun's War Fan | |
 | 盗賊の隠れ家 | Thieves' Hideout | | | |
 | 四つの難題 | four great trials | | | |
+| 神様 | gods | | "the gods", always plural: they exist to indulge Elise | God |
 | 最強最悪の | strongest, baddest | | Elise's stock phrase, always in this order | |
 | ヒロイン | heroine | | | |
 | お父様 | father / Father / Daddy | | Elise says "Daddy" to people she wheedles, "Father" otherwise | |

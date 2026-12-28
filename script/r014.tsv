@@ -12,7 +12,7 @@ r014_004_028	0001F8	84		魔物が落とすお金が増えます{cr}　　　　�
 r014_005_000	000250	28		経験値少なくない？	Gimme more EXP!	r014_name
 r014_005_028	00026C	84		魔物を倒して得られる経験値が増えます{cr}　　（時間がたつとだんだん元に戻ります）	Monsters give more EXP when beaten (wears off over time)	r014_description
 r014_006_000	0002C4	28		クエストめんどくさーい	Quests are annoying!	r014_name
-r014_006_028	0002E0	84		町の人のクエストを一つ解きます{cr}　　　　　（＊最大ＷＰが５下がります）	Solves one townsperson's quest (*Max PP drops by 5)	r014_description
+r014_006_028	0002E0	84		町の人のクエストを一つ解きます{cr}　　　　　（＊最大ＷＰが５下がります）	Clears one Town Quest (*Max PP drops by 5)	r014_description
 r014_007_000	000338	28		弱くする　レベル－１０	Weaker: Level -10	r014_name
 r014_007_028	000354	84		魔物のレベルを１０下げます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）	Lowers monster levels by 10 (wears off over time)	r014_description
 r014_008_000	0003AC	28		強くする　レベル＋１０	Stronger: Level +10	r014_name
@@ -32,7 +32,7 @@ r014_028_028	000CD8	84		必ず先手を取れます	You always get to go first	r
 r014_029_000	000D30	28		あんたらじゃまよ	Get lost!	r014_name
 r014_029_028	000D4C	84		敵は全員逃げ出します。	All enemies run away.	r014_description
 r014_030_000	000DA4	28		準備するから待ちなさい	Wait till I'm ready!	r014_name
-r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります	※Dark only: Pout all you want on the first turn of battle	r014_description
+r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります	※Dark only: Starts battle with Pout Frenzy for the first turn	r014_description
 r014_033_000	000F00	28		あんたは動くな！	Hey, stand still!	r014_name
 r014_033_028	000F1C	84		敵はマヒして動けなくなります	Enemies are paralyzed and can't move	r014_description
 r014_034_000	000F74	28		あんたちょっと黙ってて！	Shut up, would you?	r014_name

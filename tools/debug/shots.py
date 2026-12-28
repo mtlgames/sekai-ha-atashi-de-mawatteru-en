@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import drive  # noqa: E402
 import scenes  # noqa: E402
 
-WORKERS = 6
+WORKERS = 3  # six ran out of memory beside other jobs
 
 
 def shoot(job):

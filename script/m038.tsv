@@ -19,7 +19,7 @@ m038_016	000204	12		のわがまま	's Pouts	com_lmap
 m038_017	000210	20		リターンを使用する	Use Return	com_lmap
 m038_018	000224	22		リターンを使用しない	Don't Use Return	com_lmap
 m038_019	00023A	16		門を開けた！！	The gate is open!!	com_lmap
-m038_020	00024A	38		クエストを消した：最大ＷＰが５減った	Quest erased: max PP down by 5.	com_lmap
+m038_020	00024A	38		クエストを消した：最大ＷＰが５減った	Quest cleared: max PP down by 5.	com_lmap
 m038_021	000270	32		魔物やアイテムの数が増えました	There are now more monsters and items.	com_lmap
 m038_022	000290	30		魔物のレべルを１０下げました	Monster levels went down by 10.	com_lmap
 m038_023	0002AE	30		魔物のレべルを１０上げました	Monster levels went up by 10.	com_lmap

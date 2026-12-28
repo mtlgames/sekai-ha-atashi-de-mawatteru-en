@@ -13,7 +13,8 @@ import gfx
 import typeset
 
 FONT = "KaushanScript-Regular.ttf"
-ROLE_SIZE = NAME_SIZE = 15
+ROLE_SIZE = NAME_SIZE = 16
+SCALE = 4
 
 # family -> (stills, shifts (dx, dy) under which its pattern repeats or nearly does)
 FAMILIES = {
@@ -183,11 +184,13 @@ def draw(key, image):
     a = np.array(image.convert("RGBA"))
     hole = japanese(still)
     a[..., :3][hole] = background(still)[hole]
-    out = Image.fromarray(a)
-    pen = ImageDraw.Draw(out)
+    layer = Image.new("RGBA", (256 * SCALE, 192 * SCALE))  # drawn large and reduced: small counters stay open
+    pen = ImageDraw.Draw(layer)
     english = texts()
     for kind, jp, x, y in STILLS[still]:
-        font = typeset.font(FONT, ROLE_SIZE if kind == "role" else NAME_SIZE)
-        pen.text((x, y + 5), english[kind, jp], font=font, anchor="ls", fill=(255, 255, 255, 255),
-                 stroke_width=1, stroke_fill=(0, 0, 0, 255))
+        font = typeset.font(FONT, (ROLE_SIZE if kind == "role" else NAME_SIZE) * SCALE)
+        pen.text((x * SCALE, (y + 5) * SCALE), english[kind, jp], font=font, anchor="ls", fill=(255, 255, 255, 255),
+                 stroke_width=SCALE, stroke_fill=(0, 0, 0, 255))
+    out = Image.fromarray(a)
+    out.alpha_composite(layer.resize(out.size, Image.LANCZOS))
     return out

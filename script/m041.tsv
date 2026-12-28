@@ -35,8 +35,8 @@ m041_032	000484	18		商品がありません	Nothing for sale.	shop
 m041_033	000496	22		アイテムがありません	You have no items.	shop
 m041_036	0004B4	18		全部売りますか？	Sell all of them?	shop
 m041_037	0004C6	22		売るのをやめますか？	Stop selling?	shop
-m041_038	0004DC	16		を売りますか？	: Sell?	shop
-m041_039	0004EC	16		を買いますか？	: Buy?	shop
+m041_038	0004DC	16		を売りますか？	Sell it?	shop
+m041_039	0004EC	16		を買いますか？	Buy it?	shop
 m041_040	0004FC	30		装備できませんが買いますか？	Can't equip it. Buy anyway?	shop
 m041_041	00051A	22		今すぐ装備しますか？	Equip it now?	shop
 m041_042	000530	60		「あたしって太らない子だしぃ。\　もう一人前食べちゃえ！」	"I never gain weight, so...\I'm having seconds!"	shop

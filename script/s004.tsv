@@ -16,8 +16,8 @@ s004_02434	002434	60		%T006そんじょそこらのお坊ちゃまとは%w005レ
 s004_02484	002484	44		%T006その美形ぶり、%w040%T012レベル９９。	%T006His good looks:%w040 %T012Level 99.	dialogue
 s004_024CC	0024CC	40		%T001あなた%T006「なんてりりしいお顔♪	%T001You: %T006"What a dashing face♪	dialogue
 s004_02508	002508	36		%T006　どこかの国の%w005王子様？	%T006Is he a prince%w005 from some faraway land?	dialogue
-s004_02540	002540	72		%T006　神様、%w030あたしのために%w020こんなステキな出会いをありがとう。	%T006Thank you, God,%w030 for setting up such a wonderful encounter%w020 just for me.	dialogue
-s004_0259C	00259C	60		%T008　やっぱり神様って、%w030あたしのためにいるのね♪」	%T008I knew it.%w030 God really does exist just for me♪"	dialogue
+s004_02540	002540	72		%T006　神様、%w030あたしのために%w020こんなステキな出会いをありがとう。	%T006Thank you, gods,%w030 for setting up such a wonderful encounter%w020 just for me.	dialogue
+s004_0259C	00259C	60		%T008　やっぱり神様って、%w030あたしのためにいるのね♪」	%T008I knew it.%w030 The gods really do exist just for me♪"	dialogue
 s004_025F4	0025F4	28		%T001若者%T006「お嬢様。	%T001Young Man: %T006"My lady.	dialogue
 s004_02624	002624	88		%T006　今日は%w010素晴らしいパーティーに\　お招きくださって%w030ありがとうございます。	%T006Thank you%w010 for inviting me%w030 to this splendid party today.	dialogue
 s004_02690	002690	32		%T006　え、%w030%T008私が王子？	%T006Pardon?%w030 %T008Me, a prince?	dialogue
@@ -27,7 +27,7 @@ s004_027A8	0027A8	40		%T001あなた「%T008まあ、%w030冒険者？	%T001You:
 s004_027E4	0027E4	60		%T008　悪い魔物を追って%w020毎日戦っていらっしゃるのね」	%T008Then you must be out there%w020 fighting wicked monsters every day!"	dialogue
 s004_02834	002834	60		%T008話をすればするほど、%w030あなたの胸は高まってきます。	%T008The more you talk with him,%w030 the faster your heart beats.	dialogue
 s004_02884	002884	28		%T008あなたは確信しました。	%T008Now you are certain.	dialogue
-s004_028B4	0028B4	76		%T008この出会いは神様が用意してくれたもの、%w030\うまくいかないはずがない。	%T008God arranged this encounter for you,%w030 so it cannot possibly go wrong.	dialogue
+s004_028B4	0028B4	76		%T008この出会いは神様が用意してくれたもの、%w030\うまくいかないはずがない。	%T008The gods arranged this encounter for you,%w030 so it cannot possibly go wrong.	dialogue
 s004_02914	002914	36		%T008となれば、%w030遠回りは無用。	%T008In that case,%w030 why beat around the bush?	dialogue
 s004_0294C	00294C	104		%T001あなた「%T006一緒に連れて行っていただきたいわ、%w045\%T008　あなたの人生に、%w040あたしを一緒に」	%T001You: "%T006Oh, do take me along with you.%w045 %T008Wherever life takes you,%w040 take me with you."	dialogue
 s004_029D0	0029D0	84		%T001冒険者「%T006もちろんです。%w045\　私も今すぐ、%w030お嬢様をさらっていきたい。	%T001Adventurer: "%T006But of course.%w045 I, too, long to whisk you away,%w030 my lady, this very instant.	dialogue
@@ -566,8 +566,8 @@ s004_119F4	0119F4	24		%T001アンジェラ「？\	%T001Elise: "?	dialogue
 s004_11A20	011A20	28		%T008　おじさん、だれ」\	%T008Who're you, mister?"	dialogue
 s004_11A50	011A50	36		%T001戦士ネロ「%T006誰でもいいさ。\	%T001Nero the Warrior: "%T006Don't matter who I am.	dialogue
 s004_11A88	011A88	52		%T006　ちょいと、%w015一言だけ言っておきたくてな。\	%T006There's just %w015one thing I wanted to tell you.	dialogue
-s004_11AD8	011AD8	24		%T006　良くやったな。\	%T006You did good.	dialogue
-s004_11B04	011B04	32		%T006　ごくろうさん―――」\	%T006Nice work, kid--"	dialogue
+s004_11AD8	011AD8	24		%T006　良くやったな。\	%T006Well done.	dialogue
+s004_11B04	011B04	32		%T006　ごくろうさん―――」\	%T006Good work, kid--"	dialogue
 s004_11B40	011B40	32		%T001アンジェラ「%T008・・・？\	%T001Elise: "%T008...?	dialogue
 s004_11B74	011B74	28		%T008　うん、ありがと☆」\	%T008Uh, sure, thanks☆"	dialogue
 s004_11BAC	011BAC	68		%T008こうして世界は、%w030あなたのわがままによって救われました。\	%T008And so the world %w030was saved by your selfishness.	dialogue
