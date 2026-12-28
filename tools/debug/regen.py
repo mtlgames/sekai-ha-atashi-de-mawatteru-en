@@ -18,6 +18,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 sys.path.append(str(ROOT / "tools"))
+import drive  # noqa: E402
 from scenes import KEEP, SCENES  # noqa: E402
 from skill import SKILL  # noqa: E402
 
@@ -25,8 +26,7 @@ sys.path.append(str(Path(SKILL) / "scripts"))
 import sheet  # noqa: E402
 
 ISO = ROOT / "rom" / "Sekai ha Atashi de Mawatteru.iso"
-OUT = ROOT / "work" / "qa" / "scenes"
-SAVES = ROOT / "work" / "saves"
+OUT = ROOT / "work" / "qa" / "scenes"  # a translated build: scenes_en
 PROOFS = HERE / "proofs.tsv"
 SAVE_ID = "ULJM054680000"
 TOLERANCE = 10          # mean grey difference per thumbnail cell
@@ -63,7 +63,7 @@ def run(name, iso):
     out.mkdir(parents=True)
     cmd = [sys.executable, "-X", "utf8", str(HERE / "drive.py"), str(out), "--iso", str(iso)]
     if save:
-        cmd += ["--sav", str(SAVES / save / SAVE_ID)]
+        cmd += ["--sav", str(drive.saves(iso) / save / SAVE_ID)]
     with open(out / "run.log", "w", encoding="utf-8") as log:
         code = subprocess.run(cmd, input="\n".join(commands), text=True, encoding="utf-8", cwd=ROOT,
                               stdout=log, stderr=log, timeout=900).returncode
@@ -73,7 +73,7 @@ def run(name, iso):
         made = out / "memstick" / "PSP" / "SAVEDATA" / SAVE_ID
         if not (made / "DATA.BIN").exists():
             return "the game wrote no save"
-        shutil.copytree(made, SAVES / KEEP[name] / SAVE_ID, dirs_exist_ok=True)
+        shutil.copytree(made, drive.saves(iso) / KEEP[name] / SAVE_ID, dirs_exist_ok=True)
 
 
 def view(iso):
@@ -97,7 +97,10 @@ def main():
     ap.add_argument("--jobs", type=int, default=2)
     ap.add_argument("--record", action="store_true")
     args = ap.parse_args()
-    names = args.only.split(",") if args.only else list(SCENES)
+    if args.iso.resolve() != ISO:
+        global OUT
+        OUT = OUT.with_name("scenes_en")
+    names =args.only.split(",") if args.only else list(SCENES)
     proofs = {}
     if PROOFS.exists():
         for line in PROOFS.read_text(encoding="utf-8").splitlines():

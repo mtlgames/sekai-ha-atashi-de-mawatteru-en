@@ -3,7 +3,7 @@
     python -X utf8 tools/debug/drive.py OUT ["cmd" ...] [--iso ISO] [--sav DIR]
 
 A command is a route step "FRAMES KEYS" (psp.py's format), "shot NAME", "tap KEY" (20 frames down, 60 up),
-"route FILE", "mash N" (N circle taps) or "warp HEX" (move the script thread to that file offset of the loaded
+"route FILE", "mash N [EN]" and "talk N [EN]" (N circle taps, EN on a translated build) or "warp HEX" (move the script thread to that file offset of the loaded
 script; dismiss the open message afterwards). Without commands, they are read from stdin."""
 import argparse
 import struct
@@ -26,6 +26,11 @@ THREADS = 0x305A8           # 0x64 bytes per thread: +0 flags (1 = active), +4 P
 MESSAGE = 0x089BB998        # UTF-16 copy of thread 0's current message
 
 
+def saves(iso):
+    """Where regen.py keeps the saves a build made itself: a save holds the default names and its own title."""
+    return ROOT / "work" / ("saves" if Path(iso).resolve() == ISO else "saves_en")
+
+
 class Game:
     def __init__(self, out, iso=ISO, sav=None):
         out = Path(out).resolve()
@@ -33,7 +38,7 @@ class Game:
         psp.shutil.rmtree(ms, ignore_errors=True)
         if sav:
             psp.seed_saves(str(ms), str(sav))
-        self.out = out
+        self.out, self.english = out, Path(iso).resolve() != ISO
         self.run = psp.Run(psp.find_emu(None), str(iso), str(out), memstick=str(ms))
         self.run.ws.s.settimeout(600)
         self.f = 0
@@ -104,9 +109,10 @@ class Game:
             self.tap(key, *map(int, times))
         elif word == "warp":
             self.warp(int(rest, 16))
-        elif word == "mash":
-            for _ in range(int(rest)):
-                self.tap("circle", 20, 40)
+        elif word in ("mash", "talk"):       # "talk N [EN]": N slower taps; the English pages are not the original's
+            counts = rest.split()
+            for _ in range(int(counts[-1 if self.english else 0])):
+                self.tap("circle", 20, 40 if word == "mash" else 60)
         elif word == "route":
             self.route(Path(rest).read_text(encoding="utf-8"))
         elif word:

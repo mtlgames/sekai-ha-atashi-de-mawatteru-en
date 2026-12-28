@@ -21,7 +21,7 @@ import drive  # noqa: E402
 import rls  # noqa: E402
 
 ROOT = drive.ROOT
-SAVE = ROOT / "work" / "saves" / "world" / "ULJM054680000"
+SAVE = "ULJM054680000"
 CHOICE_BUFFER = 0x089BB818
 SCRATCH = 0x100             # offset in the loaded script: map object code, already run when the map opened
 TIMING = re.compile(rb"%[Tw]\d{3}")
@@ -41,10 +41,10 @@ def padded(text):
     return text + b"\0" * (4 - len(text) % 4)
 
 
-def block(ins, texts, at, base):
-    """The bytecode showing `ins` with `texts`, then a yield loop."""
+def block(ins, texts, at, base, speed=b""):
+    """The bytecode showing `ins` with `texts`, then a yield loop. speed: a %T code for the typing."""
     if ins.op == 0x25:
-        code = struct.pack("<II", 0x25, ins.args[0][1]) + padded(TIMING.sub(b"", texts[0]))
+        code = struct.pack("<II", 0x25, ins.args[0][1]) + padded(speed + TIMING.sub(b"", texts[0]))
         loop = at + len(code)
     else:
         loop = at + 4 + sum(len(padded(t)) + 4 for t in texts)
@@ -64,17 +64,18 @@ class Viewer:
         self.base = game.u32(drive.SCRIPT_BASES)
         self.at = self.base + SCRATCH
         self.choosing = False
+        self.speed = b""
 
-    def show(self, ins, texts):
-        """Show one instruction's strings; returns the text the game holds."""
+    def show(self, ins, texts, wait=None):
+        """Show one instruction's strings; returns the text the game holds. wait: frames for the first page to be typed."""
         g = self.game
         if self.choosing:                    # a picked choice jumps into the block it came from: pick before writing
             g.tap("circle", 20, 40)
         self.choosing = ins.op == 0x26
-        g.write(self.at, block(ins, texts, self.at, self.base))
+        g.write(self.at, block(ins, texts, self.at, self.base, self.speed))
         g.write(g.thread() + 4, struct.pack("<I", self.at))
         g.tap("circle", 20, 20)              # dismiss what is open; the thread then runs the new block
-        g.step(60 + 3 * len(texts[0]))
+        g.step(wait or 60 + 3 * len(texts[0]))
         if ins.op == 0x25:
             return g.message()
         return " | ".join(g.mem(CHOICE_BUFFER + i * 0x40, 0x40).decode("utf-16-le", "replace").split("\0")[0]
@@ -96,11 +97,11 @@ def main():
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--file", type=Path)
     ap.add_argument("--iso", default=drive.ISO)
-    ap.add_argument("--sav", default=SAVE)
+    ap.add_argument("--sav", help="default: the world-map save this build made")
     args = ap.parse_args()
     ids = args.ids + (args.file.read_text(encoding="utf-8").split() if args.file else [])
     all_scripts = scripts()
-    game = drive.Game(args.out, args.iso, args.sav)
+    game = drive.Game(args.out, args.iso, args.sav or drive.saves(args.iso) / "world" / SAVE)
     try:
         viewer = Viewer(game)
         with open(game.out / "shown.tsv", "w", encoding="utf-8", newline="\n") as log:

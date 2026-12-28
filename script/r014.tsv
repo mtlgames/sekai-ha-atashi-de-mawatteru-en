@@ -2,7 +2,7 @@ id	offset	bytes	speaker	jp	en	box
 r014_000_000	00000C	28		地形が気に入らない	I hate this area!	r014_name
 r014_000_028	000028	84		今いる場所の地形を変えます	Changes the terrain of the place you're in	r014_description
 r014_001_000	000080	28		魔物やアイテム見つけたい	I wanna find stuff!	r014_name
-r014_001_028	00009C	84		○ボタンで辺りを探した時、魔物やアイテムが見つかるようになります	Lets you find monsters and items when you search with the ○ button	r014_description
+r014_001_028	00009C	84		○ボタンで辺りを探した時、魔物やアイテムが見つかるようになります	Search with ○ to find monsters and items	r014_description
 r014_002_000	0000F4	28		魔物レベル変えたーい	The monsters stink!	r014_name
 r014_002_028	000110	84		魔物のレベルを強くしたり{cr}弱くしたりします	Raises or lowers monster levels	r014_description
 r014_003_000	000168	28		もっとアイテム出してよ	Where're the items!?	r014_name
@@ -32,7 +32,7 @@ r014_028_028	000CD8	84		必ず先手を取れます	You always get to go first	r
 r014_029_000	000D30	28		あんたらじゃまよ	Get lost!	r014_name
 r014_029_028	000D4C	84		敵は全員逃げ出します。	All enemies run away.	r014_description
 r014_030_000	000DA4	28		準備するから待ちなさい	Wait till I'm ready!	r014_name
-r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります	※Dark only: Starts battle with Pout Frenzy for the first turn	r014_description
+r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります	※Dark only: Pout Frenzy on the first turn	r014_description
 r014_033_000	000F00	28		あんたは動くな！	Hey, stand still!	r014_name
 r014_033_028	000F1C	84		敵はマヒして動けなくなります	Enemies are paralyzed and can't move	r014_description
 r014_034_000	000F74	28		あんたちょっと黙ってて！	Shut up, would you?	r014_name
@@ -52,10 +52,10 @@ r014_040_028	001248	84		※闇専用：光属性の魔物はみな逃げ出し�
 r014_041_000	0012A0	28		暗い奴はキライよ	I hate gloomy types!	r014_name
 r014_041_028	0012BC	84		※闇専用：闇属性の魔物はみな逃げ出します	※Dark only: All dark monsters run away	r014_description
 r014_042_000	001314	28		あんた、実は弱いでしょ	You're really a wimp!	r014_name
-r014_042_028	001330	84		※闇専用：敵の攻撃力を下げます（ボスも有効）	※Dark only: Lowers enemy attack (works on bosses too)	r014_description
+r014_042_028	001330	84		※闇専用：敵の攻撃力を下げます（ボスも有効）	※Dark only: Lowers enemy attack (bosses too)	r014_description
 r014_043_000	001388	28		あんたら半分でいいわよ	Half of you will do!	r014_name
-r014_043_028	0013A4	84		※闇専用：敵ＨＰ半減（戦闘中一回・ボスも有効）	※Dark only: Halves enemy HP (once per battle, works on bosses too)	r014_description
-r014_044_028	001418	84		※闇専用：敵のＨＰを半分にします（ボスも有効）	※Dark only: Cuts enemy HP in half (works on bosses too)	r014_description
+r014_043_028	0013A4	84		※闇専用：敵ＨＰ半減（戦闘中一回・ボスも有効）	※Dark only: Halves HP once per battle (bosses too)	r014_description
+r014_044_028	001418	84		※闇専用：敵のＨＰを半分にします（ボスも有効）	※Dark only: Halves enemy HP (bosses too)	r014_description
 r014_052_000	00179C	28		今日稼いだ経験値が半分に	Halve today's EXP	r014_name
 r014_053_000	001810	28		今持っているお金が半分に	Halve my money	r014_name
 r014_054_000	001884	28		どっちもヤダ	No to both!	r014_name

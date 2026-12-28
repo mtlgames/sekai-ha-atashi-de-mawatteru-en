@@ -132,6 +132,8 @@ def groups(key, box, jp):
         if style == 1:
             return ("speaker", "dialogue") if "%n" in jp else ("plain",)
         return ({3: "dungeon", 7: "narration"}[style],)
+    if box == "r014_description" and int(key[5:8]) >= 28:  # battle Pouts: one line above the battle buttons
+        return ("battle_help",)
     if key.startswith("r"):
         return RECORDS[box]
     if key.startswith("m"):

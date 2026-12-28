@@ -20,7 +20,7 @@ def shoot(job):
     _, save, commands = scenes.SCENES[name]
     label = spec.translate(str.maketrans(" ;+", "___"))[:60] if extra else name
     folder = Path(out).resolve() / label
-    game = drive.Game(folder, iso, save and drive.ROOT / "work/saves" / save / "ULJM054680000")
+    game = drive.Game(folder, iso, save and drive.saves(iso) / save / "ULJM054680000")
     try:
         for command in commands + [c for c in extra.split(";") if c]:
             game.command(command)

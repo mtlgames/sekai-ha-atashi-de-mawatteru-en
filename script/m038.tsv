@@ -57,5 +57,5 @@ m038_054	000480	6		？？		com_lmap
 m038_055	000486	28		わがままを選んでください。	Choose a Pout.	com_lmap
 m038_056	0004A2	48		クリアしたことにするクエストを選んでください。	Choose a quest to count as cleared.	com_lmap
 m038_057	0004D2	8		おわり	Done	com_lmap
-m038_058	0004DA	30		ここの地形は、変更できません	The terrain here can't be changed.	com_lmap
-m038_059	0004F8	20		ここでは使えません	You can't use that here.	com_lmap
+m038_058	0004DA	30		ここの地形は、変更できません	Can't change it here.	com_lmap
+m038_059	0004F8	20		ここでは使えません	Can't use that here.	com_lmap

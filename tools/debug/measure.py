@@ -94,7 +94,7 @@ def show(game):
 
 def capture(name):
     _, save, commands = ROUTES[name]
-    sav = drive.ROOT / "work/saves" / save / viewer.SAVE.name if save else None
+    sav = drive.saves(build.OUT) / save / viewer.SAVE if save else None
     game = drive.Game(OUT / name, build.OUT, sav)
     try:
         if name == "viewer":

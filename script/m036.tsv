@@ -79,12 +79,12 @@ m036_077	0006D2	16		靴が装備できる	Can equip shoes	battle
 m036_078	0006E2	18		靴をはずしました	Shoes removed	battle
 m036_079	0006F4	18		靴を装備できない	Can't equip shoes	battle
 m036_080	000706	10		先制攻撃	First Strike!	battle
-m036_081	000710	30		攻撃：武器で敵を攻撃します。	Attack: Hit an enemy with your weapon.	battle
+m036_081	000710	30		攻撃：武器で敵を攻撃します。	Attack: Hit an enemy{lf}with your weapon.	battle
 m036_082	00072E	50		魔法：魔法を使います。{lf}　　　ＭＰを消費します。	Magic: Cast a spell.{lf}Uses MP.	battle
 m036_083	000760	68		わがまま：魔物にわがままを言います。{lf}　　　　　ＷＰを消費します。	Pout: Pout at the monsters.{lf}Uses PP.	battle
 m036_084	0007A4	34		アイテム：薬や爆弾を使用します。	Item: Use medicine, bombs and so on.	battle
-m036_085	0007C6	38		守る：敵を攻撃せず守りに専念します。	Defend: Don't attack, just focus on defense.	battle
-m036_086	0007EC	62		逃げる：戦闘から逃げ出し、安全な場所へ{lf}　　　　移動します。	Run: Escape from the battle and move{lf}to a safe place.	battle
+m036_085	0007C6	38		守る：敵を攻撃せず守りに専念します。	Defend: Don't attack,{lf}focus on defense.	battle
+m036_086	0007EC	62		逃げる：戦闘から逃げ出し、安全な場所へ{lf}　　　　移動します。	Run: Escape from the battle{lf}to a safe place.	battle
 m036_087	00082A	10		残りＷＰ	PP Left	battle
 m036_088	000834	10		魔法選択	Spells	battle
 m036_089	00083E	10		属性選択	Element	battle

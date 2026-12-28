@@ -163,7 +163,7 @@ def pool_strings(data, problems, name):
         stop = end + 2 + (-(end + 2 - at) % 4)
         if not any(a <= at and stop <= b for a, b in FONT_RANGES[:len(strtokens.POOL)]):
             problems.append(f"{name}: token {code:04X} points outside the pool")
-        elif struct.unpack_from("<I", data, at)[0] != english.width(text):
+        elif struct.unpack_from("<I", data, at)[0] != english.token_width(text):
             problems.append(f"{name}: token {code:04X} has the wrong width for {text!r}")
         out[chr(code)] = text
         taken.append((at, stop))

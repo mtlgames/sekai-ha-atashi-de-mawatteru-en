@@ -36,6 +36,12 @@ NO_NAME = f"%X0004%n%X{TEXT_X:04}"
 SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
 SPECIAL = {
     "m037_082": ("list_label", 36, 1),  # the count heading of the quest list starts 36 px from the frame
+    # red line under a Pout's description of up to five lines: the game breaks it by character
+    "m038_058": ("ability_detail", 152, 1), "m038_059": ("ability_detail", 152, 1),
+    # command hints: a second line may run up to the button hints at x303
+    **{f"m036_{n:03d}": ("battle_command", 352, 2) for n in range(81, 87)},
+    "m043_030": ("price_label", 60, 1), # the price starts 64 px to the right of it (item book)
+    "m041_069": ("price_head", 36, 1),  # shop list: x260, the comparison pane starts at x300
     # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)
     "m037_053": ("undrawn", 84, 1), "m037_054": ("undrawn", 84, 1),
 }
@@ -116,6 +122,11 @@ def width(text):
     """Pixels on one line; control codes draw nothing, a name slot counts as five wide cells."""
     text = re.sub(r"%s[0-9]{3}", "Ｗ" * 5, text).replace(BLANK, " ")
     return font().width(CONTROL.sub("", text))
+
+
+def token_width(text):
+    """What the wrap hook adds for a token: its ink and one space. The last word of a text has no space of its own."""
+    return width(text.rstrip(" ")) + width(" ")
 
 
 def wrap(text, limit):
@@ -230,7 +241,7 @@ def encode(slot, row, pool):
 
 def build_english(out, rows=None):
     rows = rows or read_rows()
-    pool = strtokens.Pool(width)
+    pool = strtokens.Pool(token_width)
     leaves, system = {}, {}
     for paths, data, slots in extract.sources():
         for copy, path in enumerate(paths):

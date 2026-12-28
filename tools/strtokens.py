@@ -58,6 +58,8 @@ orig:
 ORIG = 4 * 19  # from the start of ENTRY to `orig`
 
 # a0 text object, a1 source, t0 destination; keeps a0, a2, a3. t9 counts the units left.
+# A token before a full-width question mark gives only its first letter: the bestiary and the item book show an
+# undiscovered entry as the first character of its name and three question marks.
 EXPAND = """
 expand:
     lw $t7, 0x68($a0)
@@ -88,9 +90,13 @@ half:
     beqz $t9, done
     addiu $t9, $t9, -1
     sh $t5, 0($t0)
+    lhu $t6, 0($a1)
+    ori $t8, $zero, 0xff1f
+    beq $t6, $t8, next
+    addiu $t0, $t0, 2
     addiu $t4, $t4, -1
     bnez $t4, half
-    addiu $t0, $t0, 2
+    nop
     b word
     nop
 put:

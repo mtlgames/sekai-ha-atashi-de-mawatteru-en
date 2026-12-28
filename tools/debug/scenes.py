@@ -13,10 +13,6 @@ TOWN = LOAD + ["route tools/routes/town.txt"]               # -> Grass Town map
 WARP = LOAD + ["tap circle 20 120"]                         # a location message is open: the script thread runs
 
 
-def circles(n):
-    return ["tap circle"] * n
-
-
 def entry(index):
     """Open entry `index` (0-based) of the field menu."""
     return MENU + ["tap down"] * index + ["tap circle", "60 -"]
@@ -34,7 +30,7 @@ SCENES = {
                                       "tap cross", "240 -", "tap triangle", "60 -"] + ["tap down"] * 5 +
                       ["tap circle", "60 -", "tap circle", "90 -", "tap circle", "300 -"]),
     "field_save": (1, "world", LOAD + ["tap cross", "tap cross", "tap circle", "tap cross", "tap cross", "120 -",
-                                       "20 left", "120 -", "tap circle", "tap circle", "240 -"] + circles(62) +
+                                       "20 left", "120 -", "tap circle", "tap circle", "240 -", "talk 62 69"] +
                    ["200 -", "tap triangle", "90 -", "tap up", "tap circle", "90 -", "tap circle", "90 -",
                     "tap circle", "90 -", "tap left", "tap circle", "300 -"]),
 
