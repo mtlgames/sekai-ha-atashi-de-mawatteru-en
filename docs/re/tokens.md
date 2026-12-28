@@ -11,7 +11,7 @@ descriptions by character. Both rule out full English. The files keep their size
 - A private-use character U+E000+n stands for a whole string. Fields hold one token (names) or one token per word
   (descriptions, the word with its trailing space).
 - The strings are in FONT.BIN's glyph offset table (0x44, 65,536 u32), in the entries of characters the game never
-  draws: U+A060-DFFF and U+3400-4DFF, about 90 KB. An entry is the width in pixels (u32), the UTF-16 text, a zero,
+  draws: U+A0C0-DFFF and U+3400-4DFF, about 90 KB. An entry is the width in pixels (u32), the UTF-16 text, a zero,
   padding to 4 bytes. The token's own table entry holds the offset of its pool entry.
 - The font loader (0x08896680) adds the font's address to every nonzero u32 of the table, pool words included. The
   stub subtracts it again.
@@ -27,7 +27,8 @@ a token the hook adds the word's width, less 14 px (`SLACK`: 16 + the 8 px space
 ## Condensed letters
 U+A000-A05F are the ASCII glyphs at 68 percent width, appended to the font. `english.fitted` and `english.tokenise`
 use them for record names, descriptions and message-table lines that are too wide for the tightest window they are
-shown in. Event text (Shift-JIS) can't use them.
+shown in. Event text (Shift-JIS) can't use them. U+A060-A0BF are a second set at 58 percent, which `fitted` takes only
+when the first is still too wide (so far one label: "Weapon" in the 40 px gear list).
 
 ## Event dialogue
 `english.compose` wraps to 348 px and pages by three lines. The speaker's name is colour 6 (`%C006`), the speech colour

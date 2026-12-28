@@ -28,12 +28,17 @@ CONTROL = re.compile(r"%[CTws][0-9]{3}")
 STYLE_GROUP = {1: "dialogue", 3: "dungeon", 7: "narration"}
 PAGE = 3
 TEXT_X = 108
-NARROW, SCALE = 0xA000, 0.68 # condensed letters, for UTF-16 text that is too wide for its window
+NARROW, SCALE = 0xA000, 0.68  # condensed letters, for UTF-16 text that is too wide for its window
+TIGHT, TIGHT_SCALE = 0xA060, 0.58  # for a one-line label that is too wide even so ("Weapon" in the gear list)
 WIDE_NAME = 161  # wider names get a line of their own
 NAME_COLOUR = "%C006"  # the quote marks of the original are gone, so the colour separates name and speech
 NO_NAME = f"%X0004%n%X{TEXT_X:04}"
 SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
-TIGHTER = {"m037_082": 36}  # the count heading of the quest list starts 36 px from the frame
+SPECIAL = {
+    "m037_082": ("list_label", 36, 1),  # the count heading of the quest list starts 36 px from the frame
+    # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)
+    "m037_053": ("undrawn", 84, 1), "m037_054": ("undrawn", 84, 1),
+}
 BLANK = "{blank}"  # counter words after a number: nothing in English
 WORDS = ("_description", "_source")
 
@@ -54,27 +59,38 @@ def boxes():
     return out
 
 
+def with_condensed(font):
+    """The font with both sets of condensed letters added."""
+    return fontbin.Font(font.condensed(NARROW, SCALE)).condensed(TIGHT, TIGHT_SCALE)
+
+
 @cache
 def font():
-    return fontbin.Font(fontbin.Font().condensed(NARROW, SCALE))
+    return fontbin.Font(with_condensed(fontbin.Font()))
 
 
-def narrow(text):
+def narrow(text, base=NARROW):
     """The same text in the condensed letters. The backslash stays: it is a line break."""
-    return "".join(chr(NARROW + ord(c) - 0x20) if "!" <= c <= "~" and c != "\\" else c for c in text)
+    return "".join(chr(base + ord(c) - 0x20) if "!" <= c <= "~" and c != "\\" else c for c in text)
 
 
 def limits(row):
     """[(group, px, lines)] of every window the row is shown in, tightest first."""
-    if row["id"] in TIGHTER:
-        return [("list_label", TIGHTER[row["id"]], 1)]
+    if row["id"] in SPECIAL:
+        return [SPECIAL[row["id"]]]
     return sorted(((g, *boxes()[g]) for g in layout.groups(row["id"], row["box"], row["jp"])), key=lambda x: x[1])
 
 
 def fitted(text, row):
     """One-line UTF-16 text, condensed when its tightest window needs it."""
     limit = limits(row)[0][1]
-    return "".join(narrow(t) if width(t) > limit and "%" not in t else t for t in re.split(r"(\{lf\}|\\)", text))
+
+    def fit(part):
+        if width(part) <= limit or "%" in part:
+            return part
+        return narrow(part) if width(narrow(part)) <= limit else narrow(part, TIGHT)
+
+    return "".join(map(fit, re.split(r"(\{lf\}|\\)", text)))
 
 
 def read_rows():
@@ -239,7 +255,7 @@ def build_english(out, rows=None):
     def apply(path, raw):
         if path in fonts:
             fonts.remove(path)
-            return pool.write(fontbin.Font(raw).condensed(NARROW, SCALE))
+            return pool.write(with_condensed(fontbin.Font(raw)))
         return redraw(leaves.pop(path, raw))
 
     build.build_image(Path(out), apply, system)

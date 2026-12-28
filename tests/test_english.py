@@ -41,6 +41,13 @@ def test_short_speech_stays_on_one_page():
     assert start % english.PAGE == 0
 
 
+def test_labels_are_condensed_only_as_far_as_needed():
+    slot = ROWS["m037_059"]  # the 40 px gear slot
+    ring, shield, weapon = (english.fitted(t, slot) for t in ("Ring", "Shield", "Weapon"))
+    assert ring == "Ring" and shield == english.narrow("Shield")
+    assert weapon == english.narrow("Weapon", english.TIGHT) and english.width(weapon) <= 40
+
+
 def test_codes_take_three_digits():
     assert english.CONTROL.sub("", "%w03015 years") == "15 years"
     assert batches.TOKEN.findall("%w03015 of %s000") == ["%w030", "%s000"]
@@ -51,7 +58,7 @@ def test_token_pool_round_trip():
     pool = strtokens.Pool(english.width)
     token = pool.token("Pointy Blizzard Hat")
     assert pool.token("Pointy Blizzard Hat") == token and token != pool.token("Club")
-    data = pool.write(font.condensed(english.NARROW, english.SCALE))
+    data = pool.write(english.with_condensed(font))
     at, = struct.unpack_from("<I", data, 0x44 + 4 * ord(token))
     raw = data[at + 4:at + 4 + 2 * 20].decode("utf-16le")
     assert raw.split("\0")[0] == "Pointy Blizzard Hat"

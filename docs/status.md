@@ -20,19 +20,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
   output ISO: it passes only after `build.py --marker` and fresh marker shots, not on the English build.
 - **Done (phase 6):** `python -X utf8 tools/phase6_check.py`.
   - Script: 6,979 rows in English, 53 batches, each reviewed by codex, every Critical and Important finding fixed. Story
-    pass: 13 chapters read twice in full; the lines changed after the second read were re-checked on their own.
-  - Engine: string tokens, word wrap and condensed letters (`docs/re/tokens.md`), wrapping and speaker names in
+    pass: a full read by codex of the current text of all 13 chapters, no Critical or Important finding left. A chapter
+    whose text changes needs a new full read, not a check of the changed lines: `batches.py chapters`, `qa_gate.py init`,
+    review, `qa_gate.py verdict ... --polish docs/polish.md`.
+  - `batches.py sync` rewrites the batch outputs in `work/tl/` from the script and checks them; the translators' own
+    files are in `work/tl/submitted/`.
+  - Engine: string tokens, word wrap and two widths of condensed letters (`docs/re/tokens.md`), wrapping and speaker names in
     `tools/english.py`, names in `tbl/names.tsv`, checks in `tools/batches.py lint` (part of `tools/check.py`).
   - Graphics: 31 images, PIC0 and ED.PMF redrawn (`docs/re/graphics.md`). The logo stays Japanese (D10).
   - Cold-boot shots looked at: title, prologue, world map, town prompt, dialogue, field menu and its pages, quest list,
-    town map, inn, food, arms shop, battle menu, field.
+    town map, inn, food, arms shop, battle menu, field; status screen well and poisoned (an icon, no word), gear list.
 - **Next (phase 7):** `romdiff.py`-style check of what the build writes, `jp_left.py`, a test build through
-  `tools/build.py`, `docs/polish.md` (no open notes at the moment).
+  `tools/build.py`, `docs/polish.md` (open Minor notes of the last story read; apply them in one go, then re-read the
+  chapters they change; the "great big fuss" line is in chapters 1, 3 and 5, so change all three alike).
 - **For phase 8:** `tools/debug/shots.py ISO OUT SCENE...` shoots named scenes in parallel (three workers; six ran out of
   memory). English text has other page counts, so scenes that count taps (`scenes.py`: endings, chapters, credits) need
   new counts. `drive.py warp` takes offsets of the original script and maps them to the loaded one.
   ED.PMF was watched in the game (final ending -> credits movie -> title), its last still line only in the file.
-- **Open risks:** not seen in the game yet: the 23 redrawn credits stills (`tools/gfx_credits.py`), battle talk, dungeon signs, dinner screen, name entry, bestiary details,
+- **Open risks:** not seen in the game yet: ": Staggered, No Turn" in battle (the tighter letters), the mimicry result pills, the 23 redrawn credits stills (`tools/gfx_credits.py`), battle talk, dungeon signs, dinner screen, name entry, bestiary details,
   item and gear records in every window, the joins of names and numbers with the words around them (m036, m037, m041).
   The save title and XMB title in a real XMB. Staff name readings are unverified (D15), most doubtful: 二十翔 Sho
   Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季 Natsuki Kawakami, 窪田雄祐 Yusuke Kubota, 岡部嵩広 Takahiro Okabe,

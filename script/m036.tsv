@@ -33,7 +33,7 @@ m036_031	000386	18		：マヒ　行動不能	: Still Paralyzed	battle
 m036_032	000398	12		：酔っ払い	: Drunk	battle
 m036_033	0003A4	14		：睡眠　回復	: Woke Up	battle
 m036_034	0003B2	18		：睡眠　行動不能	: Asleep, No Turn	battle
-m036_035	0003C4	20		：ふらつき行動不能	: Stagger, No Turn	battle
+m036_035	0003C4	20		：ふらつき行動不能	: Staggered, No Turn	battle
 m036_036	0003D8	14		：封印　解除	: Seal Broken	battle
 m036_037	0003E6	14		：沈黙　回復	: Silence Cured	battle
 m036_038	0003F4	22		魔物は、いなくなった	The monsters are gone.	battle

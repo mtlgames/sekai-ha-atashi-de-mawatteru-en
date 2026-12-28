@@ -16,3 +16,5 @@ translation.md: keep name lists and speaker tables out of script/ when a test gl
 translation.md: a review report whose last field is the complete new line can be turned into a fix TSV by script; keep the backticks around the line, or leading spaces are lost.
 emulator-qa.md: a debug warp by file offset breaks once translated text moves the script. Find the instruction by its index in the original script and use that index in the loaded one (tools/debug/drive.py).
 graphics.md: credits burned into a scrolling movie can be redrawn: rebuild the background from frames where the letters are elsewhere, keep frames on disk, not in memory, and re-encode only the changed GOPs (tools/gfx_movie.py, tools/pmf.py).
+translation.md: after a story pass, re-checking only the changed lines does not renew a chapter verdict. Leave Minors for the polish list, fix Critical/Important, and re-read the whole changed chapter.
+pipeline.md: before fighting for pixels on a short status label, check that the game draws it at all: poke the flag in RAM and look (here the status screen uses an icon).

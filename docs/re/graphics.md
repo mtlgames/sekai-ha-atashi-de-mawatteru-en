@@ -9,7 +9,7 @@ and save icon remain independent of the text. Existing saves also retain the old
 ## Japanese to redraw (D5)
 | Where | ID | Text |
 |---|---|---|
-| battle/result UI atlas | 103_0 | レベルアップ, モノマネ獲得, 新しい頭/腕/体/足, 獲得魔法, 今の頭/腕/体/足, element icons 光 炎 氷 地, one-kanji status icons (毒 酔 睡 凍 封 反 沈 パ 強 ...) |
+| battle/result UI atlas | 103_0 | レベルアップ, モノマネ獲得, 新しい頭/腕/体/足, 獲得魔法, 今の頭/腕/体/足, element icons 光 炎 氷 他 (他 is "other", on the green one), one-kanji status icons (毒 酔 睡 凍 封 反 沈 パ 強 ...) |
 | skill-learned banner | 112_0 | パロが敵の呪文を聞き覚えました |
 | dinner screen | 220_0 | 本日のディナー |
 | town signboards | 221_0 | 武器屋, 道具屋, 宿屋, 広場, 怪しい家 |

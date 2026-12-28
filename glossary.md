@@ -21,6 +21,8 @@ Names of monsters, items, gear, spells, attacks, dishes, quests, places and Pout
 - Full-width digits become plain digits. ☆ at the start of a system message stays: `☆ You got the Gate Key.`
 - わがまま is the game's battle and field power: capital `Pout` for the skill ("Pout: Get lost!"), `Pout Points` or `PP`
   for ＷＰ. As a plain adjective about Elise it is "selfish", "spoiled" or "bratty", whatever reads best.
+- Pinky's mimicked parts are Head, Hands, Body and Feet everywhere: menus, result art and Nero's lesson (never arms or
+  legs). The weapon slot is "Weapon". The status 毒 is "Poison", ": Poisoned" after a name (never Toxic).
 - 村長/町長 both are "mayor". The same actor plays every one of them.
 - Voices: docs/style-reference.md.
 

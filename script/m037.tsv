@@ -35,13 +35,13 @@ m037_049	00045E	6		賢さ	Wisdom	com
 m037_050	000464	8		レベル	Level	com
 m037_051	00046C	8		経験値	EXP	com
 m037_052	000474	10		ＮＥＸＴ	NEXT	com
-m037_053	00047E	4		毒	Toxic	com
+m037_053	00047E	4		毒	Poison	com
 m037_054	000482	6		健康	Well	com
 m037_055	000488	12		－－－－－		com
 m037_056	000494	14		モノマネ確認	Mimicry	com
 m037_057	0004A2	8		の装備	's Gear	com
 m037_058	0004AA	16		装備できません	Can't equip this.	com
-m037_059	0004BA	6		武器	Arms	com
+m037_059	0004BA	6		武器	Weapon	com
 m037_060	0004C0	4		盾	Shield	com
 m037_061	0004C4	4		頭	Head	com
 m037_062	0004C8	4		腕	Hands	com

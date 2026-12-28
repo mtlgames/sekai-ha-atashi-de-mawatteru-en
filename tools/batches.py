@@ -21,6 +21,9 @@
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
     python -X utf8 tools/batches.py names                 fill the record names from tbl/names.tsv
+    python -X utf8 tools/batches.py sync                  after review fixes: every batch's output from the script's
+                                                          English by id, then check them all; the translators' own
+                                                          files are kept once, in work/tl/submitted/
 
 Copied from the skill's assets/batches.py; the ADAPTER section is this game's (tests/test_batches.py covers it).
 A line that occurs several times is batched once; merge and fix write its English to every copy.
@@ -241,6 +244,20 @@ def fill_names():
     merge(new, True)
     print(f"no name for: {sorted(missing)}" if missing else "every record name filled")
     return bool(missing)
+
+
+def sync():
+    """Rewrite work/tl/bNNN.out.tsv from script/ and return the batch names."""
+    entries, names = index(), [p.stem for p in existing()]
+    (TL / "submitted").mkdir(exist_ok=True)
+    for name in names:
+        out = TL / f"{name}.out.tsv"
+        kept = TL / "submitted" / out.name
+        if out.exists() and not kept.exists():
+            kept.write_bytes(out.read_bytes())
+        out.write_text("".join(f"{r[0]}\t{entries[r[0]]['en']}\n" for r in read_tsv(TL / f"{name}.tsv")),
+                       encoding="utf-8", newline="\n")
+    return names
 
 
 def spare(jp):
@@ -696,6 +713,8 @@ def main(argv):
         if not bad and not dry:
             merge(dict(rows), True)
         return 1 if bad else 0
+    if cmd == "sync":
+        cmd, args = "check", sync()
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")
     names = [a for a in args if a != "--overwrite"]

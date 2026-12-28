@@ -7,6 +7,11 @@ strings can grow. 545 slots including 61 empty slots and five 64- or 70-characte
 16–20). One zero word follows the offset vector. The size counts from the DTBL magic through the final
 string. Each empty slot occupies four zero bytes. The archive copies have additional alignment after the table.
 
+m037_053 毒 and m037_054 健康 are never drawn (**verified**): no load of index 53 or 54 follows a fetch of bank 37 in the
+EBOOT, and the status screen (0x08856CF0) picks icon 0x1C or 0x1B at (232, 36) from the word at character + 0x14. The
+characters are at `*(0x088E4FF4) + 0x3000C`, 0x7C bytes each. Setting that word to 1 in RAM turned the icon purple with no
+text on the screen (`work/qa/p6fix/poison/`).
+
 ## Record tables (verified: size = 12 + count x record size for every `DTBL` member)
 `TABLE/ALL_TBL.BIN.GZ`: monsters, food, armour, items, spells, places, skills, weapons, quests. Fields are
 **fixed width** (e.g. item names 20 bytes = 9 characters + NUL, descriptions 44 bytes = 21 + NUL).

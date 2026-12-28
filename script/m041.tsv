@@ -28,7 +28,7 @@ m041_025	0003DC	22		移動画面に戻ります。	Return to the travel screen.	
 m041_026	0003F2	10		宿を出る	Exit Inn	shop
 m041_027	0003FC	22		移動画面に戻ります。	Return to the travel screen.	shop
 m041_028	000412	20		お金が足りません。	Not enough money.	shop
-m041_029	000426	36		持ち物がいっぱいなので買えません。	Bag's full. Can't buy that.	shop
+m041_029	000426	36		持ち物がいっぱいなので買えません。	Your bag's full. Can't buy that.	shop
 m041_030	00044A	28		大事な物なので売れません。	Too important to sell.	shop
 m041_031	000466	30		装備している物は売れません。	Can't sell equipped items.	shop
 m041_032	000484	18		商品がありません	Nothing for sale.	shop

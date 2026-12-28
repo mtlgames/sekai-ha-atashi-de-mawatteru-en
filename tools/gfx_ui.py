@@ -251,8 +251,8 @@ def banners(image, old):
 
 # left, top of the pill and its label
 PILLS = [
-    (171, 86, "Current Head"), (171, 102, "Current Arms"), (171, 118, "Current Body"), (171, 134, "Current Feet"),
-    (171, 150, "New Head"), (171, 166, "New Arms"), (1, 155, "New Body"), (75, 155, "New Feet"),
+    (171, 86, "Current Head"), (171, 102, "Current Hands"), (171, 118, "Current Body"), (171, 134, "Current Feet"),
+    (171, 150, "New Head"), (171, 166, "New Hands"), (1, 155, "New Body"), (75, 155, "New Feet"),
     (1, 171, "New Magic"),
 ]
 
@@ -265,7 +265,7 @@ def pills(image, old):
             flat = old.getpixel((left + 68, y))
             for x in range(left + 14, left + 68):
                 image.putpixel((x, y), flat)
-        place(image, text(label, NARROW, 11, ink, aa=False), (left + 14, top + 2, 55, 11))
+        place(image, text(label, NARROW, 10, ink, aa=False), (left + 14, top + 2, 55, 11))
 
 
 def atlas(image):

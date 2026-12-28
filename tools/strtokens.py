@@ -15,7 +15,7 @@ BASE = 0x08804000 - 0x54  # VA - file offset in the ELF
 CAVE = 0x088C0000  # JIS -> UTF-16 table (0x088A4E0C), indexes past 0x7426: no JIS X 0208 code reaches them
 CAVE_END = 0x088C4E00
 FIRST, LAST = 0xE000, 0xF8FF
-POOL = ((0xA060, 0xDFFF), (0x3400, 0x4DFF))  # vacant table entries that hold the strings (A000: condensed letters)
+POOL = ((0xA0C0, 0xDFFF), (0x3400, 0x4DFF))  # vacant table entries that hold the strings (A000-A0BF: condensed letters)
 LIMIT = 500  # UTF-16 units in the expansion buffer
 FONT = 0x68  # text object -> font data
 
