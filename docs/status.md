@@ -31,9 +31,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **For phase 8:** `tools/debug/shots.py ISO OUT SCENE...` shoots named scenes in parallel (three workers; six ran out of
   memory). English text has other page counts, so scenes that count taps (`scenes.py`: endings, chapters, credits) need
   new counts. `drive.py warp` takes offsets of the original script and maps them to the loaded one.
-- **Open risks:** not seen in the game yet: battle talk, dungeon signs, dinner screen, name entry, bestiary details,
+  ED.PMF was watched in the game (final ending -> credits movie -> title), its last still line only in the file.
+- **Open risks:** not seen in the game yet: the 23 redrawn credits stills (`tools/gfx_credits.py`), battle talk, dungeon signs, dinner screen, name entry, bestiary details,
   item and gear records in every window, the joins of names and numbers with the words around them (m036, m037, m041).
-  The save title and XMB title in a real XMB. Staff name readings are unverified (D15). The voice of one pair of
+  The save title and XMB title in a real XMB. Staff name readings are unverified (D15), most doubtful: 二十翔 Sho
+  Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季 Natsuki Kawakami, 窪田雄祐 Yusuke Kubota, 岡部嵩広 Takahiro Okabe,
+  大和恵子 Keiko Yamato. ED.PMF has slight background residue behind the letters at frames 671-836, 1235-1304 and
+  1890; its first build takes about 5 minutes and 1.9 GB of disk, then it is cached in `work/gfx/out/movie/`. The voice of one pair of
   tutorial choices (s004_05B94 to s004_060E0) was matched to its questions by order only.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the GUI PPSSPP (`tools/ppsspp/`, default key map); headless input is verified.

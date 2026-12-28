@@ -14,3 +14,5 @@ pipeline.md: Python's \d matches full-width digits. Write [0-9] in regexes for A
 pipeline.md: a game's own wrap limit can be wider than the drawn pane. Break the lines in the build when a text is shown in only one window.
 translation.md: keep name lists and speaker tables out of script/ when a test globs script/*.tsv; tbl/ is a better home.
 translation.md: a review report whose last field is the complete new line can be turned into a fix TSV by script; keep the backticks around the line, or leading spaces are lost.
+emulator-qa.md: a debug warp by file offset breaks once translated text moves the script. Find the instruction by its index in the original script and use that index in the loaded one (tools/debug/drive.py).
+graphics.md: credits burned into a scrolling movie can be redrawn: rebuild the background from frames where the letters are elsewhere, keep frames on disk, not in memory, and re-encode only the changed GOPs (tools/gfx_movie.py, tools/pmf.py).
