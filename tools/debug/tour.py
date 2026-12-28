@@ -11,6 +11,7 @@ A scene whose folder is newer than the ISO is skipped (--force runs it again). E
 Text is forced, not translated, for this: records are copied over the ones a screen shows, list lengths and flags are set
 in the emulator's RAM. The disc image is the shipped one."""
 import argparse
+import hashlib
 import pickle
 import struct
 import sys
@@ -205,7 +206,19 @@ def prepare(iso):
     (out_dir(iso) / "data.pkl").write_bytes(data)
 
 
-def run(name, iso):
+def sha1(iso):
+    with open(iso, "rb") as f:
+        return hashlib.file_digest(f, "sha1").hexdigest()
+
+
+def ran_on(folder):
+    """SHA-1 of the image the scene last passed on, or None."""
+    done = folder / "done"
+    return done.read_text(encoding="utf-8").split("\n")[0] if done.exists() else None
+
+
+def run(name, iso, image):
+    """Run one scene. `image`: the SHA-1 of the iso, kept in the scene's file `done`."""
     import tour_scenes
     LEAVES[str(iso)], names, tour_scenes.SLOTS = pickle.loads((out_dir(iso) / "data.pkl").read_bytes())
     save, scene = tour_scenes.SCENES[name]
@@ -218,7 +231,7 @@ def run(name, iso):
         tour.write(numbers() if names else {})
     if tour.problems:
         raise ValueError(f"{len(tour.problems)} problems\n" + "\n".join(tour.problems[:20]))
-    (tour.out / "done").write_text(f"{time.time() - start:.0f} s\n", encoding="utf-8")
+    (tour.out / "done").write_text(f"{image}\n{time.time() - start:.0f} s\n", encoding="utf-8")
     return f"{name}: {tour.count} shots, {len(tour.shown)} rows, {tour.game.f} frames, {time.time() - start:.0f} s"
 
 
@@ -236,17 +249,16 @@ def main():
     args = ap.parse_args()
     iso = args.iso.resolve()
     write_strings()
-    todo, failed = [], []
-    for name in args.scenes or tour_scenes.SCENES:
-        done = out_dir(iso) / name / "done"
-        if args.force or args.scenes or not done.exists() or done.stat().st_mtime < iso.stat().st_mtime:
-            done.unlink(missing_ok=True)
+    todo, failed, image = [], [], sha1(iso)
+    for name in args.scenes or [s for s in tour_scenes.SCENES if s not in tour_scenes.SCRATCH]:
+        if args.force or args.scenes or ran_on(out_dir(iso) / name) != image:
+            (out_dir(iso) / name / "done").unlink(missing_ok=True)
             todo.append(name)
     if todo:
         with ProcessPoolExecutor(1) as pool:
             pool.submit(prepare, iso).result()
     with ProcessPoolExecutor(args.jobs) as pool:
-        jobs = {pool.submit(run, name, iso): name for name in todo}
+        jobs = {pool.submit(run, name, iso, image): name for name in todo}
         for job in as_completed(jobs):
             try:
                 print(job.result(), flush=True)

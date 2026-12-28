@@ -116,6 +116,32 @@ def test_readback_catches_missing_and_wrong_english():
     assert any("system" in p for p in problems)
 
 
+def test_readback_catches_bytes_behind_the_possessive():
+    """The slot of "'s" holds A0 and zeros: anything after them was once accepted."""
+    _, data, slots = next(s for s in extract.sources() if extract.ELF in s[0])
+    rows = english.read_rows()
+    slot = next(s for s in slots if s.key == "e0E57D8")
+    for tail, wrong in ((bytes(slot.size - 1), 0), (b"\0A".ljust(slot.size - 1, b"\0"), 1)):
+        built = bytearray(data)
+        built[slot.offset:slot.offset + slot.size] = b"\xa0" + tail
+        problems = []
+        verify_build.readback(extract.ELF, data, bytes(built), [slot], rows, [], [], problems)
+        assert len(problems) == wrong, problems
+
+
+def test_owner_token_must_stay_free():
+    """The possessive is a token without an entry; a pool that runs on into it is an error."""
+    data = bytearray(0x44 + 4 * 65536)
+    text = 0x44 + 4 * strtokens.POOL[0][0]  # one pool entry: width, "A", zero
+    struct.pack_into("<IHH", data, text, english.token_width("A"), ord("A"), 0)
+    for last, wrong in ((ord(strtokens.OWNER) - 1, 0), (ord(strtokens.OWNER), 1)):
+        for code in range(strtokens.FIRST, last + 1):
+            struct.pack_into("<I", data, 0x44 + 4 * code, text)
+        problems = []
+        verify_build.pool_strings(bytes(data), problems, "font")
+        assert len(problems) == wrong, problems[:3]
+
+
 def test_scan_finds_japanese_without_the_extractor():
     text = "こんにちは".encode("utf-16le") + bytes(2)
     assert verify_build.japanese_in(extract.RECORD + "005", bytes(16) + text)

@@ -6,7 +6,6 @@
 4. no text runs into another or off the screen (overlap.py), centred texts are centred (docs/centred.tsv, inkbox.py)
 5. every contact sheet has a current verdict "ok" or "fixed" (qa_gate.py), docs/polish.md has no open line
 """
-import hashlib
 import subprocess
 import sys
 from pathlib import Path
@@ -29,12 +28,24 @@ def tour_problems():
     """Scenes that failed, never ran, or ran on another build."""
     sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/debug")]
     import tour_scenes
-    toured = ROOT / "work/qa/tour/build.sha1"  # written by sheets.py once every scene has run on the image
-    if not toured.exists() or toured.read_text().strip() != hashlib.sha1((ROOT / ISO).read_bytes()).hexdigest():
-        yield "the tour ran on another build (tour.py, then sheets.py)"
+    from tour import ran_on, sha1
+    image = sha1(ROOT / ISO)
     for name in tour_scenes.SCENES:
-        if name not in tour_scenes.SCRATCH and not (ROOT / "work/qa/tour" / name / "done").exists():
-            yield f"scene {name} failed or never ran"
+        if name not in tour_scenes.SCRATCH and (was := ran_on(ROOT / "work/qa/tour" / name)) != image:
+            yield f"scene {name} " + ("ran on another build" if was else "failed or never ran")
+
+
+def sheet_problems():
+    """Sheets the manifest does not know, and scenes whose shots are newer than their sheets."""
+    known = {Path(line.split("\t")[1]).name
+             for line in (ROOT / "work/qa/manifest.tsv").read_text(encoding="utf-8").splitlines() if "\t" in line}
+    sheets = {p.name: p.stat().st_mtime for p in (ROOT / "work/qa/sheets").glob("*.png")}
+    for name in sorted(sheets.keys() - known):
+        yield f"sheet {name} is not in the manifest (qa_gate.py init)"
+    for done in (ROOT / "work/qa/tour").glob("*/done"):
+        times = [at for name, at in sheets.items() if name.rsplit("_", 1)[0] == done.parent.name]
+        if times and min(times) < done.stat().st_mtime:
+            yield f"the sheets of {done.parent.name} are older than its last run (sheets.py)"
 
 
 def centred_problems():
@@ -49,7 +60,7 @@ def centred_problems():
 
 
 def main():
-    failed = list(tour_problems()) + list(centred_problems())
+    failed = [*tour_problems(), *sheet_problems(), *centred_problems()]
     for args in (("tools/verify_build.py",),
                  (SKILL, "emu.py", ISO, "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt", "--smoke"),
                  (SKILL, "textcover.py", "work/qa/tour", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"),

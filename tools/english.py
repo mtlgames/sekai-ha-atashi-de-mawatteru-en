@@ -57,6 +57,9 @@ SPECIAL = {
     **{f"m036_{n:03d}": ("mimic_line", 208, 1) for n in range(42, 80)},  # x40, frame at x252
     # what a mimicked part can do: the mimicry page writes it from x56, frame at x252 (in a battle's banner any width fits)
     **{f"r007_{n:03d}_000": ("skill", 190, 1) for n in range(592)},
+    # "Warpenguin Kaiser's Hands" has 174 px on the page of a battle's mimicry: these three take the narrowest letters
+    "r017_016_000": ("mimic_title", 92, 1), "r017_017_000": ("mimic_title", 102, 1),
+    "r017_019_000": ("mimic_title", 97, 1),
     # quests that ask for finds: the page "You found an item." writes the name from x32, "Left" at x192
     **{f"r000_{n:03d}_000": ("quest_found", 155, 1) for n in GATHER},
     "m043_030": ("price_label", 60, 1),  # the price starts 64 px to the right of it (item book)

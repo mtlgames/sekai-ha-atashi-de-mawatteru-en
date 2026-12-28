@@ -158,7 +158,8 @@ end:
 # The mimicry screen (0x08875B08, 0x088871D4, 0x088886A0) writes monster name + fragment 0E57D8 ("no") and, 57 px at
 # most, a body part behind it, in 174 px. That fragment is now byte A0: its empty cell in the conversion table gives
 # OWNER, a token without an entry, and the stub (`owner`) writes "'s ", in narrower letters throughout for a long name.
-# A "/name" line of that screen with 14 letters or more is narrowed too (`done`).
+# A "/name" line of that screen with 14 letters or more is narrowed too (`done`). Letters that are narrow already (a name
+# stored so) stay as they are. `owner` does not look at t9: these lines have about 30 of the buffer's 500 units.
 OWNER = "\uf8fe"
 CELL = 0x088A4F4C  # conversion table, codes A0 and A1
 # single words: {address: (original, new)}. The item catalog writes an element's two-digit value 16 px behind its name

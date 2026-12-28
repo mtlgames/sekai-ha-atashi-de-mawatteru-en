@@ -86,11 +86,11 @@ def test_speaker_names_stay_on_screen():
 def test_mimicry_heading_fits():
     """Every monster's "name's Hands" and "/name" on the mimicry screen, narrowed as the token stub does it."""
     rows = english.read_rows()
-    names = {row["en"] for key, row in rows.items() if key.startswith("r017")}
+    names = {row["en"]: english.fitted(row["en"], row) for key, row in rows.items() if key.startswith("r017")}
     part = max(english.width(rows[f"m036_{n:03d}"]["en"]) for n in range(94, 98))
     assert rows["e0E57D8"]["en"] == "'s" and names
-    for name in names:
-        assert re.fullmatch(r"[ -~]+", name)
+    for plain, name in names.items():  # `name` as stored: some are in narrow letters already
+        assert re.fullmatch(r"[ -~]+", plain)
         assert english.width(strtokens.joined(name + strtokens.OWNER)) + part <= 174, name
         assert english.width(strtokens.joined("／" + name)) <= 160, name
     assert strtokens.joined("Grassbug" + strtokens.OWNER) == "Grassbug's "

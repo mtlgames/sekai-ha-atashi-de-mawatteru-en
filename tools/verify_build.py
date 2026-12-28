@@ -154,7 +154,7 @@ def pool_strings(data, problems, name):
     """{token: string} of a built FONT.BIN; each entry's width and place are checked, the rest of the pool is zero."""
     table_ = struct.unpack_from("<65536I", data, 0x44)
     out, taken, code = {}, [], strtokens.FIRST
-    while code <= strtokens.LAST and table_[code]:
+    while code < ord(strtokens.OWNER) and table_[code]:  # OWNER and what follows it must stay without an entry
         at = table_[code]
         end = at + 4
         while data[end:end + 2] not in (b"\0\0", b""):
@@ -286,6 +286,9 @@ def readback(path, old, new, slots, rows, pools, glyphs, problems):
         except (ValueError, UnicodeError) as e:
             problems.append(f"{path} {was.key}: cannot read: {e}")
             continue
+        rest = slice(now.offset + len(raw), now.offset + now.size)
+        if was.key.startswith("e") and english_ and new[rest].strip(b"\0") and new[rest] != old[rest]:
+            problems.append(f"{path} {was.key}: bytes left behind the end of the text")
         if was.key.startswith("r") and english_:
             tokens = [c for c in text if strtokens.FIRST <= ord(c) <= strtokens.LAST]
             for c in tokens:

@@ -141,28 +141,32 @@ def mimic(t):
     until(t, "m036_098", most=20, shots="win")
     t.shot("learned")
 
-    def again(label):  # the question and back: the screen is written anew
-        t.do("tap circle", "30 -")
-        t.shot(f"{label}_ask")
-        t.do("tap cross", "30 -")
-        t.shot(label)
+    t.do("tap circle", "30 -")
+    t.shot("ask")
+    t.do("tap cross", "30 -")
+    battle = t.game.u32(0x088E936C)
+    t.poke(0x08879528, "I", 0)  # else: no part left to learn, the battle ends
+
+    def again():
+        t.poke(battle + 0x1C, "I", 0x2F)  # the state that looks for a part to learn and draws the page
+        t.poke(battle, "I", 0)
+        t.do("90 -")
 
     names = tour.Records(t, 17)
     rows = english.read_rows()
     widest = sorted(names.filled(), key=lambda n: -english.width(rows[f"r017_{n:03d}_000"]["en"]))[:4]
-    for part, n in zip((94, 95, 96, 97), widest):
+    for part, n in zip((95, 96, 97, 94), widest):  # head, hands, body, feet in the place of "Head"
         t.message(36, 94, part)
         names.put(128, n)
-        again(f"name{n}")
+        again()
+        t.shot(f"name{n}")
+        if f"r017_{n:03d}_000" not in t.drawn():
+            raise ValueError(f"name {n} not drawn")
     names.put(128, 128)
-    battle = t.game.u32(0x088E936C)
-    t.poke(0x08879528, "I", 0)  # else: no part left to learn, the battle ends
     for n in range(42, 80):
         for slot in (42, 44, 46, 54, 56, 58, 61, 66, 76, 79):  # "can't equip", one per part
             t.message(36, slot, n)
-        t.poke(battle + 0x1C, "I", 0x2F)  # the state that looks for a part to learn and draws the page
-        t.poke(battle, "I", 0)
-        t.do("90 -")
+        again()
         t.shot(f"line{n}")
         if f"m036_{n:03d}" not in t.shown:
             raise ValueError(f"line {n} not drawn")
