@@ -30,3 +30,7 @@ emulator-qa.md: a scene that forces a state must check that the strings it is ab
 emulator-qa.md: `timeout` around an emulator run looks like a crash of the game, and a hung emulator keeps the ISO open: the next build fails with PermissionError.
 platform-psp.md: menus may draw from a loader thread with a 4 KB stack; a text hook with a big stack buffer must be checked there.
 emulator-qa.md: tour workers that each read the disc hold 650 MB; read it once in a process of its own and hand over what is needed.
+emulator-qa.md: `vqa.py --jp` pairs of 12-tile sheets come back "unreadable at sheet scale": pair only small sheets, or compare the flagged tiles yourself.
+emulator-qa.md: a text log proves a string was drawn, not that a shot shows it: a loading bubble was "covered" in every scene and visible in none.
+platform-psp.md: a pane may be cleared one column short of its width; ink in the last column then stays on every later entry. Look for the same mark on many shots.
+emulator-qa.md: a second independent review pass found defects the first one missed (a name in the credits against the script); it costs about ten minutes for 500 sheets.

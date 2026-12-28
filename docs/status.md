@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (not started). `python -X utf8 tools/build.py` writes the English ISO, with a signed
-  EBOOT, all graphics and the ending movie.
+- **Phase:** 9. Release (not started). Phase 8 is done. `python -X utf8 tools/build.py` writes the English ISO, with a
+  signed EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
   proportional, has ASCII); graphics survey (`docs/re/graphics.md`).
@@ -43,20 +43,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Left from the phase 7 reviews (Minor, not fixed):** the description lint counts wrapped rows but not the width of
   each line (and wraps at 150 px, insertion at 152); 23 non-Japanese source rows have no English and no keep reason;
   `verify_build.py` doesn't check the built XMB title's length field; the pre-commit check runs tests and lint only.
-- **Next (phase 8):** tour the changed scenes with the debug tool, visual QA verdicts through codex, `qa_gate.py`.
-  The name-entry grid keeps its kana pages beside the Latin ones (input, not text): look at it in the game.
-  `docs/polish.md` ends with 16 waived Minor notes; take them in only if their chapter changes anyway.
-- **For phase 8:** `tools/debug/shots.py ISO OUT SCENE...` shoots named scenes in parallel (three workers; six ran out of
-  memory). English text has other page counts, so scenes that count taps (`scenes.py`: endings, chapters, credits) need
-  new counts. `drive.py warp` takes offsets of the original script and maps them to the loaded one.
-  ED.PMF was watched in the game (final ending -> credits movie -> title), its last still line only in the file.
-- **Open risks:** not seen in the game yet: ": Staggered, No Turn" in battle (the tighter letters), the mimicry result pills, the 23 redrawn credits stills (`tools/gfx_credits.py`), battle talk, dungeon signs, dinner screen, name entry, bestiary details,
-  item and gear records in every window, the joins of names and numbers with the words around them (m036, m037, m041).
-  The save title and XMB title in a real XMB. Staff name readings are unverified (D15), most doubtful: 二十翔 Sho
-  Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季 Natsuki Kawakami, 窪田雄祐 Yusuke Kubota, 岡部嵩広 Takahiro Okabe,
-  大和恵子 Keiko Yamato. ED.PMF has slight background residue behind the letters at frames 671-836, 1235-1304 and
-  1890; its first build takes about 5 minutes and 1.9 GB of disk, then it is cached in `work/gfx/out/movie/`. The voice of one pair of
-  tutorial choices (s004_05B94 to s004_060E0) was matched to its questions by order only.
+- **Done (phase 8):** `python -X utf8 tools/phase8_check.py`. It reads what the tour left in `work/qa/` (not in git): after
+  any change to the build run, in this order, `tools/debug/tour.py --jobs 4` (all scenes, about an hour), `tools/debug/sheets.py`,
+  `qa_gate.py init` and `todo`, `vqa.py codex` on the chunks, then the check. An unchanged sheet keeps its verdict.
+  - Every script row was drawn by a scene or has a reason in `docs/text_unshown.tsv`; no text runs into another
+    (`overlap.py`, exceptions in `docs/overlap_ok.tsv`); centred boxes are in `docs/centred.tsv`.
+  - `tools/debug/unseen_calls.py` lists text calls in the code whose position no scene has logged. What it still lists was
+    looked at: windows that slide (same text at another x), and the two entries under "Not reached" in `docs/re/debug.md`.
+  - Found and fixed in the game: element names and mimicry labels against their values, "can't equip" lines, long skill
+    names on the mimicry pages, quest names on the page of a find, the inn's Pout line, a word that left the item pane,
+    letter edges that stayed on the item pane, the bag's "you must keep it" box, the gap after the fake crests' mark.
+  - Visual review by codex: 503 sheets, every one with an ok, none open.
+  - Seen once, not explained: in one tour of an earlier build PPSSPP ended by itself while events02 loaded the save. The
+    scene passed when run again, and 40 loads in a row passed. In a later tour scenes stopped with MemoryError because the
+    PC was short of memory, which may be the cause of both: run the event scenes with `--jobs 1` or 2 when others work.
+  - Pictures: `docs/re/graphics.md` says which scene shows each redrawn one.
+- **Next (phase 9):** `assets/release.py` of the skill into `tools/`, agent playtesters over every chapter
+  (`references/emulator-qa.md`), 4 page screenshots, README. Set the phase's real version in its check.
+- **Open risks:** never seen on a screen: the two save dialogs for a full or missing Memory Stick, the title in a real
+  XMB, the name entry screen (the game never opens it). The Vixen's sign (483_35D78) is not legible in the game.
+  Staff name readings are unverified (D15), most doubtful: 二十翔 Sho Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季
+  Natsuki Kawakami, 窪田雄祐 Yusuke Kubota, 岡部嵩広 Takahiro Okabe, 大和恵子 Keiko Yamato. ED.PMF has slight background
+  residue behind the letters at frames 671-836, 1235-1304 and 1890; its first build takes about 5 minutes and 1.9 GB of
+  disk, then it is cached in `work/gfx/out/movie/`. The voice of one pair of tutorial choices (s004_05B94 to s004_060E0)
+  was matched to its questions by order only.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the GUI PPSSPP (`tools/ppsspp/`, default key map); headless input is verified.
 - **Waiting on the user:** nothing.

@@ -115,10 +115,10 @@ def shop_refusals(t):
 
 
 def shop_lines(t):
-    """The shop's other questions and answers, read in the place of "Buy it?"."""
+    """The shop's other questions and answers, read in the place of "Buy it?". 42 and 44 are the inn's: inn_hungry."""
     in_shop(t, [0], 99999)
     t.do("tap circle", "60 -")
-    for n in [39, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 42, 44, 46, 89]:
+    for n in [39, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 46, 89]:
         t.message(41, 39, n)
         t.do("tap circle", "40 -")
         t.shot(f"line{n}")

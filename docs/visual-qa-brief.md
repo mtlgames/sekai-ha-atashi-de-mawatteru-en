@@ -64,6 +64,10 @@ Standing non-bugs, `ok`:
   a sheet's last tile (the next sheet goes on with it);
 - a header that starts over the edge of Elise's portrait ("Elise's Gear", "I hate this area!"), and the cursor's tip
   touching "Weapon": the original's layout, and the text is on top;
+- compared with the original's own shots, where they are the same: "Description: Item 35" and "Item 36" (two unused
+  items); the empty panes beside the repeated "Bat Drumstick" in `menu_items_kept`; the last two rows left over on the
+  last page of `pouts`; "Pearl of Thirst" and "Restores one ally's HP" in `quest_items`;
+- a "++" that wraps to the next line without its item ("Cat Dress / ++") in the bestiary's equipment lists;
 - `tips`: the loading bubble held over the field, so its portrait stands on the field's button help;
 - a battle window without its text in the one frame after it opens (`battle_status`, `battle_starts`);
 - `Crest’` with the mark: the fake crests; the mark is the joke;
