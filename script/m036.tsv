@@ -91,7 +91,7 @@ m036_089	00083E	10		属性選択	Element	battle
 m036_090	000848	14		アイテム選択	Items	battle
 m036_091	000856	14		わがまま選択	Pouts	battle
 m036_092	000864	20		は、実は弱かった！	 was just a wimp!	battle
-m036_093	000878	58		※何かわがままを言いたいけれど{lf}　　　まだ思いつかない！	* You want to pout about something,{lf}but nothing comes to mind yet!	battle
+m036_093	000878	58		※何かわがままを言いたいけれど{lf}　　　まだ思いつかない！	* You feel a Pout coming on,{lf}but nothing comes to mind yet!	battle
 m036_094	0008B2	4		頭	Head	battle
 m036_095	0008B6	4		体	Body	battle
 m036_096	0008BA	4		腕	Hands	battle

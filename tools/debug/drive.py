@@ -16,6 +16,7 @@ from skill import SKILL  # noqa: E402
 
 sys.path.append(str(Path(SKILL) / "scripts"))
 import psp  # noqa: E402
+import rls  # noqa: E402
 
 ISO = ROOT / "rom" / "Sekai ha Atashi de Mawatteru.iso"
 
@@ -67,8 +68,26 @@ class Game:
         return self.u32(VM_GLOBAL) + THREADS + i * 0x64
 
     def warp(self, offset):
-        """Point thread 0 at file offset `offset` of the loaded script. It runs once the open message is dismissed."""
-        self.write(self.thread() + 4, struct.pack("<I", self.u32(SCRIPT_BASES) + offset))
+        """Point thread 0 at `offset` of the loaded script, given as the offset in the original file: a translated
+        script has the same instructions at other offsets. It runs once the open message is dismissed."""
+        base = self.u32(SCRIPT_BASES)
+        data = self.mem(base, self.u32(base + 32))  # header word 8 is the file size, rounded up to 16
+        for tail in (0, 4, 8, 12):
+            try:
+                code = rls.Script(data[:len(data) - tail]).code
+                break
+            except (ValueError, struct.error):
+                if tail == 12:
+                    raise
+        for script in rls.load_all().values():
+            if [i.op for i in script.code] == [i.op for i in code[:len(script.code)]]:
+                index = next((n for n, i in enumerate(script.code) if i.off == offset), None)
+                if index is None:
+                    raise ValueError(f"no instruction at {offset:#x}")
+                break
+        else:
+            raise ValueError("the loaded script matches no original")
+        self.write(self.thread() + 4, struct.pack("<I", base + code[index].off))
 
     def message(self):
         return self.mem(MESSAGE, 0x1000).decode("utf-16-le", "replace").split("\0")[0]

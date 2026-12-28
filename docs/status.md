@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). Last build is a diagnostic marker ISO. Signed EBOOT and cold boot passed.
+- **Phase:** 7. Insert, fit, check (not started). `python -X utf8 tools/build.py` writes the English ISO, with a signed
+  EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
   proportional, has ASCII); graphics survey (`docs/re/graphics.md`).
@@ -11,23 +12,29 @@ Updated at the end of every session. Keep it to what the next session needs; his
   string in the game's box. Gaps: dungeons and boss battles not reached, table strings not in the viewer, no save
   editor (details in debug.md).
 - **Done (phase 3):** `python -X utf8 -m pytest -q tests/test_identity.py` rebuilds 492 files directly from the
-  dump, checks 2675 leaf paths and compares the entire ISO byte for byte. `tools/build.py` takes a leaf callback
-  in `build_image`. Keep the unchanged callback in the test when wiring in edits. See `docs/re/containers.md`.
-- **Done (phase 4):** `python -X utf8 -m pytest -q tests/test_extract.py` passed all six tests against the dump.
-  6,979 text rows plus 419 data rows in `script/`, 15,285 physical slots including duplicates. See
-  `docs/re/extraction.md` for keys, codecs, data exclusions and scan limits. `tools/extract.py` reads directly
-  from the ISO. The EBOOT kana maps are conversion tables, the keyboard grids are in MESS_TBL 042.
-- **Done (phase 5):** `python -X utf8 tools/marker_check.py` verified 6,979 IDs across 14,419 physical text
-  slots, 54 groups and 39 proof screens. `boxes.py` reported zero problems. See `docs/re/markers.md` for the
-  signed build, cold boots, RAM probes and limits. Rebuilding requires fresh shots. Sampled menus and events read
-  FIRST.BIN. `tools/build.py --marker` wrote `build/sekai-atashi_en.iso` (SHA-1
-  `f9cf0381ff46fcfef86a2436128b7e1a7095e049`). Without that flag the build is still the identity build.
-- **Next (phase 6):** use `docs/boxes.tsv`, `tools/layout.py` and `tools/fontbin.py` to set up batches,
-  word wrapping and glossary checks before dispatch. Translate script and graphics, run independent reviews
-  including story review, and wire the phase-6 check. See `docs/re/graphics.md` and `docs/decisions.md`.
-- **Open risks:** paired glyphs proved a 12-character label in a 9-unit inventory field. Test the final pair
-  set, other readers and RAM usage. Check composed prompts, names, variable widths and late-game layouts in
-  English. XMB metadata uses the save-title budget as a proxy. ED.PMF needs a video re-encode.
+  dump, checks 2675 leaf paths and compares the entire ISO byte for byte. See `docs/re/containers.md`.
+- **Done (phase 4):** `python -X utf8 -m pytest -q tests/test_extract.py`. 6,979 text rows plus 419 data rows in
+  `script/`, 15,285 physical slots including duplicates. See `docs/re/extraction.md`. The test wants only extracted
+  files in `script/`, so the name and speaker lists are in `tbl/`.
+- **Done (phase 5):** `python -X utf8 tools/marker_check.py`, with the limits in `docs/boxes.tsv`. It reads the default
+  output ISO: it passes only after `build.py --marker` and fresh marker shots, not on the English build.
+- **Done (phase 6):** `python -X utf8 tools/phase6_check.py`.
+  - Script: 6,979 rows in English, 53 batches, each reviewed by codex, every Critical and Important finding fixed. Story
+    pass: 13 chapters read twice in full; the lines changed after the second read were re-checked on their own.
+  - Engine: string tokens, word wrap and condensed letters (`docs/re/tokens.md`), wrapping and speaker names in
+    `tools/english.py`, names in `tbl/names.tsv`, checks in `tools/batches.py lint` (part of `tools/check.py`).
+  - Graphics: 31 images, PIC0 and ED.PMF redrawn (`docs/re/graphics.md`). The logo stays Japanese (D10).
+  - Cold-boot shots looked at: title, prologue, world map, town prompt, dialogue, field menu and its pages, quest list,
+    town map, inn, food, arms shop, battle menu, field.
+- **Next (phase 7):** `romdiff.py`-style check of what the build writes, `jp_left.py`, a test build through
+  `tools/build.py`, `docs/polish.md` (no open notes at the moment).
+- **For phase 8:** `tools/debug/shots.py ISO OUT SCENE...` shoots named scenes in parallel (three workers; six ran out of
+  memory). English text has other page counts, so scenes that count taps (`scenes.py`: endings, chapters, credits) need
+  new counts. `drive.py warp` takes offsets of the original script and maps them to the loaded one.
+- **Open risks:** not seen in the game yet: battle talk, dungeon signs, dinner screen, name entry, bestiary details,
+  item and gear records in every window, the joins of names and numbers with the words around them (m036, m037, m041).
+  The save title and XMB title in a real XMB. Staff name readings are unverified (D15). The voice of one pair of
+  tutorial choices (s004_05B94 to s004_060E0) was matched to its questions by order only.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the GUI PPSSPP (`tools/ppsspp/`, default key map); headless input is verified.
 - **Waiting on the user:** nothing.
