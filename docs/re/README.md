@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| containers.md | archives, gzip, FIRST.BIN copies, free space, EBOOT | verified; live copy guessed |
+| script.md | event script bytecode (Shift-JIS), offsets, control codes, box limits | verified from disassembly and roundtrip; not yet in the emulator |
+| tables.md | message and record tables, EBOOT strings | verified; record field list guessed |
+| font.md | FONT.BIN proportional font | verified |
+| graphics.md | every image and movie with text | verified by eye; marker tour still to come |
