@@ -1,8 +1,10 @@
 """The scenes of tour.py: {name: (save it boots with, function of a Tour)}.
 
 Lists are filled through the inventory, discovery flags and record swaps; every page and every opened entry is shot."""
+import collections
 import functools
 import re
+import struct
 
 import drive
 import scenes
@@ -10,7 +12,6 @@ import tour
 import viewer
 
 import english  # noqa: E402
-import extract  # noqa: E402
 
 LOAD, MAP, TOWN = scenes.LOAD, scenes.MAP, scenes.TOWN
 FIELD = scenes.FIELD + ["tap cross", "90 -"]
@@ -18,7 +19,8 @@ INN = TOWN + ["20 left", "90 -", "tap circle", "200 -", "tap circle", "90 -"]
 MENU = MAP + ["tap triangle", "60 -"]
 STEP = "20 40"  # a cursor move: frames held, frames after
 
-MONSTERS = 0x306D8  # from *(VM_GLOBAL): discovery bits
+SLOTS = {}  # the event strings of the dump, {id: extract.Slot}: tour.run fills it
+MONSTERS = 0x306D8 # from *(VM_GLOBAL): discovery bits
 POUTS = 0x306AC     # known Pouts, one bit each (event command 4A sets them)
 SPELLS = tour.PARTY + 0x1C  # known spells, one bit each
 PP = 0x2E426        # s16 maximum, s16 now (read at 0x08851690, from *(VM_GLOBAL) + 0x40)
@@ -79,6 +81,50 @@ def shop(t, steps, menu, name):
         t.do(*[f"tap down {STEP}"] * (n + 1))
 
 
+def in_shop(t, bag, money):
+    """The item shop's menu, cursor on its first entry."""
+    t.do(*TOWN)
+    t.poke(t.vm + tour.MONEY, "I", money)
+    t.inventory(bag)
+    t.do("20 left", "90 -", "20 left", "90 -", "tap circle", "200 -")
+    until(t, "m041_006")
+
+
+def shop_refusals(t):
+    """No money, a full bag, nothing to sell, a thing that can't be sold."""
+    in_shop(t, [0, 40, 81, 1001, 2060], 0)
+    steps(t, "tap circle", "tap circle", "tap circle", "tap cross", "tap cross")
+    t.poke(t.vm + tour.MONEY, "I", 99999)
+    t.inventory([1] * 104)
+    steps(t, "tap circle", "tap circle", "tap circle", "tap circle", "tap cross", "tap cross")
+    t.inventory([0, 40, 81, 1001, 2060])
+    t.do("tap down 20 40")
+    t.shot("sell_menu")
+    t.do("tap circle", "60 -")
+    for n in range(5):
+        t.shot(f"sell{n}")
+        t.do("tap circle", "40 -")
+        t.shot(f"sell{n}_ask")
+        t.do("tap circle", "40 -")
+        t.shot(f"sell{n}_answer")
+        t.do(f"tap down {STEP}")
+    t.do("tap cross", "60 -", "tap cross", "60 -")
+    t.inventory([])
+    t.do("tap circle", "60 -")
+    t.shot("empty")
+
+
+def shop_lines(t):
+    """The shop's other questions and answers, read in the place of "Buy it?"."""
+    in_shop(t, [0], 99999)
+    t.do("tap circle", "60 -")
+    for n in [39, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 42, 44, 46, 89]:
+        t.message(41, 39, n)
+        t.do("tap circle", "40 -")
+        t.shot(f"line{n}")
+        t.do("tap cross", "40 -")
+
+
 def strong(t, bag=range(12)):
     """High HP, MP and PP, every spell and Pout, and a bag with these items."""
     member = t.vm + tour.PARTY
@@ -89,32 +135,47 @@ def strong(t, bag=range(12)):
     t.inventory(bag)
 
 
-def fight(t):
+def mimic(t):
+    """Win with the slime along: she may take over the monster's looks and skill."""
+    fight(t, friend=True)
+    until(t, "m036_098", most=20, shots="win")
+    t.shot("learned")
+
+    def again(label):  # the question and back: the screen is written anew
+        t.do("tap circle", "30 -")
+        t.shot(f"{label}_ask")
+        t.do("tap cross", "30 -")
+        t.shot(label)
+
+    names = tour.Records(t, 17)
+    rows = english.read_rows()
+    widest = sorted(names.filled(), key=lambda n: -english.width(rows[f"r017_{n:03d}_000"]["en"]))[:4]
+    for part, n in zip((94, 95, 96, 97), widest):
+        t.message(36, 94, part)
+        names.put(128, n)
+        again(f"name{n}")
+    names.put(128, 128)
+    for n in range(42, 80):
+        for slot in (42, 58):
+            t.message(36, slot, n)
+        again(f"line{n}")
+    t.do("tap circle", "30 -", "tap circle", "60 -")
+    t.shot("mimicked")
+    t.do("tap circle", "60 -")
+    t.shot("after")
+
+
+def fight(t, hp=901, until_row="m036_081", most=14, friend=False):
     """From the field save into a battle, up to the first choice of command."""
     t.do(*LOAD, "300 -")
     strong(t)
+    if friend:
+        companions(t)
+    t.poke(t.vm + tour.PARTY + 0x26, "H", hp)  # a battle keeps its own copy
     t.do("tap down", "tap circle", "200 -")
     for _ in range(7):
         t.do("20 down", "100 -", "tap circle", "100 -")
-    until(t, "m036_081", most=14, shots="start")
-
-
-def find_pp(t):
-    """Scratch: which halfword does the menu show as PP?"""
-    t.do(*LOAD, "300 -", "tap cross", "90 -")
-    places = [*range(0x30180, 0x30240, 2), *range(tour.PARTY + 0x10, tour.PARTY + 0x24, 2),
-              *range(tour.PARTY + 0x36, tour.PARTY + 0x7C, 2)]
-    for first in range(0, len(places), 12):
-        old = {at: t.game.mem(t.vm + at, 2) for at in places[first:first + 12]}
-        for n, at in enumerate(old):
-            t.poke(t.vm + at, "H", 71 + n)
-        t.log.take()
-        t.do("tap triangle 20 60")
-        drawn = [(r.x, r.y, r.text) for r in t.log.take() if r.x < 480 and r.text.strip("　").isdigit()]
-        print("PP?", hex(places[first]), drawn, flush=True)
-        t.do("tap cross 20 40")
-        for at, data in old.items():
-            t.game.write(t.vm + at, data)
+    until(t, until_row, most=most, shots="start")
 
 
 def battle_menus(t):
@@ -135,6 +196,508 @@ def battle_menus(t):
     t.shot("run")
 
 
+def battle_empty(t):
+    """Magic and items with none to use."""
+    fight(t)
+    t.poke(t.vm + SPELLS, "I", 0)
+    t.inventory(())
+    for command, name in ((1, "magic"), (3, "item")):
+        t.do(*[f"tap right {STEP}"] * (command if command == 1 else 2), "tap circle", "30 -")
+        t.shot(f"no_{name}")
+        t.do("tap circle", "30 -")
+        t.shot(f"no_{name}_closed")
+
+
+def ending(t, n, taps):
+    """The scene that closes chapter n + 1, one shot for each tap (the last one goes on to the credits)."""
+    t.do(*LOAD, "tap circle", "120 -", f"warp {scenes.ENDINGS[n]:x}")
+    for k in range(taps):
+        t.do("tap circle 20 70")
+        t.shot(f"{k:03d}")
+
+
+def stress(t):
+    """The largest numbers and the widest names the game can hold, on every page of the menu."""
+    t.do(*FIELD)
+    strong(t)
+    companions(t)
+    for member in (0, 1):
+        at = t.vm + tour.PARTY + member * tour.MEMBER
+        t.poke(at + 0x24, "H", 99)
+        t.poke(at + 0x26, "8H", 9999, 9999, 999, 999, 999, 999, 999, 999)
+    t.poke(t.vm + PP, "HH", 999, 999)
+    t.poke(t.vm + tour.MONEY, "I", 9999999)
+    rows = english.read_rows()
+
+    def widest(table, count):
+        at = tour.dtbl.FIELDS[table][1][0]
+        return sorted(tour.distinct(t.iso, table),
+                      key=lambda n: -english.width(rows.get(f"r{table:03d}_{n:03d}_{at:03d}", {"en": ""})["en"]))[:count]
+
+    bag = [*widest(6, 2), *(1000 + n for n in widest(33, 3)), *(2000 + n for n in widest(5, 4)),
+           *(4000 + n for n in widest(35, 1))]
+    t.inventory(bag)
+    t.do("tap triangle", "60 -")
+    for page in range(5):
+        t.shot(f"menu{page}")
+        t.do("tap circle", "60 -")
+        t.shot(f"page{page}")
+        for k in range(8 if page == 2 else 3):
+            t.do(f"tap down {STEP}")
+            t.shot(f"page{page}_{k}")
+        t.do("tap rtrigger", "40 -")
+        t.shot(f"page{page}_other")
+        t.do("tap cross", "60 -", f"tap down {STEP}")
+
+
+def plaza(t):
+    """Every place of the town map: its name plate, then inside."""
+    t.do(*TOWN)
+    t.shot("map")
+    for way in ("up", "down", "left", "right"):
+        t.do(f"20 {way}", "90 -")
+        t.shot(way)
+        t.do("tap circle", "200 -")
+        t.shot(f"{way}_in")
+        for k in range(4):
+            t.do("tap circle", "60 -")
+            t.shot(f"{way}_in{k}")
+        for k in range(4):
+            t.do("tap cross", "60 -")
+        t.shot(f"{way}_out")
+
+
+def companions(t, who=(1,)):
+    """1: Pinky the slime, 2: Paro join (byte +0x10 of a character record)."""
+    for n in who:
+        t.poke(t.vm + tour.PARTY + n * tour.MEMBER + 0x10, "I", 1)
+
+
+def readers(t, addr, size, frames, keys=(), most=200, write=False):
+    """Count (pc, ra) of the reads (or writes) of a memory range during `frames` frames."""
+    ws, seen = t.game.run.ws, collections.Counter()
+    ws.call("memory.breakpoint.add", address=addr, size=size, enabled=True, log=False, read=not write, write=write)
+    t.game.run.press(set(keys))
+    t.game.f += frames
+    target = t.game.run.base + round(t.game.f * drive.psp.FRAME_US)
+    try:
+        while len(seen) < most and sum(seen.values()) < 4 * most:
+            status = ws.call("cpu.status")
+            if status["us"] >= target - 100:
+                break
+            if status["stepping"]:
+                ws.call("cpu.runUntilTime", us=target)
+            t.game.run.wait_stop(target)
+            regs = ws.call("cpu.getAllRegs")["categories"][0]
+            named = dict(zip(regs["registerNames"], regs["uintValues"]))
+            seen[hex(ws.call("cpu.status")["pc"]), hex(named["ra"])] += 1
+    finally:
+        ws.call("memory.breakpoint.remove", address=addr, size=size)
+    return seen
+
+
+def stacks(t, frames, keys=()):
+    """Bytes of each short-lived thread's stack that were never used (0xFF fill), looked at after every frame."""
+    seen = {}
+    t.game.run.press(set(keys))
+    for n in range(frames):
+        t.game.f += 1
+        t.game.run.run_to(t.game.f)
+        if n == 20:
+            t.game.run.press(set())
+        for thread in t.game.run.ws.call("hle.thread.list")["threads"]:
+            if thread["name"] not in ("idle0", "idle1", "user_main", "SceWaveMain"):
+                base, size = thread["initialStack"], thread["currentStackSize"]
+                raw = t.game.mem(base, size)[16:]
+                key = (thread["name"], hex(base), hex(size), hex(thread["entry"]))
+                seen[key] = min(len(raw) - len(raw.lstrip(b"\xff")), seen.get(key, size))
+    return seen
+
+
+def inject(t, *words):
+    """Run script instructions (u32 words) on the main script thread, then idle. Needs a Viewer."""
+    view = viewer.Viewer(t.game)
+    code = struct.pack(f"<{len(words)}I", *words)
+    code += struct.pack("<III", 4, 5, viewer.SCRATCH + len(code))
+    t.game.write(view.at, code)
+    t.poke(t.game.thread() + 4, "I", view.at)
+    t.do("tap circle 20 20")
+
+
+def open_page(t, page, bag=(0, 1, 2, 3, 1001, 2001, 2193, 2090, 2270, 2210)):
+    """The menu in the field with a companion, the cursor on `page`, then the page."""
+    t.do(*FIELD)
+    strong(t, bag)
+    t.poke(t.vm + tour.PARTY + 0x26, "HH", 1, 902)  # something to heal
+    companions(t)
+    t.do("tap triangle", "60 -")
+    for n in range(page + 1):
+        t.shot(f"menu{n}")
+        if n < page:
+            t.do(f"tap down {STEP}")
+    t.do("tap circle", "60 -")
+    t.shot("page")
+
+
+def steps(t, *moves):
+    """Shoot after each move."""
+    for n, move in enumerate(moves):
+        t.do(move, "40 -")
+        t.shot(f"{n:02d}_{move.split()[1] if ' ' in move else move}")
+
+
+def menu_status(t):
+    open_page(t, 0)
+    steps(t, "tap rtrigger", "tap circle", "tap down 20 40", "tap circle", "tap cross", "tap cross")
+
+
+def menu_gear(t):
+    """Each of the seven slots: its candidates, one put on, one taken off."""
+    open_page(t, 1)
+    steps(t, "tap rtrigger", "tap rtrigger")
+    for slot in range(7):
+        t.do("tap circle", "40 -")
+        t.shot(f"slot{slot}_list")
+        t.do(f"tap down {STEP}")
+        t.shot(f"slot{slot}_second")
+        t.do("tap circle", "40 -")
+        t.shot(f"slot{slot}_chosen")
+        t.do(f"tap down {STEP}")
+
+
+def menu_items(t):
+    """Potion on someone, an item thrown away, a worn one that can't be; then an empty bag."""
+    open_page(t, 2)
+    steps(t, "tap circle", "tap circle", "tap circle", "tap circle", "tap cross", "tap square", "tap circle",
+          "tap circle", "tap cross", "tap cross")
+
+
+def menu_items_kept(t):
+    """An important thing and gear: use, throw away."""
+    open_page(t, 2, (40, 2060, 60, 81, 4000))
+    for n in range(5):
+        for button in ("circle", "square"):
+            t.do(f"tap {button}", "40 -")
+            t.shot(f"item{n}_{button}")
+            t.do("tap circle", "40 -")
+            t.shot(f"item{n}_{button}_yes")
+        t.do(f"tap down {STEP}")
+
+
+def menu_items_empty(t):
+    open_page(t, 2, ())
+
+
+def menu_magic(t):
+    open_page(t, 3)
+    steps(t, "tap circle", "tap circle", "tap circle", "tap cross", "tap rtrigger", "tap circle", "tap cross")
+
+
+def menu_town(t):
+    """The menu in a town: items and magic can't be used there."""
+    t.do(*TOWN)
+    strong(t)
+    t.do("tap triangle", "60 -")
+    for n in range(4):
+        t.shot(f"menu{n}")
+        t.do(f"tap down {STEP}")
+    t.do(f"tap up {STEP}", "tap circle", "60 -", "tap circle", "40 -")
+    t.shot("cast")
+
+
+def terrains(t):
+    """Every kind of ground, with its text, behind the first entry of the Pout "I hate this area!"."""
+    t.do(*LOAD, "300 -")
+    strong(t)
+    cells(t, 5)
+    ground = tour.Records(t, 12)
+    for n in ground.filled():
+        ground.put(5, n)
+        t.do("tap cross", "90 -", "tap square", "90 -", "tap circle", "60 -")
+        t.shot(f"ground{n:02d}")
+        t.do("tap cross", "60 -")
+
+
+def inn_night(t):
+    """Dinner, then a night at the inn, with a save."""
+    t.do(*TOWN)
+    t.poke(t.vm + tour.MONEY, "I", 99999)
+    t.do("20 left", "90 -", "tap circle", "200 -")
+    until(t, "m041_012")
+    for n in range(4):
+        t.shot(f"menu{n}")
+        t.do(f"tap down {STEP}")
+    t.do("tap circle", "60 -")
+    t.shot("food")
+    for n in range(4):
+        t.do("tap circle", "40 -")
+        t.shot(f"meal{n}")
+    t.do(f"tap down {STEP}")
+    for n in range(20):
+        t.do("tap circle", "40 -")
+        t.shot(f"night{n}")
+
+
+def act(t, command, label, pick=0, most=30, only_banner=False):
+    """One turn: command `command` (0 attack .. 5 run), entry `pick` of its list. Shoots what the turn writes, or with
+    only_banner the first thing alone (t.banner: its rows)."""
+    shots = 0
+    t.do(*[f"tap right {STEP}"] * command, "tap circle 20 40", *[f"tap down {STEP}"] * pick)
+    if 0 < command < 4:
+        t.do("tap circle 20 40")
+    t.log.take()
+    if command < 4:
+        t.do("tap circle 10 10")  # the target
+    for n in range(most):
+        t.game.step(20)
+        if t.log.rows:
+            if only_banner and shots:
+                t.last = t.log.take()
+            else:
+                t.shot(f"{label}_{n:02d}")
+            if not shots:
+                t.banner = t.drawn()
+            shots += 1
+            if {"m036_081", "m036_039", "m036_008"} & t.drawn():
+                return
+
+
+def refill(t):
+    """HP, MP and PP back up, so a battle can go on."""
+    t.poke(t.vm + tour.PARTY + 0x26, "HHHH", 901, 902, 903, 904)
+    t.poke(t.vm + PP, "HH", 99, 98)
+
+
+STATUS = [1, 5, 7, *range(12, 38)]  # m036 rows drawn after a fighter's name
+
+
+def battle_status(t):
+    """Every "Name: condition" line: the Pout "Hush" silences the enemy, and its message slots show row n instead."""
+    fight(t)
+    for n in STATUS:
+        for slot in (4, 18, 22):
+            t.message(36, slot, n)
+        refill(t)
+        act(t, 2, f"status{n:03d}", pick=1)
+
+
+def banner_names(iso):
+    """Distinct names of every enemy action, skill and spell (r007, r016, r023, r015)."""
+    rows, names = english.read_rows(), {}
+    for table in (7, 16, 23, 15):
+        at = tour.dtbl.FIELDS[table][1][0]
+        for n in tour.distinct(iso, table):
+            text = rows.get(f"r{table:03d}_{n:03d}_{at:03d}", {}).get("en")
+            if text:
+                names.setdefault(text, (table, n))
+    return names
+
+
+def banners(t, part, parts=4):
+    """Every action name in the banner of a turn: the spell Heal takes each name in turn."""
+    names = sorted(banner_names(t.iso).values())[part::parts]
+    fight(t)
+    action = tour.Records(t, 16)  # the banner reads the action table: 4 is what the spell Heal does
+    for table, n in names:
+        action.name(4, tour.record_text(t.iso, table, n)[0])
+        refill(t)
+        act(t, 1, f"r{table:03d}_{n:03d}", only_banner=True)
+        if not any(f"r{table:03d}_{n:03d}_" in key for key in t.banner):
+            t.problems.append(f"r{table:03d}_{n:03d}: not in the banner")
+
+
+CELLS = 0x2E45C  # field cells: place * 0x60 + row * 12 + column
+DUNGEON = 0x32   # cell values from here on are dungeon entrances
+
+
+def cells(t, value, place=0):
+    t.poke(t.vm + CELLS + place * 0x60 + 48, "B", 2)  # the gate down stays where it is
+    for row in range(4):
+        t.poke(t.vm + CELLS + place * 0x60 + row * 12, "3B", *[value] * 3)
+
+
+def field_messages(t):
+    """Every line the field can answer with, in the box of "You find nothing."."""
+    t.do(*LOAD, "300 -")
+    strong(t)
+    cells(t, 5)
+    t.do("tap cross", "90 -")
+    for n in [8, 5, 9, 15, *range(19, 30), 36, 52, 53]:
+        t.message(38, 8, n)
+        t.do("tap circle", "60 -")
+        t.shot(f"message{n:02d}")
+        t.do("tap circle", "40 -")
+
+
+def field_pout(t, n):
+    """Pout `n` of the field used for real: its own menu, the question and the answer."""
+    t.do(*LOAD, "300 -")
+    strong(t)
+    cells(t, 5)
+    t.poke(t.vm + 0x301B0, "4h", 0, 3, 1, 2)
+    t.poke(t.vm + 0x301CC, "h", 2)
+    t.poke(t.vm + PP, "HH", 199, 199)
+    t.do("tap cross", "90 -", "tap square", "90 -", *[f"tap down {STEP}"] * n)
+    t.shot("list")
+    for k in range(4):
+        t.do("tap circle", "30 -")
+        t.shot(f"step{k}")
+        t.do("60 -")
+        t.shot(f"step{k}_later")
+
+
+def enter_dungeon(t):
+    t.do(*LOAD, "300 -")
+    strong(t, [0, 1, 2, 3, 1001, 2001, 4000])
+    cells(t, DUNGEON)
+    t.do("tap cross", "90 -", "tap circle", "120 -")
+
+
+def dungeon(t):
+    """The way in, every question, floor name and message, map mode, Pouts and healing."""
+    enter_dungeon(t)
+    t.shot("enter")
+    t.do("tap circle", "200 -")
+    t.shot("arrive")
+    t.do("tap circle", "tap circle", "90 -")
+    t.shot("floor")
+    for key, label in (("rtrigger", "map"), ("square", "pouts"), ("cross", "heal"), ("triangle", "menu")):
+        t.do(f"tap {key}", "90 -")
+        t.shot(label)
+        t.do("tap cross", "90 -")
+    for n in [*range(0, 9), *range(11, 16), *range(28, 36)]:
+        t.message(39, 8, n)
+        t.do("tap ltrigger", "60 -")
+        t.shot(f"message{n:02d}")
+        t.do("tap cross", "60 -")
+
+
+def floors(t):
+    """Each floor name, on arrival."""
+    for n in range(18, 28):
+        if n == 18:
+            enter_dungeon(t)
+        t.message(39, 18, n)
+        t.do("tap circle", "240 -", "tap circle", "tap circle", "90 -")
+        t.shot(f"floor{n}")
+        t.do("tap ltrigger", "60 -", "tap circle", "240 -", "tap circle", "120 -")
+        t.shot(f"again{n}")
+
+
+def tips(t):
+    """Every loading line: all of them read as line n on the way into the town and out again (circle all the way)."""
+    t.do(*LOAD, "300 -")
+    for n in range(16):
+        for slot in range(16):
+            t.message(44, slot, n)
+        t.log.take()
+        for k in range(600):
+            t.game.step(4, ["circle"] if k % 20 < 5 else [])
+            if any(r.x == r.y == 0 for r in t.log.rows):  # drawn into a texture, then moved
+                break
+        else:
+            raise ValueError(f"no loading screen for line {n}")
+        t.game.step(4)
+        t.shot(f"tip{n:02d}")
+        t.do("60 -")
+
+
+def travel(t, land):
+    inject(t, 0x3A, 20, 4, 0x3E, land, 0x30, 0x3A, 0, 4)
+    t.game.step(180)
+
+
+def lands(t, land):
+    """The world map of one land, and every place name behind its first place."""
+    travel(t, land)
+    t.shot("map")
+    t.do("tap circle", "60 -")
+    t.shot("ask")
+    t.do("tap cross", "60 -")
+    places, first = tour.Records(t, 34), {1: 0, 2: 11, 3: 22, 4: 33}[land]
+    for n in [n for n in places.filled() if first <= n < first + 11]:
+        for slot in range(first, first + 11):
+            places.put(slot, n)
+        t.do(f"tap left {STEP}", f"tap right {STEP}", "tap circle", "60 -")
+        t.shot(f"place{n:02d}")
+        t.do("tap cross", "60 -")
+        t.shot(f"label{n:02d}")
+
+
+def town_quests(t, part):
+    """Town quests in the list, seven at a time, each opened."""
+    ids = tour.distinct(t.iso, 0)
+    ids = ids[part * 24:(part + 1) * 24]
+    t.do(*FIELD)
+    for start in range(0, len(ids), 7):
+        group = ids[start:start + 7]
+        t.poke(t.vm + 0x301B0, f"{2 * len(group)}h", *[v for n in group for v in (n, 3)])
+        t.poke(t.vm + 0x301CC, "h", len(group))
+        t.do("tap rtrigger", "90 -")
+        for n in group:
+            t.shot(f"quest{n:03d}")
+            t.do(f"tap down {STEP}")
+        t.do("tap cross", "60 -")
+
+
+def quest_items(t):
+    """The names of quest items (r025) in the bag's list."""
+    names = tour.distinct(t.iso, 25)
+    t.do(*MAP)
+    t.inventory(range(8))
+    items = tour.Records(t, 6)
+    for start in range(0, len(names), 8):
+        for target, source in enumerate(names[start:start + 8]):
+            items.name(target, tour.record_text(t.iso, 25, source)[0])
+        t.do("tap triangle", "60 -", "tap down", "tap down", "tap circle", "60 -")
+        t.shot(f"items{start:02d}")
+        t.do("tap cross", "60 -", "tap cross", "60 -")
+
+
+def save_menu(t):
+    """System page: save, load, delete, and every message of the save code in the question's place."""
+    t.do(*MAP, "tap triangle", "60 -", *[f"tap down {STEP}"] * 5, "tap circle", "60 -")
+    for n in range(3):
+        t.shot(f"system{n}")
+        t.do("tap circle", "120 -")
+        t.shot(f"open{n}")
+        t.do("tap cross", "120 -", f"tap down {STEP}")
+
+
+def battle_end(t):
+    """Win with a level gained."""
+    fight(t)
+    t.poke(t.vm + tour.PARTY + 0x20, "I", 19)
+    t.do("tap circle 20 40")
+    t.log.take()
+    t.do("tap circle 10 10")
+    for n in range(60):
+        t.game.step(30)
+        t.shot(f"win{n:02d}")
+        if n > 14:
+            t.do("tap circle 10 20")
+        if "m040_000" in t.drawn():
+            break
+
+
+def battle_lose(t):
+    """The party falls: game over, then the choice of a penalty."""
+    fight(t, hp=1, until_row="m036_006", most=20)
+    for n in range(4):
+        t.shot(f"penalty{n}")
+        t.do(f"tap down {STEP}")
+    t.do("tap circle", "60 -")
+    t.shot("picked")
+
+
+def battle_run(t):
+    fight(t)
+    t.do(*[f"tap right {STEP}"] * 5, "tap circle 20 10")
+    for n in range(12):
+        t.game.step(30)
+        t.shot(f"run{n:02d}")
+
+
 def bestiary(t):
     """Every monster: 13 pages of names, then every description window (the text swapped behind one model)."""
     t.do(*LOAD, *scenes.SCENES["bestiary"][2][1:], "tap circle", "120 -")
@@ -151,7 +714,7 @@ def bestiary(t):
     t.do("tap circle", "90 -", "tap triangle", "60 -")
     t.shot("model")
     for record in monsters.filled():
-        monsters.put(0, record)
+        monsters.put(128, record)  # the first name of the last page is monster 128
         t.do("tap triangle 20 20", "tap triangle 20 30")
         t.shot(f"text{record}")
 
@@ -162,9 +725,11 @@ def bag(t, part):
            for record in tour.distinct(t.iso, table)]
     ids = ids[part * 80:(part + 1) * 80]
     t.do(*MAP)
-    t.inventory(ids)
-    t.do("tap triangle", "60 -", "tap down", "tap down", "tap circle", "60 -")
-    entries(t, "item", len(ids))
+    for start in range(0, len(ids), 10):  # the list shows ten things at most
+        t.inventory(ids[start:start + 10])
+        t.do("tap triangle", "60 -", "tap down", "tap down", "tap circle", "60 -")
+        entries(t, f"item{start // 10}_", len(ids[start:start + 10]))
+        t.do("tap cross", "60 -", "tap cross", "60 -")
 
 
 def spells(t):
@@ -240,13 +805,14 @@ def catalog(t):
 
 def probe(t):
     """Scratch scene: commands from work/qa/probe.txt (first line: nothing). For finding routes."""
+    names = {**globals(), "t": t}
     lines = (drive.ROOT / "work/qa/probe.txt").read_text(encoding="utf-8").splitlines()
     for line in lines:
         word, _, rest = line.partition(" ")
         if word == "shot":
             t.shot(rest)
         elif word == "py":
-            exec(rest, {**globals(), "t": t})
+            exec(rest, names)
         elif line:
             t.do(line)
 
@@ -269,8 +835,7 @@ def grouped(strings):
 def events(t, picked):
     """Messages in the game's own box, every page. The game's buffer must hold the English line."""
     rows = english.read_rows()
-    slots = {slot.key: slot for _, _, found in extract.sources() for slot in found
-             if slot.key[0] == "s" and slot.key in rows and rows[slot.key]["en"]}
+    slots = {key: slot for key, slot in SLOTS.items() if key in rows and rows[key]["en"]}
     view = viewer.Viewer(t.game)
     t.log.take()
     for ins, keys in picked:
@@ -318,22 +883,44 @@ def event_part(t, n):
     events(t, found[n * size:(n + 1) * size])
 
 
-def event_sample(t):
-    """A few of each message style, the longest first: to check the viewer's timing."""
-    styles = {}
-    for ins, keys in event_messages():
-        styles.setdefault((ins.op, ins.args[0][1] if ins.op == 0x25 else 0), []).append((ins, keys))
-    rows = english.read_rows()
-    events(t, [m for (op, style), group in styles.items() if (op, style) != (0x25, 1)
-               for m in sorted(group, key=lambda m: -len(rows[m[1][0]]["en"]))[:5]])
-
-
+SCRATCH = {"probe"}  # for finding routes: not part of the tour
 SCENES = {
     "probe": ("field", probe),
-    "find_pp": ("field", find_pp),
+    **{f"banners{n}": ("field", functools.partial(banners, part=n)) for n in range(4)},
+    **{f"land{n}": ("world", functools.partial(lands, land=n)) for n in range(1, 5)},
+    **{f"town_quests{n}": ("field", functools.partial(town_quests, part=n)) for n in range(2)},
+    "field_messages": ("field", field_messages),
+    **{f"field_pout{n}": ("field", functools.partial(field_pout, n=n)) for n in range(7)},
+    "dungeon": ("field", dungeon),
+    "floors": ("field", floors),
+    "tips": ("field", tips),
+    "quest_items": ("world", quest_items),
+    "save_menu": ("world", save_menu),
+    "battle_status": ("field", battle_status),
+    "battle_end": ("field", battle_end),
+    "battle_lose": ("field", battle_lose),
+    "battle_run": ("field", battle_run),
+    "mimic": ("field", mimic),
+    "menu_status": ("field", menu_status),
+    "menu_gear": ("field", menu_gear),
+    "menu_items": ("field", menu_items),
+    "menu_items_kept": ("field", menu_items_kept),
+    "menu_items_empty": ("field", menu_items_empty),
+    "menu_magic": ("field", menu_magic),
+    "menu_town": ("field", menu_town),
+    "terrains": ("field", terrains),
+    "shop_refusals": ("field", shop_refusals),
+    "shop_lines": ("field", shop_lines),
+    "inn_night": ("field", inn_night),
+    "item_shop": ("field", functools.partial(shop, steps=["20 left", "90 -", "20 left", "90 -"], menu="m041_006",
+                                             name="item")),
     "battle_menus": ("field", battle_menus),
+    "battle_empty": ("field", battle_empty),
+    **{f"ending{n + 1}": ("world", functools.partial(ending, n=n, taps=taps))
+       for n, taps in enumerate((150, 150, 150, 220))},
+    "stress": ("field", stress),
+    "plaza": ("field", plaza),
     "arms_shop": ("field", functools.partial(shop, steps=["20 down", "90 -"], menu="m041_000", name="arms")),
-    "event_sample": ("world", event_sample),
     **{f"events{n:02d}": ("world", functools.partial(event_part, n=n)) for n in range(EVENT_PARTS)},
     "bestiary":("field", bestiary),
     "catalog": ("field", catalog),

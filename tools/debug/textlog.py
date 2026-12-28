@@ -25,8 +25,12 @@ STUB = 0x088C0400
 POINTER = 0x088C05F0  # where the next record goes; 0 = off
 BUFFER, END = 0x088C0600, 0x088C4C00
 CHUNK = 20  # frames between two looks at the buffer
+# Where text may be drawn from ($sp). user_main has 256 KB at the top of RAM. A menu's loader thread has 4 KB at
+# 0x09F9C400; the token stub (0x420 bytes) and the drawing under it were seen to write 0x700 of them (write
+# breakpoints), so at least half must be free on entry.
+STACKS = ((0x09FC0000, 0x0A000000), (0x09F9CC00, 0x09F9D400))
 
-# Free here: $v0, $v1, $t4-$t9. $a0-$a3 are the arguments. Record: x, y, flags (u32 each), UTF-16, zero, padding.
+# Free here: $v0, $v1, $t4-$t9. $a0-$a3 are the arguments. Record: x, y, flags, $sp (u32 each), UTF-16, zero, padding.
 SOURCE = """
     lui $t4, 0x88c
     lw $t5, 0x5f0($t4)
@@ -47,7 +51,8 @@ SOURCE = """
     sw $t6, 4($t5)
     lw $t6, 0x38($a0)
     sw $t6, 8($t5)
-    addiu $t5, $t5, 12
+    sw $sp, 12($t5)
+    addiu $t5, $t5, 16
     move $t7, $a1
     addiu $t8, $zero, 500
 copy:
@@ -80,6 +85,7 @@ class Drawn(NamedTuple):
 class TextLog:
     def __init__(self, game):
         self.game, self.rows = game, []
+        self.looks = []  # the rows of each look at the buffer: a screen is drawn within one
         first, second = struct.unpack("<II", game.mem(ENTRY, 8))
         if (first, second) == strtokens.DISPLACED[ENTRY]:
             onward = "addiu $sp, $sp, -0x50\nsw $ra, 0x2c($sp)\nj 0x08896C60\nnop"
@@ -107,19 +113,24 @@ class TextLog:
         end = self.game.u32(POINTER)
         if end == BUFFER:
             return
+        before = len(self.rows)
         data = self.game.mem(BUFFER, end - BUFFER)
         self.game.write(POINTER, struct.pack("<I", BUFFER))
         if end >= 0x088C4800:
             raise ValueError("text log full: look at it more often")
         at = 0
         while at < len(data):
-            x, y, align = struct.unpack_from("<iiI", data, at)
-            at += 12
+            x, y, align, stack = struct.unpack_from("<iiII", data, at)
+            at += 16
             stop = at
             while data[stop:stop + 2] != b"\0\0":
                 stop += 2
-            self.rows.append(Drawn(x / 64, y / 64, align & 15, data[at:stop].decode("utf-16-le", "replace")))
+            text = data[at:stop].decode("utf-16-le", "replace")
+            if not any(low <= stack < high for low, high in STACKS) and any("\ue000" <= c <= "\uf8ff" for c in text):
+                raise ValueError(f"tokens drawn on a small stack: sp {stack:08X}, {text!r}")
+            self.rows.append(Drawn(x / 64, y / 64, align & 15, text))
             at = (stop + 2 + 3) & ~3
+        self.looks.append(self.joined(self.rows[before:]))
 
     def take(self):
         """The strings drawn since the last call, each string and place once. Characters drawn one by one next to
@@ -170,7 +181,7 @@ class Names:
         return re.sub(r"[\\\n\r ]+", " ", text).strip()
 
     def expand(self, text):
-        return "".join(self.pool.get(c, c) for c in text)
+        return strtokens.joined("".join(self.pool.get(c, c) for c in text))
 
     def spans(self, rows, most=40):
         """The script rows held by each drawn row. The game draws a wrapped description word by word, so runs of
@@ -201,6 +212,8 @@ class Names:
 
     def ids(self, text):
         """The rows whose English is this drawn text (a text shared by several rows returns them all)."""
+        if strtokens.OWNER in text:
+            return ["e0E57D8", *self.ids(text.partition(strtokens.OWNER)[0])]
         text = self.plain(self.expand(text))
         found = list(self.whole.get(text, ()))
         return found or [key for pattern, key in self.parts if pattern.fullmatch(text)]

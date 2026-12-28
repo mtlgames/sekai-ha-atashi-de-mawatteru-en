@@ -40,6 +40,17 @@ SPECIAL = {
     "m038_058": ("ability_detail", 152, 1), "m038_059": ("ability_detail", 152, 1),
     # command hints: a second line may run up to the button hints at x303
     **{f"m036_{n:03d}": ("battle_command", 352, 2) for n in range(81, 87)},
+    # the field's and dungeon's pop-up: "%X0136%Y0090%R13" is 13 cells from x136, broken by character, 3 lines
+    # (in the field the results of a Pout, m038_020-029, are one line in the help bar instead)
+    **{f"m038_{n:03d}": ("popup", 208, 2) for n in (5, 8, 9, 15, 19, 52, 53)},
+    "m036_006": ("penalty_title", 208, 1),  # x163, frame at x375
+    "m038_036": ("quest_ask", 300, 1),  # x77, box to x385
+    "m038_011": ("list_label", 36, 1), "m038_033": ("list_label", 36, 1),  # x244, frame at x283
+    **{f"m039_{n:03d}": ("popup", 208, 2) for n in (*range(9), *range(11, 16), *range(28, 36))},
+    **{f"m039_{n:03d}": ("floor", 68, 1) for n in range(18, 28)},  # plaque x200..281 with corners
+    "m038_034": ("pout_count", 104, 1),  # its number stands at x144
+    # Pouts with a menu of their own are its title too: x54 to the PP plate at x226
+    **{f"r014_{n:03d}_000": ("pout_title", 170, 1) for n in (0, 2, 6)},
     "m043_030": ("price_label", 60, 1), # the price starts 64 px to the right of it (item book)
     "m041_069": ("price_head", 36, 1),  # shop list: x260, the comparison pane starts at x300
     # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)
@@ -145,9 +156,15 @@ def wrap(text, limit):
     return out
 
 
+def lead(en):
+    """Control codes before the first [Name]: a pause, not a line of its own (it left the first row empty)."""
+    found = re.match(r"((?:%[A-Za-z][0-9]+)+) ?\[", en)
+    return found[1] if found else ""
+
+
 def segments(en):
     """[(speaker or None, text)]"""
-    parts = TAG.split(en)
+    parts = TAG.split(en[len(lead(en)):])
     out = [(None, parts[0].strip(" "))] if parts[0].strip(" ") else []
     return out + [(parts[i], parts[i + 1].strip(" ")) for i in range(1, len(parts), 2)]
 
@@ -193,7 +210,7 @@ def compose(row, en=None):
     tail = re.search(r"\\*$", row["jp"])[0]
     lines = [(f"{NAME_COLOUR}%X0004%n{name}%C000%X{column(name):04}" if name else NO_NAME if name == "" else "") + line
              for name, line in pages(row, en)]
-    return "\\".join(lines) + tail
+    return lead(en) + "\\".join(lines) + tail
 
 
 def compose_jp(row):
@@ -227,7 +244,8 @@ def tokenise(row, pool):
         broken = [re.findall(r"\S+ ?", line) for line in wrap(en, groups[0][1])]
         if sum(map(len, broken)) + len(broken) - 1 <= capacity(row["id"], row["box"]):
             lines = broken
-    return "\\".join("".join(pool.token(w) if len(w) > 1 else w for w in line) for line in lines)
+    # every word ends with its space, the last one too: the wrap hook takes the space's 8 px off again
+    return "\\".join("".join(pool.token(w.rstrip() + " ") if len(w) > 1 else w for w in line) for line in lines)
 
 
 def encode(slot, row, pool):
@@ -236,6 +254,8 @@ def encode(slot, row, pool):
         return tokenise(row, pool).encode(slot.encoding)
     if slot.key.startswith("m"):
         return fitted(row["en"], row).replace("{lf}", "\n").replace("{cr}", "\r").encode(slot.encoding)
+    if slot.key == "e0E57D8" and row["en"] == "'s":
+        return b"\xa0"  # the token stub writes it (strtokens.OWNER)
     return extract.codec(slot.encoding).encode(compose(row))
 
 

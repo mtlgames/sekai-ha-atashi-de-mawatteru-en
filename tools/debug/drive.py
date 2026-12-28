@@ -6,6 +6,7 @@ A command is a route step "FRAMES KEYS" (psp.py's format), "shot NAME", "tap KEY
 "route FILE", "mash N [EN]" and "talk N [EN]" (N circle taps, EN on a translated build) or "warp HEX" (move the script thread to that file offset of the loaded
 script; dismiss the open message afterwards). Without commands, they are read from stdin."""
 import argparse
+import os
 import struct
 import sys
 from pathlib import Path
@@ -39,7 +40,8 @@ class Game:
         if sav:
             psp.seed_saves(str(ms), str(sav))
         self.out, self.english = out, Path(iso).resolve() != ISO
-        self.run = psp.Run(psp.find_emu(None), str(iso), str(out), memstick=str(ms))
+        extra = os.environ.get("EMU_ARGS", "").split()  # e.g. "--log --memread=break --memwrite=break" for a crash
+        self.run = psp.Run(psp.find_emu(None), str(iso), str(out), memstick=str(ms), **({"extra": extra} if extra else {}))
         self.run.ws.s.settimeout(600)
         self.f = 0
 

@@ -75,7 +75,7 @@ next:
     sll $t2, $t1, 2
     addu $t2, $t7, $t2
     lw $t2, 0x44($t2)
-    beqz $t2, next
+    beqz $t2, owner
     addiu $t2, $t2, 4
 word:
     lw $t3, 0($t2)
@@ -105,10 +105,73 @@ put:
     sh $t1, 0($t0)
     b next
     addiu $t0, $t0, 2
+owner:
+    addiu $t3, $sp, 0x10
+    subu $t4, $t0, $t3
+    addiu $t6, $zero, 0x27
+    sh $t6, 0($t0)
+    addiu $t6, $zero, 0x73
+    sh $t6, 2($t0)
+    addiu $t0, $t0, 4
+    addiu $t9, $t9, -3
+    sltiu $t6, $t4, 17
+    bnez $t6, gap
+    ori $t5, $zero, 0x9fe0
+    sltiu $t6, $t4, 27
+    bnez $t6, narrow
+    nop
+    ori $t5, $zero, 0xa040
+narrow:
+    lhu $t6, 0($t3)
+    addiu $t8, $t6, -0x21
+    sltiu $t8, $t8, 0x5e
+    beqz $t8, wide
+    addiu $t3, $t3, 2
+    addu $t6, $t6, $t5
+    sh $t6, -2($t3)
+wide:
+    bne $t3, $t0, narrow
+    nop
+    lhu $t6, 0x10($sp)
+    ori $t8, $zero, 0xff0f
+    beq $t6, $t8, end
+    nop
+gap:
+    addiu $t6, $zero, 0x20
+    sh $t6, 0($t0)
+    b next
+    addiu $t0, $t0, 2
 done:
+    lhu $t6, 0x10($sp)
+    ori $t8, $zero, 0xff0f
+    bne $t6, $t8, end
+    addiu $t3, $sp, 0x10
+    subu $t4, $t0, $t3
+    sltiu $t6, $t4, 30
+    beqz $t6, narrow
+    ori $t5, $zero, 0x9fe0
+end:
     jr $ra
     sh $zero, 0($t0)
 """
+
+# The mimicry screen (0x08875B08, 0x088871D4, 0x088886A0) writes monster name + fragment 0E57D8 ("no") and, 57 px at
+# most, a body part behind it, in 174 px. That fragment is now byte A0: its empty cell in the conversion table gives
+# OWNER, a token without an entry, and the stub (`owner`) writes "'s ", in narrower letters throughout for a long name.
+# A "/name" line of that screen with 14 letters or more is narrowed too (`done`).
+OWNER = "\uf8fe"
+CELL = (0x088A4F4C, 0xFF610000, 0xFF61F8FE)  # address, original word, new word: codes A0 and A1
+
+
+def joined(text):
+    """What the stub makes of an expanded string: the same rules as `owner` and `done`."""
+    def letters(part, base):
+        return "".join(chr(base + ord(c) - 0x20) if "!" <= c <= "~" else c for c in part)
+    if OWNER in text:
+        name, _, rest = text.partition(OWNER)
+        base = 0 if len(name) <= 8 else 0xA000 if len(name) <= 13 else 0xA060
+        return (letters(name + "'s", base) if base else name + "'s") + " " + rest
+    return letters(text, 0xA000) if text[:1] == "\uff0f" and len(text) >= 15 else text
 
 
 # The typewriter breaks a line when the pen (state+8) has reached the limit (state+0x38, 16 px short of the pane), before
@@ -141,7 +204,7 @@ compare:
     j 0x0881B0D4
     slt $at, $v0, $v1
 """)
-SLACK = 14  # 16 + 8 (the space's advance), less 10 px so that ink stays off the pane's border
+SLACK = 9  # a line's ink ends at most 160 px into a pane of 10 cells: the game clears no more than that
 
 
 # the two words each hook overwrites, in the dump
@@ -166,6 +229,8 @@ def check_hook_sites(elf):
     for entry, words in DISPLACED.items():
         if struct.unpack_from("<II", elf, entry - BASE) != words:
             raise ValueError(f"hook {entry:08X}: not the expected instructions")
+    if struct.unpack_from("<I", elf, CELL[0] - BASE) != CELL[1:2]:
+        raise ValueError("the conversion table has another entry for A0")
     inside = {entry + 4 for entry in DISPLACED}
     for off in range(*CODE, 4):
         word, = struct.unpack_from("<I", elf, off)
@@ -193,6 +258,7 @@ def assemble_hooks():
         code += assemble(source.replace("EXPAND", hex(CAVE)).replace("ORIG", hex(start + ORIG)), start)
         out[entry], out[entry + 4] = 0x08000000 | start >> 2 & 0x3FFFFFF, 0
     out.update((CAVE + 4 * i, word) for i, (word,) in enumerate(struct.iter_unpack("<I", code)))
+    out[CELL[0]] = CELL[2]
     return out
 
 
@@ -205,7 +271,7 @@ def reviewed_hooks():
 def put_words(elf, words):
     """The original EBOOT with `words` written: over the displaced instructions, or into the empty cave."""
     check_hook_sites(elf)
-    sites = {entry + n for entry in DISPLACED for n in (0, 4)}
+    sites = {CELL[0], *(entry + n for entry in DISPLACED for n in (0, 4))}
     out = bytearray(elf)
     for address, word in words.items():
         at = address - BASE
@@ -229,6 +295,9 @@ def listing():
     md = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
     lines = ["# The EBOOT hooks, word by word: address, word, disassembly. verify_build.py compares the build with it."]
     for address, word in sorted(assemble_hooks().items()):
+        if address == CELL[0]:
+            lines.append(f"{address:08X}\t{word:08X}\t.word (conversion table, codes A0 and A1)")
+            continue
         ins = next(md.disasm(struct.pack("<I", word), address))
         lines.append(f"{address:08X}\t{word:08X}\t{ins.mnemonic} {ins.op_str}".rstrip())
     return "\n".join(lines) + "\n"
@@ -244,7 +313,7 @@ class Pool:
         if not text or any(not 0x0A <= ord(c) < 0xE000 for c in text) or len(text) > LIMIT:
             raise ValueError(f"cannot pool {text!r}")
         n = self.strings.setdefault(text, len(self.strings))
-        if FIRST + n > LAST:
+        if FIRST + n >= ord(OWNER):
             raise ValueError("out of tokens")
         return chr(FIRST + n)
 

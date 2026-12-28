@@ -1,4 +1,5 @@
 """Phase 6. English layout, string tokens and the batch checks, on this game's own rows."""
+import re
 import struct
 import sys
 from pathlib import Path
@@ -73,7 +74,27 @@ def test_hooks_assemble_in_free_space():
     changed = {i & ~3 for i, (a, b) in enumerate(zip(elf, patched)) if a != b}
     cave = range(strtokens.CAVE - strtokens.BASE, strtokens.CAVE_END - strtokens.BASE)
     entries = {v[0] - strtokens.BASE + n for v in (*strtokens.HOOKS.values(), strtokens.WRAP) for n in (0, 4)}
+    entries.add(strtokens.CELL[0] - strtokens.BASE)
     assert len(elf) == len(patched) and all(i in cave or i in entries for i in changed)
+
+
+def test_speaker_names_stay_on_screen():
+    """A name starts at x 4 and has at most the whole first line."""
+    assert max(english.width(name) for name in english.speakers().values()) <= 464
+
+
+def test_mimicry_heading_fits():
+    """Every monster's "name's Hands" and "/name" on the mimicry screen, narrowed as the token stub does it."""
+    rows = english.read_rows()
+    names = {row["en"] for key, row in rows.items() if key.startswith("r017")}
+    part = max(english.width(rows[f"m036_{n:03d}"]["en"]) for n in range(94, 98))
+    assert rows["e0E57D8"]["en"] == "'s" and names
+    for name in names:
+        assert re.fullmatch(r"[ -~]+", name)
+        assert english.width(strtokens.joined(name + strtokens.OWNER)) + part <= 174, name
+        assert english.width(strtokens.joined("／" + name)) <= 160, name
+    assert strtokens.joined("Grassbug" + strtokens.OWNER) == "Grassbug's "
+    assert strtokens.joined("Pinky") == "Pinky"
 
 
 def entry(key):

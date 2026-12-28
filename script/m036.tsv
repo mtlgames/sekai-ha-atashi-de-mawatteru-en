@@ -1,10 +1,10 @@
 id	offset	bytes	speaker	jp	en	box
 m036_001	0001F8	8		：防御	: Defending	battle
 m036_002	000200	14		逃げ出した…	Ran away...	battle
-m036_003	00020E	22		を本当にまねますか？	: Really mimic this one?	battle
+m036_003	00020E	22		を本当にまねますか？	Mimic this one?	battle
 m036_004	000224	8		：沈黙	: Silenced	battle
 m036_005	00022C	8		：逃走	: Fled	battle
-m036_006	000234	22		ペナルティを選びます	Time to pick a penalty.	battle
+m036_006	000234	22		ペナルティを選びます	Pick your penalty.	battle
 m036_007	00024A	12		：力尽きた	: Collapsed	battle
 m036_008	000256	16		全滅しました。	Your party was wiped out.	battle
 m036_009	000266	10		戦闘開始	Battle start!	battle

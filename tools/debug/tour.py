@@ -11,6 +11,7 @@ A scene whose folder is newer than the ISO is skipped (--force runs it again). E
 Text is forced, not translated, for this: records are copied over the ones a screen shows, list lengths and flags are set
 in the emulator's RAM. The disc image is the shipped one."""
 import argparse
+import pickle
 import struct
 import sys
 import time
@@ -20,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import drive  # noqa: E402
+import overlap  # noqa: E402
 import textlog  # noqa: E402
 
 import build  # noqa: E402
@@ -61,7 +63,7 @@ class Tour:
         self.count, self.lines, self.shown, self.last, self.problems = 0, [], set(), [], []
         self.game.step(100)
         self.log = textlog.TextLog(self.game)
-        self.slots = None
+        self.banks, self.overlaps = {}, []
 
     # driving
     def do(self, *commands):
@@ -81,6 +83,12 @@ class Tour:
         self.count += 1
         self.game.shot(name)
         self.last = self.log.take()
+        looks, self.log.looks = self.log.looks, []
+        if self.names:
+            for look in looks:
+                rows = [(r.x, r.y, r.align, self.names.width(r.text), self.names.plain(self.names.expand(r.text)))
+                        for r in look]
+                self.overlaps += ["\t".join((name, a, b, f"{by:.0f}")) for a, b, by in overlap.collisions(rows)]
         for row, ids in zip(self.last, self.names.spans(self.last) if self.names else [[]] * len(self.last)):
             text = self.names.plain(self.names.expand(row.text)) if self.names else row.text
             wide = self.names.width(row.text) if self.names else 0
@@ -119,13 +127,17 @@ class Tour:
     def message(self, bank, slot, source):
         """Message `slot` of a bank shows message `source` from now on."""
         pointers = self.game.u32(self.game.u32(self.vm + MESSAGES) + 4 * bank)
-        self.game.write(pointers + 4 * slot, self.game.mem(pointers + 4 * source, 4))
+        if pointers not in self.banks:  # the pointers as loaded: an earlier swap must not be a source
+            self.banks[pointers] = self.game.mem(pointers, 4 * 112)
+        self.game.write(pointers + 4 * slot, self.banks[pointers][4 * source:4 * source + 4])
 
     def close(self):
         self.game.close()
 
     def write(self, ids):
         (self.out / "text.tsv").write_text("".join(line + "\n" for line in self.lines), encoding="utf-8", newline="\n")
+        (self.out / "overlap.tsv").write_text("".join(line + "\n" for line in self.overlaps), encoding="utf-8",
+                                              newline="\n")
         (self.out / "log.txt").write_text("".join(f"TEXT {ids[key]:X}\n" for key in sorted(self.shown)),
                                           encoding="utf-8", newline="\n")
 
@@ -159,6 +171,15 @@ class Records:
         for (at, _, _), data in zip(self.fields, record_text(self.tour.iso, self.number, source)):
             self.tour.game.write(self.at + 12 + target * self.size + at, data)
 
+    def name(self, target, data):
+        """The first text field of record `target` holds these bytes (a name out of any table)."""
+        at, length, _ = self.fields[0]
+        data = data.rstrip(b"\0")
+        data += b"\0" * (len(data) % 2)
+        if len(data) > length - 2:
+            raise ValueError(f"{len(data)} bytes do not fit the {length} of table {self.number}")
+        self.tour.game.write(self.at + 12 + target * self.size + at, data.ljust(length, b"\0"))
+
     def filled(self):
         return distinct(self.tour.iso, self.number)
 
@@ -173,9 +194,20 @@ def leaf(iso, path):
     return LEAVES[iso][path]
 
 
+def prepare(iso):
+    """Read the disc images once, in a process of its own: that leaves 650 MB behind, too much for every worker."""
+    leaf(iso, extract.RECORD + "000")
+    slots = {slot.key: slot for _, _, found in extract.sources() for slot in found if slot.key[0] == "s"}
+    names = textlog.Names(iso) if iso != drive.ISO else None
+    out_dir(iso).mkdir(parents=True, exist_ok=True)
+    # pickle is safe here: only this script writes the file, right before the workers read it
+    data = pickle.dumps(({path: bytes(d) for path, d in LEAVES[str(iso)].items()}, names, slots))
+    (out_dir(iso) / "data.pkl").write_bytes(data)
+
+
 def run(name, iso):
     import tour_scenes
-    names = textlog.Names(iso) if Path(iso).resolve() != drive.ISO else None
+    LEAVES[str(iso)], names, tour_scenes.SLOTS = pickle.loads((out_dir(iso) / "data.pkl").read_bytes())
     save, scene = tour_scenes.SCENES[name]
     start = time.time()
     tour = Tour(name, iso, save, names)
@@ -210,6 +242,9 @@ def main():
         if args.force or args.scenes or not done.exists() or done.stat().st_mtime < iso.stat().st_mtime:
             done.unlink(missing_ok=True)
             todo.append(name)
+    if todo:
+        with ProcessPoolExecutor(1) as pool:
+            pool.submit(prepare, iso).result()
     with ProcessPoolExecutor(args.jobs) as pool:
         jobs = {pool.submit(run, name, iso): name for name in todo}
         for job in as_completed(jobs):

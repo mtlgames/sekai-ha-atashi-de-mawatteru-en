@@ -17,6 +17,9 @@ descriptions by character. Both rule out full English. The files keep their size
   stub subtracts it again.
 - Three entry points expand tokens into a stack buffer (500 units) before running the original code: blit 0x08896C58,
   line measure 0x0889723C, text measure 0x0889732C. Their first two instructions become `j stub; nop`.
+- Stack: a stub needs 0x420 bytes. Menus also draw from a loader thread with only 4 KB (created at 0x08820A2C, block
+  0x09F9C400). Entered at sp 0x09F9D1F0-0x09F9D240, it was never written below 0x09F9CD00: over 2 KB stay free.
+  `textlog.py` stops a tour when a token is drawn with less than half of that stack left.
 - The stubs live at 0x088C0000, inside the JIS to UTF-16 table (0x088A4E0C), at indexes no JIS X 0208 code reaches.
   `patch_elf` stops if that range isn't zero.
 

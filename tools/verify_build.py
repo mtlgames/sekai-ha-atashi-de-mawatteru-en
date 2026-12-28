@@ -307,6 +307,8 @@ def readback(path, old, new, slots, rows, pools, glyphs, problems):
             held.append((now.offset, now.offset + len(raw)))
         if english_:
             seen.add(was.key)
+            if raw.rstrip(b"\0") == b"\xa0" and was.key == "e0E57D8":
+                text = "'s "  # what the token stub draws for this byte (strtokens.OWNER)
             own = was.raw(old).decode(was.encoding)  # the original's own glyphless marks (U+F8F2) stay
             if lost := {c for c in text if c >= " " and c not in own and any(not f.table[ord(c)] for f in glyphs)}:
                 problems.append(f"{path} {was.key}: no glyph for {sorted(lost)}")
@@ -424,8 +426,15 @@ def japanese_in(path, data, held=()):
     elif path.endswith(GRID_PATHS) and not path.startswith((extract.RECORD, extract.COPIES[extract.RECORD])):
         bounds = dtbl.message_offsets(data)
         skip = [(bounds[GRID[0]], bounds[GRID[-1] + 1])]
+    starts = {a for a, _ in held}
+
+    def is_known(at, text):  # a last character made of half a number and half of the read-back text after it is neither
+        if at + 2 * len(text) - 1 in starts:
+            text = text[:-1]
+        return (primary, at, text) in known()
+
     return [(at, text) for at, text in found
-            if not any(a <= at < b for a, b in skip) and (primary, at, text) not in known()
+            if not any(a <= at < b for a, b in skip) and not is_known(at, text)
             and not any((a < at or at == a - 1 and not data[at]) and at + 2 * len(text) <= b and (at - a) % 2
                         for a, b in held)]
 

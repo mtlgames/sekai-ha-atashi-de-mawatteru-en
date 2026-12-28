@@ -77,7 +77,7 @@ s000_0250C	00250C	44	スライム	%X0004%nスライム%X0108「？？？？？�
 s000_0254C	00254C	60	%s000	%X0004%n%s000%X0108「%T008・・・これじゃあたしの独り言ね」	[%s000] %T008...At this rate I'm just talking to myself.	dialogue
 s000_0259C	00259C	56	%s000	%X0004%n%s000%X0108「%T007『？』も増えてきちゃったし」	[%s000] %T007And those "?"s keep multiplying.	dialogue
 s000_025E0	0025E0	48	スライム	%X0004%nスライム%X0108「？？？？？？？？？？」	[Slime] ??????????	dialogue
-s000_02624	002624	52	%s000	%X0004%n%s000%X0108「%T007ごめんね、スライム君」	[%s000] %T007Sorry, Mr. Slime.	dialogue
+s000_02624	002624	52	%s000	%X0004%n%s000%X0108「%T007ごめんね、スライム君」	[%s000] %T007Sorry, Slime-kun.	dialogue
 s000_0266C	00266C	84	%s000	%X0004%n%s000%X0108「%T007あんた、魔物なんだし、\　あたしの経験値になってもらうわ」	[%s000] %T007You're a monster and all, so you get to be my EXP.	dialogue
 s000_026CC	0026CC	56	スライム	%X0004%nスライム%X0108「？？？？？？？？？？？？？？」	[Slime] ??????????????	dialogue
 s000_02718	002718	80	%s000	%X0004%n%s000%X0108「%T008はやくしないと『？』が\　ワクからはみ出すわね・・・」	[%s000] %T008I'd better hurry, or those "?"s are going to spill out of the window...	dialogue
@@ -266,7 +266,7 @@ s000_064BC	0064BC	60	%s000	%X0004%n%s000%X0108「%T006経験値と武器、%w010
 s000_0650C	00650C	72	ドンキーウイズ	%X0004%nドンキーウイズ%X0108\「%T008ヘンなの相手にしちゃったな・・・」	[Donkey Wiz] %T008I've picked a fight with a weirdo...	dialogue
 s000_06594	006594	56	%s000	%X0004%n%s000%X0108「%T008ん。%w030何者よ、あんた」\	[%s000] %T008Hm.%w030 And who are you?	dialogue
 s000_065D8	0065D8	40	氷の戦士	%X0004%n氷の戦士%X0108「%T008・・・」\	[Ice Warrior] %T008...	dialogue
-s000_06614	006614	48	%s000	%X0004%n%s000%X0108「%T008？%w045　答えなさい」	[%s000] %T008?%w045 Answer me.	dialogue
+s000_06614	006614	48	%s000	%X0004%n%s000%X0108「%T008？%w045　答えなさい」	[%s000] %T008Huh?%w045 Answer me.	dialogue
 s000_06658	006658	56	%s000	%X0004%n%s000%X0108「%T006あんた、いったい何者？！」	[%s000] %T006Just who ARE you!?	dialogue
 s000_0669C	00669C	48	無口な氷の戦士	%X0004%n無口な氷の戦士%X0108\「%T008・・・」	[Quiet Ice Warrior] %T008...	dialogue
 s000_066E0	0066E0	36	%s000	%X0004%n%s000%X0108「%T008ほほー」	[%s000] %T008Ohhh, I see.	dialogue
@@ -283,7 +283,7 @@ s000_069F0	0069F0	44	%s000	%X0004%n%s000%X0108「%T010・・・えーと」	[%s0
 s000_06A30	006A30	84	%s000	%X0004%n%s000%X0108「%T008戦う前の会話って、%w030\　口数多い方がカッコわるいのね」	[%s000] %T008So in pre-battle banter,%w030 the one who talks more is the uncool one, huh?	dialogue
 s000_06A98	006A98	104	%s000	%X0004%n%s000%X0108「%T008何も言わずに武器を構えて、%w015\　『覚悟・・・！』%w015\　って方がいいかな」	[%s000] %T008Maybe I should ready my weapon without a word,%w015 then just go%w015 "Prepare yourself...!"	dialogue
 s000_06B14	006B14	48	%s000	%X0004%n%s000%X0108「%T006あんたはどう思う？」	[%s000] %T006What do you think?	dialogue
-s000_06B58	006B58	76	何も言わずに武器を構えた無口な氷の戦士	%X0004%n何も言わずに武器を構えた無口な氷の戦士%X0108\「%T004覚悟・・・！」	[Quiet Ice Warrior, Readying His Weapon Without a Word] %T004Prepare yourself...!	dialogue
+s000_06B58	006B58	76	何も言わずに武器を構えた無口な氷の戦士	%X0004%n何も言わずに武器を構えた無口な氷の戦士%X0108\「%T004覚悟・・・！」	[Quiet Ice Warrior, Silently Drawing His Weapon] %T004Prepare yourself...!	dialogue
 s000_06BB8	006BB8	48	%s000	%X0004%n%s000%X0108「%T008あ、同意したわね」	[%s000] %T008Oh, so you agree.	dialogue
 s000_06BFC	006BFC	56	%s000	%X0004%n%s000%X0108「%T007あんた、カッコいいわよ☆」	[%s000] %T007You know, you're pretty cool☆	dialogue
 s000_06C48	006C48	56	ちょっと照れてる氷の戦士	%X0004%nちょっと照れてる氷の戦士%X0108\「%T004そう？」	[Slightly Bashful Ice Warrior] %T004You think?	dialogue

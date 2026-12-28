@@ -29,9 +29,27 @@ look at the sheet, then `--record`.
 - The message box draws half-width ASCII with proportional advance (seen with an injected English line, which
   wrapped mid-word: explicit breaks are needed).
 
+## RAM (offsets from VM = `*(0x088E4FF4)`; verified in the game, phase 8)
+| Offset | Content |
+|---|---|
+| 0x2E200 | bag: {s16 id, s16 -1}; items (r006) 0+, weapons (r033) 1000+, gear (r005) 2000+, ingredients (r035) 4000+ |
+| 0x2E426 / 0x2E428 | PP maximum / now, s16 (script op 3B adds to the maximum) |
+| 0x2E45C | field cells, one byte: place * 0x60 + row * 12 + column (op 50 writes one). 1-4 gates, 5+ = table r012, **0x32 and up = dungeon entrances** |
+| 0x3000C | characters, 0x7C each: name, +0x10 present (1), +0x1C spells (u32 mask), +0x24 level, +0x26 HP, +0x28 max, +0x2A MP, +0x2C max, +0x2E strength, speed, toughness, wisdom |
+| 0x30180 | money, u32 |
+| 0x30188 | personal quests, s16 each (op 2C): 2 = giver and text shown, 4 = done |
+| 0x301B0 / 0x301CC | accepted town quests: 7 x {s16 id, s16 left} / count (op 3D adds one) |
+| 0x303A2 | known field Pouts, bits (op 3C) |
+| 0x303A6 | story flags, one signed byte each (ops 18-1B); flags 20-24 are the chapter steps |
+| 0x306AC | known Pouts, bits (op 4A) |
+| 0x306D8 | monsters seen, 19 bytes of bits |
+| 0x30724 | message banks: a pointer per bank to its string pointers |
+
+**Dungeon:** in the field save write 0x32 to place 0's cells and press circle ("Enter the dungeon?"). The game reads the
+cell under the player at that moment, so any cell type can be tried in place.
+**Events:** an injected instruction must end with `3A 0`, `04`, or the event never closes (`tour_scenes.inject`).
+
 ## Not reached
-- Dungeons (`001_dungeon.rls` screens): map nodes stay locked until story flags that were not identified. Their
-  strings show in the viewer; combat and menus are the same as the field's. Find the unlock before phase 8.
 - Boss battles (same battle UI; the boss lines show in the viewer).
 - Table and EBOOT strings (menus, items, loading tips) are not in the viewer: they appear on the menu scenes only.
   Phase 5 needs its own way to force them (long names into the tables, or RAM pokes).

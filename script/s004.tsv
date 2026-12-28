@@ -200,7 +200,7 @@ s004_0758C	00758C	176	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・まず�
 s004_07650	007650	80	見慣れぬ少女	%X0004%n見慣れぬ少女%X0108「戦士、ネロさん？\　けっこうシブイおじさまなのね」\	[Unfamiliar Girl] Are you Nero-san, the warrior? My, you're quite the ruggedly handsome old gentleman.	dialogue
 s004_076AC	0076AC	80	戦士ネロ	%X0004%n戦士ネロ%X0108「おじさんって歳じゃねえよ。\　誰だい、お嬢ちゃんは」\	[Nero] Old!? I ain't that old! Who're you, missy?	dialogue
 s004_07708	007708	60	見慣れぬ少女	%X0004%n見慣れぬ少女%X0108「ダンジョンメーカー、メイミ」\	[Unfamiliar Girl] Kate, Dungeon Maker.	dialogue
-s004_07750	007750	100	戦士ネロ	%X0004%n戦士ネロ%X0108「！\　そうか、サキュバスの迷宮、作りに来たか。\　急いでくれ、時間がない」\	[Nero] ! Oh, so you're here to build the Succubus dungeon. Make it quick, there's no time.	dialogue
+s004_07750	007750	100	戦士ネロ	%X0004%n戦士ネロ%X0108「！\　そうか、サキュバスの迷宮、作りに来たか。\　急いでくれ、時間がない」\	[Nero] Oh! So you're here to build the Succubus dungeon. Make it quick, there's no time.	dialogue
 s004_077C0	0077C0	88	メイミ	%X0004%nメイミ%X0108「もうできたわ。\　新しいサキュバスクインも呼び込んで\あるわよ」\	[Kate] It's already done. I've even brought in a new Succubus Queen for you.	dialogue
 s004_07824	007824	60	戦士ネロ	%X0004%n戦士ネロ%X0108「ほう・・・\　さすがに専門家だな」\	[Nero] Huh... You're a pro, all right.	dialogue
 s004_0786C	00786C	156	メイミ	%X0004%nメイミ%X0108「ただね、サキュバスの女王も\警戒しているわよ。\\　あなたに先代が倒されたもんだから、\あなたにはもう入れない結界を張って\しまったわ」\	[Kate] There's just one thing. The Succubus Queen is on her guard, too. You beat the last one, so she's put up a barrier that you can't get through anymore.	dialogue
@@ -217,7 +217,7 @@ s004_07D48	007D48	112	戦士ネロ	%X0004%n戦士ネロ%X0108「いい心がけ�
 s004_07DF8	007DF8	192	戦士ネロ	%X0004%n戦士ネロ%X0108「いい心がけだぜ、お姫さま。\　じゃあ俺も少し手伝ってやるか・・・\\　グラスタウンの門にでも、手ごわい魔物を\置いといてやるよ。\　金と経験値と装備品、稼いできな―――」\	[Nero] Good attitude, Princess. Guess I'll lend you a hand, then... I'll go put a tough monster on the gate at Grass Town or someplace. Go earn yourself some money, EXP and gear--	dialogue
 s004_07ED4	007ED4	124	戦士ネロ	%X0004%n戦士ネロ%X0108「まだ稼ぎ足りないかい。\　手伝ってやるよ、グラスタウンの門に\手ごわい魔物を置いといてやるぜ―――」\	[Nero] Still haven't earned enough? I'll lend you a hand. I'm gonna put a tough monster on the gate at Grass Town--	dialogue
 s004_08020	008020	104	アンジェラ	%X0004%nアンジェラ%X0108「ごちゃごちゃ心配するのは\あたしらしくないな。\　入っちゃえ、入っちゃえ☆」\	[Elise] Fussing and worrying just isn't me. In we go, in we go☆	dialogue
-s004_080C0	0080C0	156	アンジェラ	%X0004%nアンジェラ%X0108「さあっ、帰るぞお！\　あたしはもう一流の冒険者！\　胸張って帰れるわ！\　あの方があたしを待ってる！\　これで素敵な恋人が手に入る！\	[Elise] All right, I'm going hooome! I'm a first-class adventurer now! I can go back with my head held high! He's waiting for me! Now I'll have myself a gorgeous boyfriend!	dialogue
+s004_080C0	0080C0	156	アンジェラ	%X0004%nアンジェラ%X0108「さあっ、帰るぞお！\　あたしはもう一流の冒険者！\　胸張って帰れるわ！\　あの方があたしを待ってる！\　これで素敵な恋人が手に入る！\	[Elise] All right, I'm going hooome! I'm a first-class adventurer now! I can go back with my head held high! He's waiting for me! Now I'll have myself a dreamy boyfriend!	dialogue
 s004_08170	008170	92		　やっぱり、あたしの手に入らないものは\ないわね♪\　世界はあたしを中心にまわってるのよ☆」	See? There's nothing in this world I can't have♪ The world revolves around me☆	dialogue
 s004_081E0	0081E0	92	戦士ネロ	%X0004%n戦士ネロ%X0108「俺の仕事も終わりだな。\　まあまあ楽しい仕事だったぜ、お姫さま」\	[Nero] Guess that's the end of my job, too. It was a pretty fun gig, Princess.	dialogue
 s004_0827C	00827C	72		%T007こうしてアンジェラは%w010\ノーブル・キャピタルの都に帰り・・・\	%T007And so Elise %w010returned to the city of Noble Capital...	dialogue
@@ -281,7 +281,7 @@ s004_0917C	00917C	16		スノーランド	Snow Land	choice
 s004_09190	009190	16		カオスランド	Chaos Land	choice
 s004_091AC	0091AC	32		＊　どの州に移動しましょう？\	* Which land will you travel to?	dialogue
 s004_091E8	0091E8	208	アンジェラ	%X0004%nアンジェラ%X0108「まずは、\あたし用の強敵ってのを探さなくちゃ。\　あたしに倒されるためにいる強敵☆\　やっぱり、女王様クラスでなくちゃねー。\　魔物のボス！　って感じの。\　強くてヤな女がいいな♪」\	[Elise] First, I've gotta find myself a powerful enemy made just for me. A powerful enemy who exists to get beaten by me☆ It's gotta be somebody queen-class, obviously. You know, the kind that screams "monster boss!" A strong, nasty woman would be nice♪	dialogue
-s004_092D4	0092D4	204	戦士ネロ	%X0004%n戦士ネロ%X0108「また飛び出してきて、また勝手なことを・・・\　つきあわされるこっちの身にもなれってんだ。\\　まあ、姫さまが暴れればそれだけ魔物も\減るし、みんなが助かってるのも事実だが\な・・・」\	[Nero] She's run off again, and she's saying whatever she pleases again... She oughta try being the guy who gets dragged along. Well, it's true that the more the Princess runs wild, the fewer monsters there are, and that's a help to everybody...	dialogue
+s004_092D4	0092D4	204	戦士ネロ	%X0004%n戦士ネロ%X0108「また飛び出してきて、また勝手なことを・・・\　つきあわされるこっちの身にもなれってんだ。\\　まあ、姫さまが暴れればそれだけ魔物も\減るし、みんなが助かってるのも事実だが\な・・・」\	[Nero] Off she goes again, making up the rules as she goes... She oughta try being the poor sap who gets dragged along. Still, the more the Princess cuts loose, the fewer monsters there are. Can't deny she's doing folks a favor...	dialogue
 s004_09400	009400	136	アンジェラ	%X0004%nアンジェラ%X0108「うふ♪\　クイーンエルフ、絶世の美女か。\\　世界で二番目に美しい女の子ね。\　相手にとって不足はないわ☆」\\	[Elise] Hee hee♪ The Queen Elf, a peerless beauty, huh? So she's the second prettiest girl in the world. A worthy opponent for me☆	dialogue
 s004_0949C	00949C	108	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・？\　絶世の美女だってのに、二番目？\　一番は自分だなんて言わないだろうな」\	[Nero] ...? She's a peerless beauty, but she's second? Don't tell me you're gonna say you're first.	dialogue
 s004_0951C	00951C	52	アンジェラ	%X0004%nアンジェラ%X0108「一番はあたしだけどね☆」\	[Elise] I'm first, obviously☆	dialogue
@@ -297,7 +297,7 @@ s004_09B34	009B34	168	アンジェラ	%X0004%nアンジェラ%X0108「ふーん�
 s004_09BF0	009BF0	64		　あたしに贈る砂を採るところ？\　んなもん、いらないけどなあ」\	...where they dig up the sand they give me? Not that I want any of that.	dialogue
 s004_09C98	009C98	124	戦士ネロ	%X0004%n戦士ネロ%X0108「ここも抜けられちまったか。\　少し足止めしないといかんな。\　クイーンエルフの城造り、間に合わん。\	[Nero] So she got past here, too. I've gotta stall her a little, or the Queen Elf's castle won't be built in time.	dialogue
 s004_09D28	009D28	68		　ちょいとオアシス村に先回りして、\足止めの準備でもしておくか！」\	Guess I'll get to Oasis Town ahead of her and set something up to slow her down!	dialogue
-s004_09DA4	009DA4	88	アンジェラ	%X0004%nアンジェラ%X0108「砂漠の冒険って、飽きるのはやいわ・・・\　クエスト少ないし。\	[Elise] Desert adventures get old fast... There's hardly any quests.	dialogue
+s004_09DA4	009DA4	88	アンジェラ	%X0004%nアンジェラ%X0108「砂漠の冒険って、飽きるのはやいわ・・・\　クエスト少ないし。\	[Elise] Desert adventures get old fast... There are hardly any quests.	dialogue
 s004_09E10	009E10	60		　ここは何、オアシスの村？\　クエストあるといいけどな」\	What's this, a village at an oasis? Hope it's got some quests.	dialogue
 s004_09EA0	009EA0	168	アンジェラ	%X0004%nアンジェラ%X0108「魔法を使う敵ってキツイわ。\　あんなのが集団で襲ってきたらどうしよう。\　一匹一匹黙らせていくのも大変だし・・・\　・・・\　・・・\　・・・\	[Elise] Enemies who use magic are rough. What if a whole pack of them attacked me at once? Shutting them up one by one would be such a pain, too... ... ... ...	dialogue
 s004_09F64	009F64	60		　あ、そっか☆\　みんなまとめて黙らせればいいだけか☆」\	Oh, right☆ I'll just shut them all up together☆	dialogue
@@ -318,7 +318,7 @@ s004_0A868	00A868	116	アンジェラ	%X0004%nアンジェラ%X0108「寄り道�
 s004_0A8F8	00A8F8	96	アンジェラ	%X0004%nアンジェラ%X0108「って、魔法のソロバン、探さなきゃ。\　何か魔法をくれるってんだしさ」\	[Elise] Wait, I've gotta find the Magic Abacus. I'm supposed to get some kind of magic for it.	dialogue
 s004_0A978	00A978	120	アンジェラ	%X0004%nアンジェラ%X0108「って、せっかく魔法のソロバン、\手に入れたんだから。\　これ届けて新しい魔法もらってこなきゃ」\	[Elise] Wait, I went to all the trouble of getting the Magic Abacus. I've gotta deliver it and get my new magic.	dialogue
 s004_0AA18	00AA18	140	戦士ネロ	%X0004%n戦士ネロ%X0108「来ちまった・・・\　あと少しで城が出来上がるってのに。\\　・・・最悪、城の手前の森で\最後の足止めをするしかないか」\	[Nero] She's here... And the castle's this close to done, too. ...Worst case, I'll have to stall her one last time in the forest in front of it.	dialogue
-s004_0AADC	00AADC	180	アンジェラ	%X0004%nアンジェラ%X0108「・・・ふふん。\　今度は文句言わせないわよ。\\　サキュバスクインなんてザコじゃなく、\正真正銘の大物、クイーンエルフを\倒したんだからね。\　今度こそ・・・\	[Elise] ...Heh heh. Nobody's gonna complain this time. We're not talking small fry like the Succubus Queen. I beat a genuine, honest-to-goodness big shot, the Queen Elf. This time, for sure...	dialogue
+s004_0AADC	00AADC	180	アンジェラ	%X0004%nアンジェラ%X0108「・・・ふふん。\　今度は文句言わせないわよ。\\　サキュバスクインなんてザコじゃなく、\正真正銘の大物、クイーンエルフを\倒したんだからね。\　今度こそ・・・\	[Elise] ...Heh heh. Let's see him find fault with me this time! We're not talking small fry like the Succubus Queen. I beat a genuine, honest-to-goodness big shot, the Queen Elf. This time, for sure...	dialogue
 s004_0ABA4	00ABA4	96		　今度こそ、あの方に認めてもらえるわ！\　世界一の冒険少女と、世界一の美青年、\カップル誕生よ！\	This time, for sure, he'll have to accept me! The world's number one adventure girl and the world's number one gorgeous guy: a couple is born!	dialogue
 s004_0AC18	00AC18	112		　交際一年ぐらいで婚約に進むとしてえ、\二年目に結婚？　いや、こんな若いうちから\奥様呼ばわりされたくないわ。\	Let's see, we date for about a year, then we get engaged, and in year two we get married? No way, I'm way too young to be called "Mrs." anything!	dialogue
 s004_0AC9C	00AC9C	96		『彼氏のいる少女時代』ってもんを\もっと楽しまないとね。\　結婚は５年先でも１０年先でもいいや。\	I've gotta spend more time enjoying the whole "teenage girl with a boyfriend" thing first. The wedding can wait five years, or even ten.	dialogue
@@ -452,7 +452,7 @@ s004_0E420	00E420	88		%T008　ウソをついてはいけませんよ、%w030\�
 s004_0E48C	00E48C	88		%T008　よしんば行けたとしても、%w030\　フーガの女狐を倒すなど、%w030とても、とても。\	%T008And even if you had, %w030defeating the Fugue Vixen would be %w030quite, quite impossible.	dialogue
 s004_0E4F8	00E4F8	36		%T008　あれは、私の獲物ですよ？\	%T008She is my prey, you see.	dialogue
 s004_0E530	00E530	60		%T008　明日から私は、%w030仲間と共に女狐退治の旅に出ます。\	%T008Tomorrow, %w030my companions and I set out to slay the Vixen.	dialogue
-s004_0E580	00E580	92		%T008　さて、%w030フーガの城に行くと%w015\%T010　そこにフーガの女狐はいるのかどうか・・・\	%T008Now, %w030when I reach the Fugue castle, %w015%T010will the Fugue Vixen be there, or won't she...?	dialogue
+s004_0E580	00E580	92		%T008　さて、%w030フーガの城に行くと%w015\%T010　そこにフーガの女狐はいるのかどうか・・・\	%T008Now, %w030when I reach Fugue's castle, %w015%T010will the Fugue Vixen be there, or won't she...?	dialogue
 s004_0E5F0	00E5F0	52		%T008　お嬢様のウソはすぐバレてしまいそうですね。\	%T008I fear your lie will be found out in no time, my lady.	dialogue
 s004_0E638	00E638	32		%T008　では、%w030失礼―――」\	%T008Now, %w030if you'll excuse me--"	dialogue
 s004_0E674	00E674	32		%T001アンジェラ「%T008・・・\	%T001Elise: "%T008...	dialogue

@@ -164,23 +164,24 @@ def test_hook_code_is_the_reviewed_code(monkeypatch):
     words = strtokens.reviewed_hooks()
     assert strtokens.assemble_hooks() == words
     cave = sorted(a for a in words if a >= strtokens.CAVE)
-    assert cave == list(range(strtokens.CAVE, 0x088C0230, 4))
-    stubs = {0x08896C58: 0x088C00A4, 0x0889723C: 0x088C0100, 0x0889732C: 0x088C0168, 0x0881B0CC: 0x088C01D0}
-    assert set(words) - set(cave) == {site + n for site in stubs for n in (0, 4)}
+    assert cave == list(range(strtokens.CAVE, 0x088C02D0, 4))
+    stubs = {0x08896C58: 0x088C0144, 0x0889723C: 0x088C01A0, 0x0889732C: 0x088C0208, 0x0881B0CC: 0x088C0270}
+    assert set(words) - set(cave) == {strtokens.CELL[0], *(site + n for site in stubs for n in (0, 4))}
+    assert words[strtokens.CELL[0]] == 0xFF61F8FE  # code A1 keeps U+FF61
     for site, stub in stubs.items():
         assert words[site] >> 26 == 2 and words[site + 4] == 0
         assert strtokens.jump_target(words[site], site) == stub
     calls = {a: strtokens.jump_target(words[a], a) for a in cave if words[a] >> 26 == 3}
-    assert calls == {0x088C00D4: strtokens.CAVE, 0x088C00DC: 0x088C00F0, 0x088C0130: strtokens.CAVE,
-                     0x088C0138: 0x088C014C, 0x088C0198: strtokens.CAVE, 0x088C01A0: 0x088C01B4}
+    assert calls == {0x088C0174: strtokens.CAVE, 0x088C017C: 0x088C0190, 0x088C01D0: strtokens.CAVE,
+                     0x088C01D8: 0x088C01EC, 0x088C0238: strtokens.CAVE, 0x088C0240: 0x088C0254}
     jumps = {a: strtokens.jump_target(words[a], a) for a in cave if words[a] >> 26 == 2}
-    assert jumps == {0x088C00F8: 0x08896C60, 0x088C0158: 0x08897268, 0x088C0160: 0x08897244, 0x088C01C0: 0x08897358,
-                     0x088C01C8: 0x08897334, 0x088C0228: 0x0881B0D4}
+    assert jumps == {0x088C0198: 0x08896C60, 0x088C01F8: 0x08897268, 0x088C0200: 0x08897244, 0x088C0260: 0x08897358,
+                     0x088C0268: 0x08897334, 0x088C02C8: 0x0881B0D4}
     assert not [a for a in cave if words[a] & 0xFC00003F == 9]  # no jalr
     branches = [strtokens.jump_target(words[a], a) for a in cave if words[a] >> 26 in (1, 4, 5, 6, 7)]
     assert branches and all(target in words for target in branches)
     elf = next(data for paths, data, _ in extract.sources() if extract.ELF in paths)
-    monkeypatch.setattr(strtokens, "assemble_hooks", lambda: words | {0x088C00DC: 0x8F990000})
+    monkeypatch.setattr(strtokens, "assemble_hooks", lambda: words | {0x088C017C: 0x8F990000})
     with pytest.raises(ValueError, match="hook_code.tsv"):
         strtokens.patch_elf(elf)
 
@@ -195,7 +196,7 @@ def test_built_eboot_needs_the_hooks():
     broken["a hook's jump"][strtokens.WRAP[0] - strtokens.BASE] ^= 1
     # what keystone sometimes made of `jal label`: the target loaded from $gp, everything after it one word later
     indirect = bytearray(patched)
-    call, end = 0x088C00DC - strtokens.BASE, 0x088C0230 - strtokens.BASE
+    call, end = 0x088C017C - strtokens.BASE, 0x088C02D0 - strtokens.BASE
     indirect[call:end + 4] = struct.pack("<II", 0x8F990000, 0x0320F809) + patched[call + 4:end]
     broken["an indirect call"] = indirect
     for name, built in broken.items():

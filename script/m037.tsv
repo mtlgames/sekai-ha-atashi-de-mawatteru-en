@@ -4,13 +4,13 @@ m037_001	0001D8	24		今の状態を確認します。	Check your current conditi
 m037_005	0001FC	6		装備	Equipment	com
 m037_006	000202	26		武器や防具を装備します。	Equip weapons and armor.	com
 m037_010	000228	10		アイテム	Items	com
-m037_011	000232	34		持っているアイテムを確認します。	Check the items you are carrying.	com
-m037_012	000254	26		薬を使うこともできます。	You can also use medicine.	com
-m037_013	00026E	22		(町では使えません)	(Can't be used in town)	com
+m037_011	000232	34		持っているアイテムを確認します。	Check your items.	com
+m037_012	000254	26		薬を使うこともできます。	 You can use medicine.	com
+m037_013	00026E	22		(町では使えません)	 (Not in town)	com
 m037_015	000288	6		魔法	Magic	com
-m037_016	00028E	32		おぼえている魔法を確認します。	Check the magic you have learned.	com
-m037_017	0002AE	34		回復の魔法を使うこともできます。	You can also use healing magic.	com
-m037_018	0002D0	22		(町では使えません)	(Can't be used in town)	com
+m037_016	00028E	32		おぼえている魔法を確認します。	Check your magic.	com
+m037_017	0002AE	34		回復の魔法を使うこともできます。	 You can also heal.	com
+m037_018	0002D0	22		(町では使えません)	 (Not in town)	com
 m037_020	0002EA	10		クエスト	Quests	com
 m037_021	0002F4	74		町の人達に頼まれている事や、誰かから個人的に頼まれている事を確認します。	Check requests from the townspeople and personal requests.	com
 m037_025	00034A	10		システム	System	com
