@@ -201,10 +201,10 @@ def battle_empty(t):
     fight(t)
     t.poke(t.vm + SPELLS, "I", 0)
     t.inventory(())
-    for command, name in ((1, "magic"), (3, "item")):
-        t.do(*[f"tap right {STEP}"] * (command if command == 1 else 2), "tap circle", "30 -")
+    for moves, name in ((1, "magic"), (2, "item")):
+        t.do(*[f"tap right {STEP}"] * moves, "tap circle", "30 -")
         t.shot(f"no_{name}")
-        t.do("tap circle", "30 -")
+        t.do("tap cross", "30 -")
         t.shot(f"no_{name}_closed")
 
 
@@ -251,20 +251,69 @@ def stress(t):
 
 
 def plaza(t):
-    """Every place of the town map: its name plate, then inside."""
-    t.do(*TOWN)
-    t.shot("map")
-    for way in ("up", "down", "left", "right"):
-        t.do(f"20 {way}", "90 -")
-        t.shot(way)
-        t.do("tap circle", "200 -")
-        t.shot(f"{way}_in")
-        for k in range(4):
-            t.do("tap circle", "60 -")
-            t.shot(f"{way}_in{k}")
-        for k in range(4):
-            t.do("tap cross", "60 -")
-        t.shot(f"{way}_out")
+    """The plaza stall of later towns, opened from the item shop: script instructions 45 (goods) and 2E 5 (shop)."""
+    t.do(*TOWN, "20 left", "90 -", "20 left", "90 -", "tap circle", "200 -")
+    at = t.game.u32(drive.SCRIPT_BASES) + viewer.SCRATCH
+    t.game.write(at, struct.pack("<7I", 0x45, 0, 0x2E, 5, 4, 5, viewer.SCRATCH + 16))
+    t.poke(t.game.thread() + 4, "I", at)
+    t.do("tap circle 20 180")
+    t.shot("menu")
+    t.do(f"tap down {STEP}")
+    t.shot("exit")
+    t.do(f"tap up {STEP}", "tap circle", "60 -")
+    t.shot("list")
+
+
+MEET = 0x0886FD04  # start of a battle: s1 = enemy pack, s0 = monster, out of t0 and t1
+
+
+def film(t, label, frames, step=6):
+    """A shot every `step` frames, for pictures that come without text."""
+    for n in range(frames // step):
+        t.game.step(step)
+        t.shot(f"{label}{n:02d}")
+
+
+def vixen(t):
+    """The Fugue Vixen (monster 109, pack 136): the only model with a sign on it."""
+    t.poke(MEET, "II", 0x24110000 | 136, 0x24100000 | 109)  # addiu $s1, $zero, 136; addiu $s0, $zero, 109
+    fight(t)
+    for turn in range(4):
+        refill(t)
+        t.do(*[f"tap right {STEP}"] * 4, "tap circle 20 10")
+        film(t, f"turn{turn}_", 420)
+        until(t, "m036_081")
+
+
+def hush(t):
+    """The Pout that seals magic: its speech bubble."""
+    fight(t)
+    t.do(f"tap right {STEP}", f"tap right {STEP}", "tap circle 20 40", f"tap down {STEP}", "tap circle 20 40",
+         "tap circle 10 10")
+    film(t, "hush", 300)
+
+
+def paro_learns(t):
+    """Paro repeats spells he heard (one bit each at 0x306B4): the page after a level gained."""
+    fight(t)
+    companions(t, (1, 2))
+    t.poke(t.vm + tour.PARTY + 0x20, "I", 19)
+    t.poke(t.vm + 0x306B4, "I", 1 << 9 | 1 << 17)
+    t.do("tap circle 20 40", "tap circle 10 10")
+    for n in range(40):
+        t.game.step(30)
+        t.shot(f"win{n:02d}")
+        if n > 14:
+            t.do("tap circle 10 20")
+
+
+def field_emote(t):
+    """Elise's "Hm" over her head when she looks around."""
+    t.do(*FIELD)
+    for n in range(3):
+        t.do("tap circle 10 2")
+        film(t, f"look{n}_", 90)
+        t.do("tap cross", "60 -", "20 down", "40 -")
 
 
 def companions(t, who=(1,)):
@@ -384,8 +433,17 @@ def menu_items_kept(t):
         t.do(f"tap down {STEP}")
 
 
-def menu_items_empty(t):
-    open_page(t, 2, ())
+def mimicry_page(t):
+    """The slime's page with a part of four monsters, the longest names first."""
+    rows = english.read_rows()
+    names = sorted(tour.distinct(t.iso, 17), key=lambda n: -english.width(rows.get(f"r017_{n:03d}_000", {"en": ""})["en"]))
+    t.do(*FIELD)
+    companions(t)
+    for page in range(3):
+        t.poke(t.vm + tour.PARTY + tour.MEMBER + 0x72, "4h", *names[4 * page:4 * page + 4])
+        t.do("tap triangle", "60 -", "tap circle", "60 -", "tap rtrigger", "40 -", "tap circle", "60 -")
+        t.shot(f"parts{page}")
+        t.do(*["tap cross", "60 -"] * 3)
 
 
 def menu_magic(t):
@@ -497,9 +555,10 @@ def banners(t, part, parts=4):
     """Every action name in the banner of a turn: the spell Heal takes each name in turn."""
     names = sorted(banner_names(t.iso).values())[part::parts]
     fight(t)
-    action = tour.Records(t, 16)  # the banner reads the action table: 4 is what the spell Heal does
+    heals = [(tour.Records(t, table), n) for table, n in ((15, 0), (16, 4), (16, 41), (23, 15))]  # all called Heal
     for table, n in names:
-        action.name(4, tour.record_text(t.iso, table, n)[0])
+        for records, heal in heals:
+            records.name(heal, tour.record_text(t.iso, table, n)[0])
         refill(t)
         act(t, 1, f"r{table:03d}_{n:03d}", only_banner=True)
         if not any(f"r{table:03d}_{n:03d}_" in key for key in t.banner):
@@ -905,7 +964,11 @@ SCENES = {
     "menu_gear": ("field", menu_gear),
     "menu_items": ("field", menu_items),
     "menu_items_kept": ("field", menu_items_kept),
-    "menu_items_empty": ("field", menu_items_empty),
+    "mimicry_page": ("field", mimicry_page),
+    "vixen": ("field", vixen),
+    "hush": ("field", hush),
+    "paro_learns": ("field", paro_learns),
+    "field_emote": ("field", field_emote),
     "menu_magic": ("field", menu_magic),
     "menu_town": ("field", menu_town),
     "terrains": ("field", terrains),
@@ -917,7 +980,7 @@ SCENES = {
     "battle_menus": ("field", battle_menus),
     "battle_empty": ("field", battle_empty),
     **{f"ending{n + 1}": ("world", functools.partial(ending, n=n, taps=taps))
-       for n, taps in enumerate((150, 150, 150, 220))},
+       for n, taps in enumerate((100, 120, 120, 150))},
     "stress": ("field", stress),
     "plaza": ("field", plaza),
     "arms_shop": ("field", functools.partial(shop, steps=["20 down", "90 -"], menu="m041_000", name="arms")),

@@ -1,12 +1,19 @@
 # The EBOOT hooks, word by word: address, word, disassembly. verify_build.py compares the build with it.
 0881B0CC	0A23009C	j 0x88c0270
 0881B0D0	00000000	nop
+08857A10	24060042	addiu $a2, $zero, 0x42
 08896C58	0A230051	j 0x88c0144
 08896C5C	00000000	nop
 0889723C	0A230068	j 0x88c01a0
 08897240	00000000	nop
 0889732C	0A230082	j 0x88c0208
 08897330	00000000	nop
+0889FF84	24060114	addiu $a2, $zero, 0x114
+0889FFA0	24060154	addiu $a2, $zero, 0x154
+0889FFBC	24060188	addiu $a2, $zero, 0x188
+088A00E0	24060114	addiu $a2, $zero, 0x114
+088A00FC	24060154	addiu $a2, $zero, 0x154
+088A0118	24060188	addiu $a2, $zero, 0x188
 088A4F4C	FF61F8FE	.word (conversion table, codes A0 and A1)
 088C0000	8C8F0068	lw $t7, 0x68($a0)
 088C0004	241901F4	addiu $t9, $zero, 0x1f4

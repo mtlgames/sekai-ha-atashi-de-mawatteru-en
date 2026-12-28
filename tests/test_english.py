@@ -74,7 +74,7 @@ def test_hooks_assemble_in_free_space():
     changed = {i & ~3 for i, (a, b) in enumerate(zip(elf, patched)) if a != b}
     cave = range(strtokens.CAVE - strtokens.BASE, strtokens.CAVE_END - strtokens.BASE)
     entries = {v[0] - strtokens.BASE + n for v in (*strtokens.HOOKS.values(), strtokens.WRAP) for n in (0, 4)}
-    entries.add(strtokens.CELL[0] - strtokens.BASE)
+    entries |= {address - strtokens.BASE for address in strtokens.SINGLE}
     assert len(elf) == len(patched) and all(i in cave or i in entries for i in changed)
 
 

@@ -160,7 +160,13 @@ end:
 # OWNER, a token without an entry, and the stub (`owner`) writes "'s ", in narrower letters throughout for a long name.
 # A "/name" line of that screen with 14 letters or more is narrowed too (`done`).
 OWNER = "\uf8fe"
-CELL = (0x088A4F4C, 0xFF610000, 0xFF61F8FE)  # address, original word, new word: codes A0 and A1
+CELL = 0x088A4F4C  # conversion table, codes A0 and A1
+# single words: {address: (original, new)}. The item catalog writes an element's two-digit value 16 px behind its name
+# (x 0x120, 0x158, 0x190, for gear without and with an attack value): each name moves left to the middle of its gap.
+# The slime's mimicry page writes the monster at x 0x38, over the end of "Hands": now 0x42 (its ability line stays).
+SINGLE = {CELL: (0xFF610000, 0xFF61F8FE), 0x08857A10: (0x24060038, 0x24060042),
+          **{at + step: (0x24060000 | old, 0x24060000 | new) for at in (0x0889FF84, 0x088A00E0)
+             for step, old, new in ((0, 0x120, 0x114), (0x1C, 0x158, 0x154), (0x38, 0x190, 0x188))}}  # addiu $a2, $zero, x
 
 
 def joined(text):
@@ -229,8 +235,9 @@ def check_hook_sites(elf):
     for entry, words in DISPLACED.items():
         if struct.unpack_from("<II", elf, entry - BASE) != words:
             raise ValueError(f"hook {entry:08X}: not the expected instructions")
-    if struct.unpack_from("<I", elf, CELL[0] - BASE) != CELL[1:2]:
-        raise ValueError("the conversion table has another entry for A0")
+    for address, (old, _) in SINGLE.items():
+        if struct.unpack_from("<I", elf, address - BASE) != (old,):
+            raise ValueError(f"{address:08X}: not the expected word")
     inside = {entry + 4 for entry in DISPLACED}
     for off in range(*CODE, 4):
         word, = struct.unpack_from("<I", elf, off)
@@ -258,7 +265,7 @@ def assemble_hooks():
         code += assemble(source.replace("EXPAND", hex(CAVE)).replace("ORIG", hex(start + ORIG)), start)
         out[entry], out[entry + 4] = 0x08000000 | start >> 2 & 0x3FFFFFF, 0
     out.update((CAVE + 4 * i, word) for i, (word,) in enumerate(struct.iter_unpack("<I", code)))
-    out[CELL[0]] = CELL[2]
+    out.update((address, new) for address, (_, new) in SINGLE.items())
     return out
 
 
@@ -271,7 +278,7 @@ def reviewed_hooks():
 def put_words(elf, words):
     """The original EBOOT with `words` written: over the displaced instructions, or into the empty cave."""
     check_hook_sites(elf)
-    sites = {CELL[0], *(entry + n for entry in DISPLACED for n in (0, 4))}
+    sites = {*SINGLE, *(entry + n for entry in DISPLACED for n in (0, 4))}
     out = bytearray(elf)
     for address, word in words.items():
         at = address - BASE
@@ -295,7 +302,7 @@ def listing():
     md = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
     lines = ["# The EBOOT hooks, word by word: address, word, disassembly. verify_build.py compares the build with it."]
     for address, word in sorted(assemble_hooks().items()):
-        if address == CELL[0]:
+        if address == CELL:
             lines.append(f"{address:08X}\t{word:08X}\t.word (conversion table, codes A0 and A1)")
             continue
         ins = next(md.disasm(struct.pack("<I", word), address))

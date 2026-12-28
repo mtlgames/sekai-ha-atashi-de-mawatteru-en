@@ -166,8 +166,11 @@ def test_hook_code_is_the_reviewed_code(monkeypatch):
     cave = sorted(a for a in words if a >= strtokens.CAVE)
     assert cave == list(range(strtokens.CAVE, 0x088C02D0, 4))
     stubs = {0x08896C58: 0x088C0144, 0x0889723C: 0x088C01A0, 0x0889732C: 0x088C0208, 0x0881B0CC: 0x088C0270}
-    assert set(words) - set(cave) == {strtokens.CELL[0], *(site + n for site in stubs for n in (0, 4))}
-    assert words[strtokens.CELL[0]] == 0xFF61F8FE  # code A1 keeps U+FF61
+    names = {0x0889FF84: 0x114, 0x0889FFA0: 0x154, 0x0889FFBC: 0x188, 0x088A00E0: 0x114, 0x088A00FC: 0x154,
+             0x088A0118: 0x188, 0x08857A10: 0x42}  # x of the item catalog's element names, of a monster mimicked
+    assert set(words) - set(cave) == {strtokens.CELL, *names, *(site + n for site in stubs for n in (0, 4))}
+    assert words[strtokens.CELL] == 0xFF61F8FE  # code A1 keeps U+FF61
+    assert {a: words[a] for a in names} == {a: 0x24060000 | x for a, x in names.items()}  # addiu $a2, $zero, x
     for site, stub in stubs.items():
         assert words[site] >> 26 == 2 and words[site + 4] == 0
         assert strtokens.jump_target(words[site], site) == stub

@@ -51,6 +51,8 @@ SPECIAL = {
     "m038_034": ("pout_count", 104, 1),  # its number stands at x144
     # Pouts with a menu of their own are its title too: x54 to the PP plate at x226
     **{f"r014_{n:03d}_000": ("pout_title", 170, 1) for n in (0, 2, 6)},
+    **{f"m043_{n:03d}": ("element", 24, 1) for n in (35, 36, 37)},  # item book: between two numbers
+    **{f"m037_{n:03d}": ("part", 40, 1) for n in (61, 62, 63, 64)},  # mimicry page: the name starts at 42 px
     "m043_030": ("price_label", 60, 1), # the price starts 64 px to the right of it (item book)
     "m041_069": ("price_head", 36, 1),  # shop list: x260, the comparison pane starts at x300
     # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)
