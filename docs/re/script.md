@@ -53,23 +53,24 @@ W = number of operand words. Meanings marked ? are guesses.
 | **25** | 1 + string | show message (observed window styles: 1, 3, 7) |
 | **26** | 3 x (string, word) | choice menu: text and branch offset of each |
 | 27 28 2A | 2 | give item / take item / pay money, with a failure branch |
-| 29 2B | 1 | item or screen commands? |
-| 2C 33 34 | 2 | set a table entry |
-| 2D 2E 2F 31 | 1 | message window position/style, flags, wait |
+| 29 2B | 1 | 2B: background picture; 29: item or screen command? |
+| 2C 33 34 | 2 | 2C: state of a personal quest (2 = open, 4 = done); 33 34: set a table entry |
+| **2E** | 1 | open a shop: 0-3 town shops and inn, 5 plaza stall, 9 small village's inn with items; 4 is unused |
+| 2D 2F 31 | 1 | message window position/style, flags, wait |
 | 30 | 0 | drop the message pointer |
 | **32** | string | point the message at this inline string (unused by the shipped scripts) |
 | 35 / 36 | 31 / 32 | map object definitions |
 | 37 / 38 / 39 | 30 / 34 / 29 | map object definitions |
-| 3A 3B 3C 3D 3E | 1 | menu/money/party commands? |
+| 3A 3B 3C 3D 3E | 1 | close the message (its mode) / add to the PP maximum / learn a field Pout / accept a town quest / travel to a place |
 | 3F | 3 | shop or table entries? |
 | 40 | 1 | jump if a list is empty |
 | 41 | 2 | pay, with a failure branch |
 | 42 46 47 4D | 0 | flags |
-| 43 45 48 49 4E | 1 | settings |
+| 43 45 48 49 4E | 1 | 45: goods list of the next shop; the others: settings |
 | 44 4A 4C | 2 | settings |
 | 4B | 3 | jump if item not held? |
-| 4F | 3 | shop/scene start (word 1: script to run afterwards) |
-| 50 | 4 | set a 2D table entry |
+| 4F | 3 | boss battle (word 1: script to run afterwards) |
+| 50 | 4 | write one field cell |
 | 51 52 | 2 / 1 | conditional jumps on story flags |
 
 ## Strings (verified (test): 3726 strings, all decode as cp932)

@@ -48,6 +48,11 @@ Standing non-bugs, `ok`:
 - decorative scribbles painted on signs, barrels and scrolls;
 - the tour sets stats, money and items by hand: odd amounts, 0 HP or a full bag are not bugs. It also shows some
   message boxes with a message swapped in, so the buttons (Yes/No) under it may not fit the sentence;
+- in dungeon narration (yellow or white lines without a speaker), empty rows above the text: the original fills that
+  box from the bottom;
+- "A scoop named Scoop" (a joke), "Left" for a count still needed, and "Hm..." beside Elise on the page of a find;
+- a quest giver's name printed across the portrait, and HP/MP/PP labels over a portrait: the original's layout;
+- two screens in one tile's fade: a list closing while a menu opens;
 - anything identical in the original's sheet.
 
 ## Verdicts

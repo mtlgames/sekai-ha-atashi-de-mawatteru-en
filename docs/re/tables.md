@@ -33,4 +33,12 @@ relying on it across the translation. D4 says engine work before abbreviating.
   tables at 0xA0E60 and 0xC0E60. For example, word index 0x2422 in the first yields U+3042 and index
   0x3042 in the second yields 0x2422. The actual name-entry grids are in MESS_TBL 042.
 
+## Phase 8 findings (verified in the game)
+- r007 (skills): row = 4 * monster + part (head, body, hands, feet). The mimicry pages show the name when the word at
+  record + 0x2C is not 0.
+- r000 (town quests): u16 +0x78 = 1 for a quest that asks for finds, +0x7A = which one (r025).
+- Bank 40 (save texts) is never fetched by code: the PSP's own dialogs replaced it. The name entry screen (bank 42,
+  NAME/ICON_TEX) is never opened. `tools/debug/fetched.py` lists the message slots the code reads;
+  `docs/text_unshown.tsv` gives the reason for each row the tour could not show.
+
 The XMB title is UTF-8 in PARAM.SFO. See [extraction.md](extraction.md) for coverage and exclusions.

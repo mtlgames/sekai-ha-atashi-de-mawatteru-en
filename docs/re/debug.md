@@ -45,13 +45,32 @@ look at the sheet, then `--record`.
 | 0x306D8 | monsters seen, 19 bytes of bits |
 | 0x30724 | message banks: a pointer per bank to its string pointers |
 
+| 0x2FD5C | finds: what lies on each cell, u16, 8 a row; 3000 + n = find n of a quest (r025) |
+| 0x2FFC2 | place, one byte |
+| 0x306AB | 1 = dark Elise (Pouts 38-43 are hers only) |
+| 0x306B4 | spells Paro has heard, bits |
+
+Other structs: battle `*(0x088E936C)` (+0 step, +0x1C state, jump table 0x088A46DC, +0xA48 Pout Frenzy); field
+`*(0x088EB38C)` (+0x3C column and row, +0x84 quest records). A battle starts at 0x0886FD04 with $s1 = pack and $s0 =
+monster: patch the two instructions there to meet any monster (scene vixen).
+
 **Dungeon:** in the field save write 0x32 to place 0's cells and press circle ("Enter the dungeon?"). The game reads the
 cell under the player at that moment, so any cell type can be tried in place.
 **Events:** an injected instruction must end with `3A 0`, `04`, or the event never closes (`tour_scenes.inject`).
 
+**Shops:** `45 <goods>`, `2E <kind>` injected from an open shop opens any other kind (scenes plaza, village_inn).
+
+## QA tour (phase 8)
+`python -X utf8 tools/debug/tour.py [--jobs 4] [SCENE ...]` runs the scenes of `tour_scenes.py`; each leaves shots, every
+string drawn with its position (`text.tsv`) and texts that run into each other (`overlap.tsv`) in `work/qa/tour/`.
+Then `overlap.py`, the skill's `textcover.py`, `unseen_calls.py`, `sheets.py`. `probe` is for finding routes.
+PPSSPP memory breakpoints (`tour_scenes.readers`) tell which code reads a picture: that is how the page of a find was
+found, after no scene had shown the picture 1146_0.
+
 ## Not reached
 - Boss battles (same battle UI; the boss lines show in the viewer).
-- Table and EBOOT strings (menus, items, loading tips) are not in the viewer: they appear on the menu scenes only.
-  Phase 5 needs its own way to force them (long names into the tables, or RAM pokes).
-- No save editor: the save is written through sceUtility and its layout was not mapped. Stress cases (full item
-  lists, max numbers, long names) need RAM pokes through `drive.py` in phase 8.
+- An empty bag opened from the menu by RAM pokes crashes the original game too (same address): not ours.
+- The dungeon question for a chest without a key (m039_001) with its price beside the second line: the text ends at
+  x222, the price starts at x280.
+- No save editor: the save is written through sceUtility and its layout was not mapped. Stress cases are RAM pokes in
+  the tour's scenes (stress, bag*, menu_*).

@@ -25,13 +25,23 @@ descriptions by character. Both rule out full English. The files keep their size
 
 ## Word wrap
 0x0881B0CC compares the pen (state+8) with the limit (state+0x38, 16 px short of the pane) before each character. For
-a token the hook adds the word's width, less 14 px (`SLACK`: 16 + the 8 px space - 10 px that keep ink off the border).
+a token the hook adds the word's width, less 9 px (`SLACK`: of the 16 px + the 8 px space, the rest keeps ink off the
+border). The last word of a text has no space after it; the build gives it one, else it escapes that check.
 
 ## Condensed letters
 U+A000-A05F are the ASCII glyphs at 68 percent width, appended to the font. `english.fitted` and `english.tokenise`
 use them for record names, descriptions and message-table lines that are too wide for the tightest window they are
 shown in. Event text (Shift-JIS) can't use them. U+A060-A0BF are a second set at 58 percent, which `fitted` takes only
 when the first is still too wide (so far one label: "Weapon" in the 40 px gear list).
+
+## Positions changed in the code
+`strtokens.SINGLE` lists single instructions with a new x: the element names of the item catalog and the monster's name
+on the mimicry page, which stood too close to the label or number before them. `verify_build.py` accepts these words only.
+
+## Rows with a limit of their own
+`english.SPECIAL` narrows rows that a second, smaller window shows too (skill names on the mimicry pages, quest names on
+the page of a find). The width gate knows one window per text group, so such rows were found in the game only:
+`tools/debug/overlap.py` (texts that run into each other) and `tools/debug/unseen_calls.py` (screens no scene opened).
 
 ## Event dialogue
 `english.compose` wraps to 348 px and pages by three lines. The speaker's name is colour 6 (`%C006`), the speech colour

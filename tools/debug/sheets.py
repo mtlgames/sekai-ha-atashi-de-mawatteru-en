@@ -7,6 +7,7 @@ tile has the name of its shot above it. A shot whose picture is the same as an e
 is one that drew no text, unless the scene is in PICTURES. Sheets are OUT/<scene>_<nn>.png; old ones of the scene go.
 """
 import argparse
+import fnmatch
 import hashlib
 import sys
 from pathlib import Path
@@ -14,9 +15,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+ISO = ROOT / "build/sekai-atashi_en.iso"
 CAPTION = 14
 SIDE = 1980  # readers shrink pictures of more than 2000 px a side
-PICTURES = {"graphics", "credits", "cards"}  # scenes about pictures: shots without text count too
+# scenes where shots without text count too (words drawn as pictures), and which of them
+PICTURES = {**{f"ending{n}": "*" for n in range(1, 5)}, "hush": "*bubble*", "paro_learns": "*win*",
+            "vixen": "*turn0_*0", "tips": "*load*0"}
 
 
 def top_of(rows):
@@ -33,7 +37,7 @@ def tiles(folder):
         drawn.setdefault(shot, []).append(float(y))
     seen = set()
     for file in sorted(folder.glob("[0-9]*.png")):
-        if file.stem not in drawn and folder.name not in PICTURES:
+        if file.stem not in drawn and not fnmatch.fnmatch(file.stem, PICTURES.get(folder.name, "")):
             continue
         image = Image.open(file).convert("RGB")
         if folder.name.startswith("events"):
@@ -86,6 +90,18 @@ def main():
         total += count
         print(f"{folder.name}: {count} sheets")
     print(f"{total} sheets in {args.out}")
+    if not args.scenes and args.root.resolve() == ROOT / "work/qa/tour":
+        import tour_scenes
+        built, old = ISO.stat().st_mtime, []
+        for name in tour_scenes.SCENES:
+            done = args.root / name / "done"
+            if name not in tour_scenes.SCRATCH and (not done.exists() or done.stat().st_mtime < built):
+                old.append(name)
+        if old:
+            print("not shot on this build: " + ", ".join(old))
+            return 1
+        # phase8_check.py: these scenes ran on this image (a rebuild gives the same bytes with a new date)
+        (args.root / "build.sha1").write_text(hashlib.sha1(ISO.read_bytes()).hexdigest() + "\n", encoding="utf-8")
     return 0
 
 

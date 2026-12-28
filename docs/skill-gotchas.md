@@ -20,3 +20,13 @@ translation.md: after a story pass, re-checking only the changed lines does not 
 pipeline.md: before fighting for pixels on a short status label, check that the game draws it at all: poke the flag in RAM and look (here the status screen uses an icon).
 translation.md: a story re-read after polish fixes always returns new Minor notes. Cap the fix rounds up front, then waive the rest with a reason, or the phase never ends.
 pipeline.md: a range check that allows whole directory records and sector allocations passes stray writes; allow only the changed fields, check their values and zero padding, and have iso9660.patch log its writes for romdiff.py --writes.
+platform-psp.md: keystone assembles MIPS `jal label` with a wrong target; pass the absolute address.
+emulator-qa.md: PPSSPP has no Lua, but a stub in unused code space can log every drawn string with x, y to RAM; the tour empties the buffer (tools/debug/textlog.py). It gives coverage, overlaps and widths without reading a picture.
+emulator-qa.md: PPSSPP's debugger has memory.breakpoint.add: counting (pc, ra) of the reads of a texture's entry shows which screen draws a picture nobody has seen (tools/debug/tour_scenes.py readers()).
+emulator-qa.md: coverage by string misses whole screens whose strings also appear elsewhere. Compare the x, y constants of every text call in the code with the positions the tour logged (tools/debug/unseen_calls.py): it found six unseen layouts and a real overlap.
+pipeline.md: one record table can be shown in two windows; the width gate holds one limit per text group. Rows in a second, narrower window need a limit of their own.
+pipeline.md: with a word-wrap hook that measures "word + space", the last word has no space and escapes the check.
+emulator-qa.md: a scene that forces a state must check that the strings it is about were drawn (coverage per scene), else it passes on the wrong screen.
+emulator-qa.md: `timeout` around an emulator run looks like a crash of the game, and a hung emulator keeps the ISO open: the next build fails with PermissionError.
+platform-psp.md: menus may draw from a loader thread with a 4 KB stack; a text hook with a big stack buffer must be checked there.
+emulator-qa.md: tour workers that each read the disc hold 650 MB; read it once in a process of its own and hand over what is needed.

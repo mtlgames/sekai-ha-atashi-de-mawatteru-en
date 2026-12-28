@@ -25,6 +25,19 @@ All rows are redrawn (phase 6): `tools/gfx_ui.py`, `tools/gfx_credits.py` and `t
 `gfx/`. `tools/gfx.py` finds each image by md5 in every disc file, so all copies change; `gfx.py check` fails on a pixel
 changed outside the declared rects, `gfx.py preview <group>` writes before and after PNGs to `work/gfx/out/`.
 
+## Seen in the game (phase 8, scenes of `tools/debug/tour.py`)
+| Picture | Scene |
+|---|---|
+| 103_0 battle atlas | mimic, mimic_again, battle_end |
+| 112_0 spell banner | paro_learns (`win*`) |
+| 220_0 dinner | inn_night, food |
+| 221_0 signboards | arms_shop, item_shop, plaza, village_inn (the shady house's sign is never used) |
+| 1146_0 Hm... | gather (beside Elise on the page of a find) |
+| 097_6F4 Ma, crossed out | hush (`bubble*`: magic sealed) |
+| 483_35D78 emblem | vixen: the model was filmed, the sign itself is not legible from any side |
+| credits, ED.PMF | ending4 |
+| 1765_0 name entry tabs, ENDING.BIN stills | never loaded: seen in the file only |
+
 ## Kept Japanese (D5: logo with no official English version)
 - Title logo: GIM 2626_0, PSP_GAME/ICON0.PNG, CARD.BIN PNGs (memory-stick icons), first frame of ED.PMF.
 

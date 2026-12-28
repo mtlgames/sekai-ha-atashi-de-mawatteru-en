@@ -6,6 +6,7 @@
 4. no text runs into another or off the screen (overlap.py), centred texts are centred (docs/centred.tsv, inkbox.py)
 5. every contact sheet has a current verdict "ok" or "fixed" (qa_gate.py), docs/polish.md has no open line
 """
+import hashlib
 import subprocess
 import sys
 from pathlib import Path
@@ -28,15 +29,12 @@ def tour_problems():
     """Scenes that failed, never ran, or ran on another build."""
     sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/debug")]
     import tour_scenes
-    built = (ROOT / ISO).stat().st_mtime
+    toured = ROOT / "work/qa/tour/build.sha1"  # written by sheets.py once every scene has run on the image
+    if not toured.exists() or toured.read_text().strip() != hashlib.sha1((ROOT / ISO).read_bytes()).hexdigest():
+        yield "the tour ran on another build (tour.py, then sheets.py)"
     for name in tour_scenes.SCENES:
-        done = ROOT / "work/qa/tour" / name / "done"
-        if name in tour_scenes.SCRATCH:
-            continue
-        if not done.exists():
+        if name not in tour_scenes.SCRATCH and not (ROOT / "work/qa/tour" / name / "done").exists():
             yield f"scene {name} failed or never ran"
-        elif done.stat().st_mtime < built:
-            yield f"scene {name} ran on an older build"
 
 
 def centred_problems():
