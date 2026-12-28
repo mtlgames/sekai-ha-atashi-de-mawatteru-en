@@ -1,6 +1,6 @@
 # Sekai wa Atashi de Mawatteru: Hikari to Yami no Princess (PSP, ULJM05468) English translation
 
-Skill: translate-retro-game; `python tools/skill.py` prints its folder (`$SKILL` below), `python tools/skill.py <script.py> args` runs one of its scripts. Read its SKILL.md before ROM, text or QA work. Never paste a `plugins/cache/<hash>` path.
+Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python tools/skill.py <script.py> args` runs one of its scripts. Read its SKILL.md before ROM, text or QA work. Never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/sekai-atashi_en.iso (checks the dump against `rom.sha1` first)
