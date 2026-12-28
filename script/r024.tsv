@@ -10,7 +10,7 @@ r024_002_028	0002B0	44		ボンファイ村\宿屋のおばさん	Bonfire Town\In
 r024_002_072	0002DC	244		　たき火を見に来る客に焼いて食べさせるイモムシの肉を手に入れてくる。\　これがいわゆるヤキイモらしい	Get Tuberpillar Meat to roast for the folks who come to see the bonfire. Apparently that's what they call a baked tuber!	r024_description
 r024_003_000	0003D8	28		盗まれたイヤリング	Stolen Earring	r024_name
 r024_003_028	0003F4	44		ポートタウン\道具屋のお姉さん	Port Town\Item Shop Miss	r024_source
-r024_003_072	000420	244		　盗賊に盗まれたイヤリングを取り戻す。\　彼氏にもらった大事なものだとか\（うらやましくなんかないわよ）	Get back the Stolen Earring from the thieves. It's a precious gift from her boyfriend, she says (Not that I'm jealous!)	r024_description
+r024_003_072	000420	244		　盗賊に盗まれたイヤリングを取り戻す。\　彼氏にもらった大事なものだとか\（うらやましくなんかないわよ）	Get back the Stolen Earring from the thieves. It's a precious gift from her boyfriend, she says. (Not that I'm jealous!)	r024_description
 r024_004_000	00051C	28		ペリカンのトサカ	Pelican Crest	r024_name
 r024_004_028	000538	44		オアシス村\宿屋のおばさん	Oasis Town\Inn Missus	r024_source
 r024_004_072	000564	244		　雨乞いのお守りになるペリカンのトサカを手に入れてくる	Get a Pelican Crest, which works as a rainmaking charm	r024_description

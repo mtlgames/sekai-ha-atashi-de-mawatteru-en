@@ -25,8 +25,8 @@ descriptions by character. Both rule out full English. The files keep their size
 
 ## Word wrap
 0x0881B0CC compares the pen (state+8) with the limit (state+0x38, 16 px short of the pane) before each character. For
-a token the hook adds the word's width, less 9 px (`SLACK`: of the 16 px + the 8 px space, the rest keeps ink off the
-border). The last word of a text has no space after it; the build gives it one, else it escapes that check.
+a token the hook adds the word's width, less 8 px (`SLACK`: of the 16 px + the 8 px space, the rest keeps ink off the
+border and inside the 159 columns the game clears; ink in the 160th stays on the pane). The last word of a text has no space after it; the build gives it one, else it escapes that check.
 
 ## Condensed letters
 U+A000-A05F are the ASCII glyphs at 68 percent width, appended to the font. `english.fitted` and `english.tokenise`

@@ -610,6 +610,22 @@ def inn_night(t):
         t.shot(f"night{n}")
 
 
+def inn_hungry(t):
+    """To bed without dinner; then dinner twice, with the Pout that allows it."""
+    t.do(*TOWN)
+    t.poke(t.vm + tour.MONEY, "I", 99999)
+    t.poke(t.vm + PP, "HH", 99, 98)
+    t.game.write(t.vm + POUTS, b"\xff" * 8)
+    t.do("20 left", "90 -", "tap circle", "200 -")
+    until(t, "m041_012")
+    t.do(f"tap down {STEP}", "tap circle", "60 -")
+    t.shot("no_dinner")
+    t.do("tap cross", "60 -", f"tap up {STEP}")
+    for n in range(12):
+        t.do("tap circle", "60 -")
+        t.shot(f"dinner{n:02d}")
+
+
 def act(t, command, label, pick=0, most=30, only_banner=False):
     """One turn: command `command` (0 attack .. 5 run), entry `pick` of its list. Shoots what the turn writes, or with
     only_banner the first thing alone (t.banner: its rows)."""
@@ -765,9 +781,23 @@ def floors(t):
 
 
 def tips(t):
-    """The loading screen behind the title, with one of its lines (the other scenes draw all 16, seldom in a shot)."""
-    t.do(*LOAD)
-    film(t, "load", 300)
+    """The loading screen's bubble with each of its 16 lines, held over the idle map (as measure.py does it): real
+    loads take a few frames here."""
+    t.do(*MAP)
+    pc, old = 0x088218DC, t.game.mem(0x088218DC, 16)
+    t.poke(0x08821938, "I", 0)  # the map's own HUD does not stop the bubble
+    for n in range(16):
+        for slot in range(16):  # the picker takes a slot at random
+            t.message(44, slot, n)
+        t.poke(pc, "4I", 0x0C000000 | 0x088217D0 >> 2, 0, 0x10000009, 0)  # run the picker
+        t.game.step(3)
+        t.poke(pc, "II", 0x1000000B, 0)  # then keep what it picked
+        t.game.step(90)
+        t.shot(f"tip{n:02d}")
+        if f"m044_{n:03d}" not in t.drawn():
+            raise ValueError(f"loading line {n} not drawn")
+        t.game.write(pc, old)
+        t.game.step(30)
 
 
 def travel(t, land):
@@ -1148,6 +1178,7 @@ SCENES = {
     "shop_refusals": ("field", shop_refusals),
     "shop_lines": ("field", shop_lines),
     "inn_night": ("field", inn_night),
+    "inn_hungry": ("field", inn_hungry),
     "item_shop": ("field", functools.partial(shop, steps=["20 left", "90 -", "20 left", "90 -"], menu="m041_006",
                                              name="item")),
     "battle_menus": ("field", battle_menus),

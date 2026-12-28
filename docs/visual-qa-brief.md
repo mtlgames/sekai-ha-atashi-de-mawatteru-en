@@ -50,6 +50,17 @@ Standing non-bugs, `ok`:
   message boxes with a message swapped in, so the buttons (Yes/No) under it may not fit the sentence;
 - in dungeon narration (yellow or white lines without a speaker), empty rows above the text: the original fills that
   box from the bottom;
+- unused records, which the tour shows because the tables hold them, translated as they stand: names and descriptions
+  "0", "None", "Not Set", "Undecided", "Weapon 80", "Moved to Food 1", "Reserved Battle Item", rows of A, B and C, an
+  unnamed place, a list row or price without a name, an empty description of Warp;
+- swapped-in messages: scenes `field_messages`, `dungeon`, `shop_lines`, `mimic` and `pouts` read many messages in the
+  place of one, so a sentence may be half of a pair, break in the middle of a word, show a yen sign for a line break,
+  repeat on two lines or name another body part than its picture. Each is seen in its own box in another scene
+  (`field_pout*`, `floors`, `inn_hungry`, `inn_night`, `battle_*`);
+- scrolling credits cut at the edge of a tile: the next tile starts at once beside it, so two names seem to run together;
+- "MAG" on the battle icon (the original's own English lettering), "Mister" and "Arms Shop Mister" (what Elise calls him),
+  "Training Hall" (a room, not the training grounds), "the haunted house" (Elise's words for the mansion);
+- a quote or bracket that opens on the tile before (`_p1`) and closes on this one;
 - "A scoop named Scoop" (a joke), "Left" for a count still needed, and "Hm..." beside Elise on the page of a find;
 - a quest giver's name printed across the portrait, and HP/MP/PP labels over a portrait: the original's layout;
 - two screens in one tile's fade: a list closing while a menu opens;

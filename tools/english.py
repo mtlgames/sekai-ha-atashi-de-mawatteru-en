@@ -36,6 +36,7 @@ NO_NAME = f"%X0004%n%X{TEXT_X:04}"
 SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
 GATHER = (2, 4, 7, 13, 14, 15, 17, 18, 26, 27, 31, 34, 40, 44, 45)  # town quests of type 1 (u16 at record + 0x78)
 SPECIAL = {
+    **{f"m037_{n:03d}": ("prompt", 204, 1) for n in range(69, 75)},  # the bag's "you can't discard it" is a small box
     "m037_082": ("list_label", 36, 1),  # the count heading of the quest list starts 36 px from the frame
     # red line under a Pout's description of up to five lines: the game breaks it by character
     "m038_058": ("ability_detail", 152, 1), "m038_059": ("ability_detail", 152, 1),

@@ -52,11 +52,11 @@ m037_066	0004DA	6		外す	Remove	com
 m037_067	0004E0	22		アイテムがありません	You have no items.	com
 m037_068	0004F6	22		本当に　捨てますか？	Really throw this away?	com
 m037_069	00050C	16		大事な物なので	This is important,	com
-m037_070	00051C	18		捨てられません。	so you can't discard it.	com
+m037_070	00051C	18		捨てられません。	so you must keep it.	com
 m037_071	00052E	16		大事な物なので	This is important,	com
 m037_072	00053E	14		使えません。	so you can't use it.	com
-m037_073	00054C	18		装備しているので	You have it equipped,	com
-m037_074	00055E	18		捨てられません。	so you can't discard it.	com
+m037_073	00054C	18		装備しているので	You're wearing it,	com
+m037_074	00055E	18		捨てられません。	so you must keep it.	com
 m037_075	000570	8		誰を？	On whom?	com
 m037_076	000578	16		使用しますか？	Use it?	com
 m037_077	000588	18		－－－－－－－－		com

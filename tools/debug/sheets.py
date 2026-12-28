@@ -19,7 +19,7 @@ CAPTION = 14
 SIDE = 1980  # readers shrink pictures of more than 2000 px a side
 # scenes where shots without text count too (words drawn as pictures), and which of them
 PICTURES = {**{f"ending{n}": "*" for n in range(1, 5)}, "hush": "*bubble*", "paro_learns": "*win*",
-            "vixen": "*turn0_*0", "tips": "*load*0"}
+            "vixen": "*turn0_*0"}
 
 
 def top_of(rows):

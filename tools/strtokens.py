@@ -211,7 +211,9 @@ compare:
     j 0x0881B0D4
     slt $at, $v0, $v1
 """)
-SLACK = 9  # a line's ink ends at most 160 px into a pane of 10 cells: the game clears no more than that
+# A line's ink ends at most 159 px into a pane of 10 cells: the game clears no more than that. With 9 the outline of a
+# letter in the 160th column stayed on the pane for every item opened after it.
+SLACK = 8
 
 
 # the two words each hook overwrites, in the dump
