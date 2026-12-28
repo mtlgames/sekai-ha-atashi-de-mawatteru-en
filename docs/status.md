@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release verification in progress. `python -X utf8 tools/build.py` writes the English ISO, with a
+- **Phase:** 9. Release 1.0 verified locally, unpublished. `python -X utf8 tools/build.py` writes the English ISO, with a
   signed EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
@@ -58,12 +58,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     scene passed when run again, and 40 loads in a row passed. In a later tour scenes stopped with MemoryError because the
     PC was short of memory, which may be the cause of both: run the event scenes with `--jobs 1` or 2 when others work.
   - Pictures: `docs/re/graphics.md` says which scene shows each redrawn one.
-- **Phase 9 in progress:** version 1.0, ISO SHA-1 `fe7625c1a9d06311355fdb55607d0df84027bb43`. The original
-  patch exceeded the audit limit. Keeping the dungeon model blocks brought the patch under the limit.
-  The first attempt crashed on dungeon entry. With nonempty blocks at the joins the dungeon and floors
-  routes pass. `build/rc2.iso` matches `build/sekai-atashi_en.iso` byte for byte.
-- **Next:** finish the tour, review new sheets, record chapter playtests and commit four page screenshots,
-  then run `python -X utf8 tools/release.py --version 1.0 --force`. Keep the verified ZIP local.
+- **Done (phase 9):** `python -X utf8 tools/release.py --version 1.0 --force` exited 0 on 2026-12-29.
+  `release/My_World_My_Way_PSP_EN_v1.0.zip` holds only the xdelta patch and README. Applying the patch to a
+  clean copy reproduced `build/sekai-atashi_en.iso` byte for byte (320,663,552 bytes, CRC32 7F53DF28,
+  SHA-1 `fe7625c1a9d06311355fdb55607d0df84027bb43`). The patch audit passed at the original 16 MiB limit.
+  - Tested the signed build from a cold boot. All 90 scenes ran on this hash. The two changed sheets
+    (`dungeon_00`, `floors_00`) passed two Codex reviews after the compression fix. All 503 sheets and 13 story
+    parts passed, with zero stale scenes. 6,889 of 6,956 English rows were logged, 67 exceptions in `docs/text_unshown.tsv`.
+  - Chapter playtests on the byte-identical `build/rc2.iso` are in `docs/bugs.md`. One minor page break retained
+    (D19). The four page screenshots are from the final smoke and tour.
+- **Next:** no release tasks remain. Keep the package local under D6. Reruns need the QA records in `work/`.
 - **Open risks:** never seen on a screen: the two save dialogs for a full or missing Memory Stick, the title in a real
   XMB, the name entry screen (the game never opens it). The Vixen's sign (483_35D78) is not legible in the game.
   Staff name readings are unverified (D15), most doubtful: 二十翔 Sho Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季
