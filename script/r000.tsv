@@ -50,9 +50,9 @@ r000_015_036	0007B0	84		水晶の玉を作るためにカケラを集める	Gath
 r000_016_000	00080C	28		クイーンエルフ退治	Queen Elf Hunt	r000_name
 r000_016_028	000828	8		匹	{blank}	r000_counter
 r000_016_036	000830	84		この世界は誰のものかクイーンエルフと話し合い、決着をつける	Talk with the Queen Elf about who this world belongs to, and settle it once and for all.	r000_description
-r000_017_000	00088C	28		渇きの真珠集め	Thirst Pearl Hunt	r000_name
+r000_017_000	00088C	28		渇きの真珠集め	Pearl of Thirst Hunt	r000_name
 r000_017_028	0008A8	8		個	{blank}	r000_counter
-r000_017_036	0008B0	84		マーシータウンの水没を防ぐために、砂漠でしか採れない渇きの真珠を手に入れる	To save Marsh Town from floods, get every Pearl of Thirst you need in the desert.	r000_description
+r000_017_036	0008B0	84		マーシータウンの水没を防ぐために、砂漠でしか採れない渇きの真珠を手に入れる	To save Marsh Town from floods, get every Pearl of Thirst you need. Only the desert has them.	r000_description
 r000_018_000	00090C	28		とむらいの花集め	Mourning Flower Pick	r000_name
 r000_018_028	000928	8		本	{blank}	r000_counter
 r000_018_036	000930	84		沼地に咲くとむらいの花を摘んでくる	Pick Mourning Flowers in the Swamp.	r000_description
@@ -124,7 +124,7 @@ r000_040_028	001428	8		個	{blank}	r000_counter
 r000_040_036	001430	84		数珠を作る数珠玉を集めてくる	Gather Prayer Beads to string together.	r000_description
 r000_041_000	00148C	28		キラーチェリー退治	Killers in Bloom	r000_name
 r000_041_028	0014A8	8		匹	{blank}	r000_counter
-r000_041_036	0014B0	84		サクラの魔物を退治する	Defeat the cherry blossom monsters.	r000_description
+r000_041_036	0014B0	84		サクラの魔物を退治する	Defeat the Killer Cherries among the cherry blossoms.	r000_description
 r000_042_000	00150C	28		いただきネコマタ退治	Stealth Cats	r000_name
 r000_042_028	001528	8		匹	{blank}	r000_counter
 r000_042_036	001530	84		花をいただきに来るネコマタを退治する	Defeat the Ninja Cats that come to help themselves to the flowers.	r000_description

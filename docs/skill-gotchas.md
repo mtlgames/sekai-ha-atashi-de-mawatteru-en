@@ -18,3 +18,4 @@ emulator-qa.md: a debug warp by file offset breaks once translated text moves th
 graphics.md: credits burned into a scrolling movie can be redrawn: rebuild the background from frames where the letters are elsewhere, keep frames on disk, not in memory, and re-encode only the changed GOPs (tools/gfx_movie.py, tools/pmf.py).
 translation.md: after a story pass, re-checking only the changed lines does not renew a chapter verdict. Leave Minors for the polish list, fix Critical/Important, and re-read the whole changed chapter.
 pipeline.md: before fighting for pixels on a short status label, check that the game draws it at all: poke the flag in RAM and look (here the status screen uses an icon).
+translation.md: a story re-read after polish fixes always returns new Minor notes. Cap the fix rounds up front, then waive the rest with a reason, or the phase never ends.

@@ -155,8 +155,8 @@ s004_05BAC	005BAC	20		わかってるようだな	Looks like it	choice
 s004_05BD4	005BD4	108		　ピンクスライムってな何万匹に一匹の\珍種だぜ、大事に育ててやってくれよ・・・\　育て方はわかったのかね？」\	A pink slime's a rare breed, one in tens of thousands, so you take good care of it... Think she figured out how to raise it?	dialogue
 s004_05C50	005C50	16		注意が必要だが	There's a catch	choice
 s004_05C64	005C64	20		もうわかるだろう	She'll get it	choice
-s004_05C8C	005C8C	576	戦士ネロ	%X0004%n戦士ネロ%X0108「ピンクは戦闘が終わると、気まぐれに\モノマネを覚えるんだ。\　戦った魔物の「腕」とか、「体」とかな。\　ワーネコの腕を真似れば強さはワーネコと同じ\になって、剣を使うこともできる。\　体を真似ればＨＰも真似するし鎧も着れるぜ。\　足を真似れば靴をはけるし、魔法使いの頭を\真似れば魔法を覚えちまうこともできるんだ。\　一度覚えた魔法は二度と忘れないしな！\　少しでも強い魔物に出会わせてモノマネさせる\ようにしなよ、そうすりゃいい戦いのパートナー\になってくれるぜ。\　ステータス画面でＲボタンを押せば、\ピンクが何を真似てどう強くなったか\確認できるよ・・・」\	[Nero] When a battle ends, Pinky learns to mimic something, if it's in the mood. Say, the "hands" of a monster you fought, or its "body." If it mimics a Warcat's hands, it gets as strong as a Warcat, and it can even use a sword. If it mimics a body, it copies the HP, too, and it can wear armor. If it mimics feet, it can wear boots, and if it mimics a mage's head, it might even learn magic. And once it learns a spell, it never forgets it! Try to have it meet and mimic the strongest monsters you can, and it'll make a fine partner in battle. Press the R button on the status screen, and you can check what Pinky's mimicked and how it's gotten stronger...	dialogue
-s004_05ED8	005ED8	480	戦士ネロ	%X0004%n戦士ネロ%X0108「モノマネを覚える時、変化する能力値が\表示されるんだ。\　上がる能力値は赤で、下がるのは青で、な。\　下がる能力値ばっかりだったら×ボタンで\モノマネしないを選べばいい。\　ただ・・・\　能力値が上がるからって、あわてて○ボタンを\押しちゃだめだぜ。\　装備品のことも確かめるんだ。\　いくら能力値が上がるといっても、\スライムの体じゃ鎧が着れないし、\ムシの足じゃ靴がはけない。\　ワーネコの腕は剣を持てるが、\弓矢は使えない・・・\　なんてことも考えなきゃな！」\	[Nero] When it's about to mimic something, you'll see which stats change. The ones going up are in red, the ones going down are in blue. If it's nothing but stats going down, press the × button and choose not to mimic. Just one thing... Don't go rushing to press the ○ button because some stat goes up. Check on your gear, too. No matter how much the stats go up, a slime's body can't wear armor, and a bug's feet can't wear boots. A Warcat's hands can hold a sword, but they can't use a bow... You gotta think about that kinda thing, too!	dialogue
+s004_05C8C	005C8C	576	戦士ネロ	%X0004%n戦士ネロ%X0108「ピンクは戦闘が終わると、気まぐれに\モノマネを覚えるんだ。\　戦った魔物の「腕」とか、「体」とかな。\　ワーネコの腕を真似れば強さはワーネコと同じ\になって、剣を使うこともできる。\　体を真似ればＨＰも真似するし鎧も着れるぜ。\　足を真似れば靴をはけるし、魔法使いの頭を\真似れば魔法を覚えちまうこともできるんだ。\　一度覚えた魔法は二度と忘れないしな！\　少しでも強い魔物に出会わせてモノマネさせる\ようにしなよ、そうすりゃいい戦いのパートナー\になってくれるぜ。\　ステータス画面でＲボタンを押せば、\ピンクが何を真似てどう強くなったか\確認できるよ・・・」\	[Nero] When a battle ends, Pinky learns to mimic something, if it's in the mood. Say, the "Hands" of a monster you fought, or its "Body." If it mimics a Warcat's Hands, it gets as strong as a Warcat, and it can even use a sword. If it mimics a Body, it copies the HP, too, and it can wear armor. If it mimics Feet, it can wear boots, and if it mimics a mage's Head, it might even learn magic. And once it learns a spell, it never forgets it! Try to have it meet and mimic the strongest monsters you can, and it'll make a fine partner in battle. Press the R button on the status screen, and you can check what Pinky's mimicked and how it's gotten stronger...	dialogue
+s004_05ED8	005ED8	480	戦士ネロ	%X0004%n戦士ネロ%X0108「モノマネを覚える時、変化する能力値が\表示されるんだ。\　上がる能力値は赤で、下がるのは青で、な。\　下がる能力値ばっかりだったら×ボタンで\モノマネしないを選べばいい。\　ただ・・・\　能力値が上がるからって、あわてて○ボタンを\押しちゃだめだぜ。\　装備品のことも確かめるんだ。\　いくら能力値が上がるといっても、\スライムの体じゃ鎧が着れないし、\ムシの足じゃ靴がはけない。\　ワーネコの腕は剣を持てるが、\弓矢は使えない・・・\　なんてことも考えなきゃな！」\	[Nero] When it's about to mimic something, you'll see which stats change. The ones going up are in red, the ones going down are in blue. If it's nothing but stats going down, press the × button and choose not to mimic. Just one thing... Don't go rushing to press the ○ button because some stat goes up. Check on your gear, too. No matter how much the stats go up, a slime's Body can't wear armor, and a bug's Feet can't wear boots. A Warcat's Hands can hold a sword, but they can't use a bow... You gotta think about that kinda thing, too!	dialogue
 s004_060C8	0060C8	20		本当にわかったか？	Really got it?	choice
 s004_060E0	0060E0	20		もうわかっただろう	Got it by now	choice
 s004_06108	006108	108	戦士ネロ	%X0004%n戦士ネロ%X0108「何を俺は一人でぶつぶつ言ってんだろうな。\　ま、やってみりゃすぐわかるさ―――」\	[Nero] What am I doing, muttering away all by myself? Ah well, she'll get it as soon as she tries it--	dialogue
@@ -198,7 +198,7 @@ s004_07454	007454	76		%C001☆　わがまま「あんたちょっと黙って�
 s004_0750C	00750C	100	アンジェラ	%X0004%nアンジェラ%X0108「一人前の冒険者になる日はもう目の前ね♪\　さー、行ってみましょうか☆」\	[Elise] The day I become a full-fledged adventurer is right around the corner♪ Okay, let's get going☆	dialogue
 s004_0758C	00758C	176	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・まずいな。\　サキュバスの迷宮、作り直しを頼んで\おいたが・・・間に合わん」\%X0004%n少女の声%X0108「毎度どうも♪」\%X0004%n戦士ネロ%X0108「ん？」\	[Nero] ...This is bad. I put in an order to get the Succubus dungeon rebuilt, but... it ain't gonna be ready in time. [Girl's Voice] Thank you for your business♪ [Nero] Hm?	dialogue
 s004_07650	007650	80	見慣れぬ少女	%X0004%n見慣れぬ少女%X0108「戦士、ネロさん？\　けっこうシブイおじさまなのね」\	[Unfamiliar Girl] Are you Nero-san, the warrior? My, you're quite the ruggedly handsome old gentleman.	dialogue
-s004_076AC	0076AC	80	戦士ネロ	%X0004%n戦士ネロ%X0108「おじさんって歳じゃねえよ。\　誰だい、お嬢ちゃんは」\	[Nero] I ain't old enough to be called old. Who're you, missy?	dialogue
+s004_076AC	0076AC	80	戦士ネロ	%X0004%n戦士ネロ%X0108「おじさんって歳じゃねえよ。\　誰だい、お嬢ちゃんは」\	[Nero] Old!? I ain't that old! Who're you, missy?	dialogue
 s004_07708	007708	60	見慣れぬ少女	%X0004%n見慣れぬ少女%X0108「ダンジョンメーカー、メイミ」\	[Unfamiliar Girl] Kate, Dungeon Maker.	dialogue
 s004_07750	007750	100	戦士ネロ	%X0004%n戦士ネロ%X0108「！\　そうか、サキュバスの迷宮、作りに来たか。\　急いでくれ、時間がない」\	[Nero] ! Oh, so you're here to build the Succubus dungeon. Make it quick, there's no time.	dialogue
 s004_077C0	0077C0	88	メイミ	%X0004%nメイミ%X0108「もうできたわ。\　新しいサキュバスクインも呼び込んで\あるわよ」\	[Kate] It's already done. I've even brought in a new Succubus Queen for you.	dialogue
@@ -221,10 +221,10 @@ s004_080C0	0080C0	156	アンジェラ	%X0004%nアンジェラ%X0108「さあっ�
 s004_08170	008170	92		　やっぱり、あたしの手に入らないものは\ないわね♪\　世界はあたしを中心にまわってるのよ☆」	See? There's nothing in this world I can't have♪ The world revolves around me☆	dialogue
 s004_081E0	0081E0	92	戦士ネロ	%X0004%n戦士ネロ%X0108「俺の仕事も終わりだな。\　まあまあ楽しい仕事だったぜ、お姫さま」\	[Nero] Guess that's the end of my job, too. It was a pretty fun gig, Princess.	dialogue
 s004_0827C	00827C	72		%T007こうしてアンジェラは%w010\ノーブル・キャピタルの都に帰り・・・\	%T007And so Elise %w010returned to the city of Noble Capital...	dialogue
-s004_082E8	0082E8	100		%T008さっそくパーティーを開いて、%w025\%T012あの美形レベル９９の冒険者を%w010%T008招いたのです。\	%T008She threw a party right away %w025%T012and invited that adventurer %w010%T008with the Level 99 good looks.	dialogue
+s004_082E8	0082E8	100		%T008さっそくパーティーを開いて、%w025\%T012あの美形レベル９９の冒険者を%w010%T008招いたのです。\	%T008She threw a party right away %w025%T012and sent that adventurer with the Level 99 good looks %w010%T008an invitation.	dialogue
 s004_08360	008360	76		%T001アンジェラ「%T012ああ、%w045はやくいらして、%w030愛しいお方・・・」\	%T001Elise: "%T012Ahh, %w045come to me soon, %w030my beloved..."	dialogue
 s004_083C0	0083C0	48		%T008そして待ちかねたアンジェラの前に・・・\	%T008And there, before the eagerly waiting Elise...	dialogue
-s004_0840C	00840C	24		%T008あの冒険者が。\	%T008Stood the adventurer.	dialogue
+s004_0840C	00840C	24		%T008あの冒険者が。\	%T008stood the adventurer.	dialogue
 s004_08438	008438	28		%T001冒険者「%T006お嬢様。\	%T001Adventurer: "%T006My lady.	dialogue
 s004_08468	008468	40		%T006　旅をなさっていると聞きました。\	%T006I heard that you were traveling.	dialogue
 s004_084A4	0084A4	36		%T006　お戻りになられたのですね」\	%T006And now you have returned."	dialogue
@@ -256,7 +256,7 @@ s004_08C0C	008C0C	36		%T001アンジェラ「%T006なによそれ！\	%T001Elise
 s004_08C44	008C44	48		%T006　あれって%w015悪魔の女王なんでしょ？！\	%T006Isn't she %w015the queen of demons!?	dialogue
 s004_08C88	008C88	44		%T006　あたし、%w015一人前じゃないの？！\	%T006Aren't I %w015a full-fledged adventurer!?	dialogue
 s004_08CC8	008CC8	28		%T008　まだ半人前！？」\	%T008I'm still a fledgling!?"	dialogue
-s004_08D08	008D08	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
+s004_08D08	008D08	32		%T008などと大騒ぎして、翌日。\	%T008And after all that fuss, the very next day...	dialogue
 s004_08D4C	008D4C	44		%T008きれいなドレスをまた脱ぎ捨てて―――\	%T008You threw off your pretty dress once again--	dialogue
 s004_08D94	008D94	84		%T008代わりに武骨な防具を身に着けて、%w045\%T010新たな冒険の準備を整えたのです。\	%T008You strapped on rugged armor in its place %w045%T010and got ready for a brand-new adventure.	dialogue
 s004_08E04	008E04	32		%T001アンジェラ「%T006ふん。\	%T001Elise: "%T006Hmph.	dialogue
@@ -328,7 +328,7 @@ s004_0AE34	00AE34	72		%T007こうしてアンジェラは%w010\ノーブル・�
 s004_0AEA0	00AEA0	96		%T008またパーティーを開いて、%w025\%T012あの美形レベル９９の冒険者を%w010%T008招いたのです。\	%T008She threw another party %w025%T012and invited that adventurer %w010%T008with the Level 99 good looks.	dialogue
 s004_0AF14	00AF14	76		%T001アンジェラ「%T012ああ、%w045はやくいらして、%w030愛しいお方・・・」\	%T001Elise: "%T012Ahh, %w045come to me soon, %w030my beloved..."	dialogue
 s004_0AF74	00AF74	48		%T008そして待ちかねたアンジェラの前に・・・\	%T008And there, before the eagerly waiting Elise...	dialogue
-s004_0AFC0	00AFC0	24		%T008あの冒険者が。\	%T008Stood the adventurer.	dialogue
+s004_0AFC0	00AFC0	24		%T008あの冒険者が。\	%T008stood the adventurer.	dialogue
 s004_0AFEC	00AFEC	28		%T001冒険者「%T006お嬢様。\	%T001Adventurer: "%T006My lady.	dialogue
 s004_0B01C	00B01C	60		%T006　砂漠を旅されていると聞いて%w030心配していました。\	%T006I heard that you were traveling the desert, %w030and I was worried.	dialogue
 s004_0B06C	00B06C	48		%T006　無事、%w030お戻りになられたのですね」\	%T006And now you have returned, %w030safe and sound."	dialogue
@@ -355,12 +355,12 @@ s004_0B6AC	00B6AC	32		%T010　一流半、%w030ってとこ？\	%T010Shall we sa
 s004_0B6E0	00B6E0	48		%T008　もう少し頑張りなさい、%w030もう少しね。\	%T008Try a little harder, %w030just a little.	dialogue
 s004_0B724	00B724	32		%T008　では、%w030失礼―――」\	%T008Now, %w030if you'll excuse me--"	dialogue
 s004_0B760	00B760	32		%T001アンジェラ「%T008え・・・\	%T001Elise: "%T008Huh...?	dialogue
-s004_0B794	00B794	52		%T008　もう少し頑張りましょう、%w015ってのは・・・\	%T008'Try a little harder' %w015is just...	dialogue
+s004_0B794	00B794	52		%T008　もう少し頑張りましょう、%w015ってのは・・・\	%T008'Try a little harder'... %w015Wait a second!	dialogue
 s004_0B7E4	00B7E4	88		%T010　まだダメですねってのを、%w045\%T006　子供向けに言い直しているだけじゃないの！\	%T010It's just 'still not good enough' %w045%T006reworded for little kids!	dialogue
 s004_0B850	00B850	52		%T006　なによ、%w015あたしって、%w015まだ子供！？\	%T006What, %w015so I'm %w015still a kid!?	dialogue
 s004_0B898	00B898	20		%T006　一流半！？\	%T006Class one-and-a-half!?	dialogue
 s004_0B8C0	00B8C0	80		%T006　あれだけ苦労して、\　『二流からやっと抜け出した』ってぐらいのもん！？」\	%T006After all that trouble, all I've done is barely claw my way out of second class!?"	dialogue
-s004_0B934	00B934	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
+s004_0B934	00B934	32		%T008などと大騒ぎして、翌日。\	%T008And after all that fuss, the very next day...	dialogue
 s004_0B970	00B970	32		%T001アンジェラ「%T006ふん。\	%T001Elise: "%T006Hmph.	dialogue
 s004_0B9A4	00B9A4	40		%T006　もう少し頑張ってあげるわよ。\	%T006Fine, I'll try a little harder for you.	dialogue
 s004_0B9E0	00B9E0	72		%T006　あたしが頑張れば頑張るほど、\　世界は平和になっていくんだしね！\	%T006The harder I try, the more peaceful the world gets, after all!	dialogue
@@ -435,7 +435,7 @@ s004_0DE6C	00DE6C	72		%T007こうしてアンジェラは%w010\ノーブル・�
 s004_0DED8	00DED8	96		%T008またパーティーを開いて、%w025\%T012あの美形レベル９９の冒険者を%w010%T008招いたのです。\	%T008She threw another party %w025%T012and invited that adventurer %w010%T008with the Level 99 good looks.	dialogue
 s004_0DF4C	00DF4C	92		%T001アンジェラ「%T012ああ、%w060はやくいらして、%w030愛しい%w030お%w030か%w030た・・・」\	%T001Elise: "%T012Ahh, %w060come to me soon, %w030my %w030be-%w030lov-%w030ed..."	dialogue
 s004_0DFBC	00DFBC	48		%T008そして待ちかねたアンジェラの前に・・・\	%T008And there, before the eagerly waiting Elise...	dialogue
-s004_0E008	00E008	24		%T008あの冒険者が。\	%T008Stood the adventurer.	dialogue
+s004_0E008	00E008	24		%T008あの冒険者が。\	%T008stood the adventurer.	dialogue
 s004_0E034	00E034	28		%T001冒険者「%T006お嬢様。\	%T001Adventurer: "%T006My lady.	dialogue
 s004_0E064	00E064	60		%T006　北国を旅されていると聞いて%w030心配していました。\	%T006I heard that you were traveling the north country, %w030and I was worried.	dialogue
 s004_0E0B4	00E0B4	48		%T006　無事、%w030お戻りになられたのですね」\	%T006And now you have returned, %w030safe and sound."	dialogue
@@ -461,11 +461,11 @@ s004_0E6D0	00E6D0	48		%T008　本当に%w015倒してきちゃったんだけど
 s004_0E714	00E714	44		%T008　あなたも%w015女狐を狙ってましたの？\	%T008Were you %w015after the Vixen, too?	dialogue
 s004_0E754	00E754	60		%T008　獲物を横取りしてしまったわ、%w060ごめんなさい・・・\	%T008I snatched your prey away from you. %w060I'm so sorry...	dialogue
 s004_0E7AC	00E7AC	24		%T004　って、こらあ！\	%T004Wait, HEY!	dialogue
-s004_0E7D8	00E7D8	48		%T008　あなたが狙う獲物、%w030倒してきたのよ？\	%T008The prey you were after? %w030I already beat it, okay?	dialogue
+s004_0E7D8	00E7D8	48		%T008　あなたが狙う獲物、%w030倒してきたのよ？\	%T008You were after her, %w030and I already beat her, didn't I?	dialogue
 s004_0E81C	00E81C	52		%T007　もう、あなたとあたしと、同じ腕じゃない！\	%T007That means I'm just as good as you are now!	dialogue
 s004_0E864	00E864	28		%T008　信用できない！？\	%T008You don't believe me!?	dialogue
 s004_0E894	00E894	76		%T008　あらそう、%w030だったら%w015\　あたしにも考えがありますからね！！」\	%T008Oh, is that so? %w030Well, in that case, %w015I've got a few ideas of my own!!"	dialogue
-s004_0E904	00E904	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
+s004_0E904	00E904	32		%T008などと大騒ぎして、翌日。\	%T008And after all that fuss, the very next day...	dialogue
 s004_0E940	00E940	32		%T001アンジェラ「%T006ふん。\	%T001Elise: "%T006Hmph.	dialogue
 s004_0E974	00E974	80		%T007　同じ腕ってのが信用できないなら、%w030\　あんたを追い越してみせるわよ。\	%T007If you don't believe I'm just as good as you, %w030then I'll just have to outdo you!	dialogue
 s004_0E9D8	00E9D8	80		%T010　最強最悪の魔物を倒して、%w015\　史上最強の勇者に%T008なってみせるわ。\	%T010I'll beat the strongest, baddest monster ever %w015and be the strongest hero %T008in history.	dialogue
@@ -538,7 +538,7 @@ s004_111DC	0111DC	72		%T007こうしてアンジェラは%w010\ノーブル・�
 s004_11248	011248	84		%T008またパーティーを開いて、%w030\%T012あの美形レベル９９の冒険者を招いたのです。\	%T008She threw another party %w030%T012and invited that adventurer with the Level 99 good looks.	dialogue
 s004_112B0	0112B0	32		%T001アンジェラ「%T008・・・」\	%T001Elise: "%T008..."	dialogue
 s004_112E4	0112E4	48		%T008そして待ちかねたアンジェラの前に・・・\	%T008And there, before the eagerly waiting Elise...	dialogue
-s004_11330	011330	24		%T008あの冒険者が。\	%T008Stood the adventurer.	dialogue
+s004_11330	011330	24		%T008あの冒険者が。\	%T008stood the adventurer.	dialogue
 s004_1135C	01135C	32		%T001冒険者「%T006お嬢様・・・\	%T001Adventurer: "%T006My lady...	dialogue
 s004_11390	011390	36		%T006　お詫びを言いに参りました」\	%T006I have come to offer my apologies."	dialogue
 s004_113D0	0113D0	32		%T001アンジェラ「%T008お詫び？\	%T001Elise: "%T008Apologies?	dialogue

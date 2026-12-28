@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started). `python -X utf8 tools/build.py` writes the English ISO, with a signed
+- **Phase:** 8. QA in the emulator (not started). `python -X utf8 tools/build.py` writes the English ISO, with a signed
   EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
@@ -30,9 +30,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Graphics: 31 images, PIC0 and ED.PMF redrawn (`docs/re/graphics.md`). The logo stays Japanese (D10).
   - Cold-boot shots looked at: title, prologue, world map, town prompt, dialogue, field menu and its pages, quest list,
     town map, inn, food, arms shop, battle menu, field; status screen well and poisoned (an icon, no word), gear list.
-- **Next (phase 7):** `romdiff.py`-style check of what the build writes, `jp_left.py`, a test build through
-  `tools/build.py`, `docs/polish.md` (open Minor notes of the last story read; apply them in one go, then re-read the
-  chapters they change; the "great big fuss" line is in chapters 1, 3 and 5, so change all three alike).
+- **Done (phase 7):** `python -X utf8 tools/phase7_check.py` (tests, text lint, phase 6 check, build,
+  `tools/verify_build.py`, polish list closed). verify_build compares the built ISO with the dump: only the expected
+  files and members change, each only in text slots, script strings, vacant font entries, redrawn images and EBOOT
+  hooks, and no text slot the game shows holds Japanese. `tools/story_review.py` runs the story pass for every chapter
+  without a current verdict.
+- **Next (phase 8):** tour the changed scenes with the debug tool, visual QA verdicts through codex, `qa_gate.py`.
+  The name-entry grid keeps its kana pages beside the Latin ones (input, not text): look at it in the game.
+  `docs/polish.md` ends with 16 waived Minor notes; take them in only if their chapter changes anyway.
 - **For phase 8:** `tools/debug/shots.py ISO OUT SCENE...` shoots named scenes in parallel (three workers; six ran out of
   memory). English text has other page counts, so scenes that count taps (`scenes.py`: endings, chapters, credits) need
   new counts. `drive.py warp` takes offsets of the original script and maps them to the loaded one.

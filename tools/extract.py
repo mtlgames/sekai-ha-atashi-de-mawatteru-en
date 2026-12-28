@@ -35,10 +35,12 @@ HEADER = ("id", "offset", "bytes", "speaker", "jp", "en", "box")
 DATA_HEADER = ("id", "offset", "bytes", "value", "reason")
 
 
-def leaves():
-    """Read from the dump, including system text. No dependency on work/ or the built ISO."""
-    check_rom.check()
-    with build.ROM.open("rb") as disc:
+def leaves(iso=None):
+    """Read from the dump, including system text. No dependency on work/ or the built ISO.
+    With `iso`, the same leaves of a built image (tools/verify_build.py)."""
+    if iso is None:
+        check_rom.check()
+    with open(iso or build.ROM, "rb") as disc:
         for path, lba, size, _ in iso9660.listing(disc):
             disc.seek(lba * 2048)
             if path.startswith("/PSP_GAME/USRDIR/") and not path.endswith(arc.MEDIA_SUFFIXES):

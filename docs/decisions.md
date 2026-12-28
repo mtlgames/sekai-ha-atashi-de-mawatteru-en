@@ -28,3 +28,4 @@ D9-D15 were made by the agent under D6 (nobody to ask during the run); the owner
 | D13 | 2026-12-28 | The dungeon floor shaped like the letters ANGELA | change the map, explain it | Angela is Elise's middle name in that one puzzle. Changing the map is a bigger risk than one line. |
 | D14 | 2026-12-28 | Names without an official English form | - | Scoop and Scoopie (シャベル, シャベリ: shovel, and the chatter in しゃべり), Julio, Ludwig, Moe Kagurazaki, Fugue Vixen, Dark Elise. |
 | D15 | 2026-12-28 | Staff names in the credits | Hepburn, leave out | Most common Hepburn reading; no published reading was found, so all of them are unverified (`gfx/credits.tsv`). |
+| D16 | 2026-12-28 | When to stop polishing | repeat until a re-read has no Minor, cap the rounds | Made by the agent under D6: three fix rounds, then the fourth re-read's Minor notes were waived (`docs/polish.md`). Each re-read returns new preference notes; no Critical or Important finding was open. |

@@ -26,7 +26,7 @@ r002_011_024	0005FC	84		甘いヤキイモとフルーツのサラダ	A salad of
 r002_012_000	00066C	24		スパイシータコス	Spicy Tacos	r002_name
 r002_012_024	000684	84		スパイスたっぷりの辛口タコス	Hot tacos with plenty of spice.	r002_description
 r002_013_000	0006F4	24		エビフライ	Fried Shrimp	r002_name
-r002_013_024	00070C	84		オマールエビのフライをタルタルソースで	Fried lobster with tartar sauce.	r002_description
+r002_013_024	00070C	84		オマールエビのフライをタルタルソースで	Fried Shrimp with tartar sauce.	r002_description
 r002_014_000	00077C	24		ダチョウのステーキ	Ostrich Steak	r002_name
 r002_014_024	000794	84		ちょっとクセがありますが	It's a bit of an acquired taste, but...	r002_description
 r002_015_000	000804	24		キラーペリカンソテー	Killer Pelican Saute	r002_name
@@ -80,7 +80,7 @@ r002_038_024	001454	84		最高級のシーフードをぜいたくに使った�
 r002_039_000	0014C4	24		スイーツのアソート	Assorted Sweets	r002_name
 r002_039_024	0014DC	84		世界のスイーツ１０種盛り合わせ	A platter of ten sweets from around the world.	r002_description
 r002_040_000	00154C	24		コウモリシチュー	Bat Stew	r002_name
-r002_040_024	001564	84		カラスコウモリのもも肉のシチュー	A stew of Crowbat drumsticks.	r002_description
+r002_040_024	001564	84		カラスコウモリのもも肉のシチュー	A stew made with Bat Drumsticks.	r002_description
 r002_041_000	0015D4	24		スライムゼリー	Slime Jelly	r002_name
 r002_041_024	0015EC	84		不思議な食感のゼリー	Jelly with a mysterious texture.	r002_description
 r002_042_000	00165C	24		イノシシステーキ	Boar Steak	r002_name

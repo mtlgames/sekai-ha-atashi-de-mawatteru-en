@@ -142,7 +142,7 @@ r005_105_024	002ACC	44		敵をふらつかせる力が身に付くジャケッ�
 r005_106_004	002B20	20		バラのタキシード	Rose Tuxedo	r005_name
 r005_106_024	002B34	44		誇り高き戦士の礼装	Formal wear for a proud warrior	r005_description
 r005_107_004	002B88	20		タイガーワンピース	Tiger Dress	r005_name
-r005_107_024	002B9C	44		攻撃力が上がる縞模様のワンピース	A striped dress that raises attack	r005_description
+r005_107_024	002B9C	44		攻撃力が上がる縞模様のワンピース	A striped dress that raises Attack.	r005_description
 r005_108_004	002BF0	20		キャミソール	Camisole	r005_name
 r005_108_024	002C04	44		おしゃれなキャミソール	A stylish camisole	r005_description
 r005_109_004	002C58	20		セーラー服	Sailor Suit	r005_name
@@ -156,7 +156,7 @@ r005_112_024	002DA4	44		寒さに強いコート	A coat that's good against the 
 r005_113_004	002DF8	20		サマーセーター	Summer Sweater	r005_name
 r005_113_024	002E0C	44		暖かいのか涼しいのか分からない服	Is it warm? Is it cool? Who can tell?	r005_description
 r005_114_004	002E60	20		闇のメイド服	Dark Maid Outfit	r005_name
-r005_114_024	002E74	44		攻撃力が上がるメイドさんの服	A maid outfit that raises attack	r005_description
+r005_114_024	002E74	44		攻撃力が上がるメイドさんの服	A maid outfit that raises Attack	r005_description
 r005_115_004	002EC8	20		超ミニスカート	Super Miniskirt	r005_name
 r005_115_024	002EDC	44		必殺の一撃が出やすくなるミニスカート	A miniskirt that raises Critical Hit chance	r005_description
 r005_120_004	0030D0	20		ローブ	Robe	r005_name
@@ -178,7 +178,7 @@ r005_127_024	0033BC	44		金属の鎖を編んで作った鎧	Armor woven from me
 r005_128_004	003410	20		氷のローブ	Ice Robe	r005_name
 r005_128_024	003424	44		氷の力に耐えるローブ	A robe that resists ice	r005_description
 r005_129_004	003478	20		侍の鎧	Samurai Armor	r005_name
-r005_129_024	00348C	44		攻撃力が上がる鎧	Armor that raises attack	r005_description
+r005_129_024	00348C	44		攻撃力が上がる鎧	Armor that raises Attack	r005_description
 r005_130_004	0034E0	20		将軍の鎧	Shogun Armor	r005_name
 r005_130_024	0034F4	44		必殺の一撃が出やすくなる鎧	Armor that raises Critical Hit chance	r005_description
 r005_131_004	003548	20		水魔道士のローブ	Water Mage Robe	r005_name
@@ -190,7 +190,7 @@ r005_133_024	00362C	44		氷の力に耐えるローブ	A robe that resists ice	r
 r005_134_004	003680	20		嫌われ者のローブ	Outcast's Robe	r005_name
 r005_134_024	003694	44		敵をふらつかせる力が身に付くローブ	A robe that can Stagger enemies	r005_description
 r005_135_004	0036E8	20		笑霊のローブ	Grinning Robe	r005_name
-r005_135_024	0036FC	44		攻撃力が少しだけ上がるローブ	A robe that raises attack just a little	r005_description
+r005_135_024	0036FC	44		攻撃力が少しだけ上がるローブ	A robe that raises Attack just a little	r005_description
 r005_136_004	003750	20		シニスターメイル	Sinister Mail	r005_name
 r005_136_024	003764	44		派手だが不吉な鎧	Flashy but ominous armor	r005_description
 r005_137_004	0037B8	20		死霊のローブ	Undead Robe	r005_name
@@ -220,7 +220,7 @@ r005_150_024	003D14	44		毛皮でできた女の子用の胸当て	A girl's ches
 r005_151_004	003D68	20		レザーホルター	Leather Halter	r005_name
 r005_151_024	003D7C	44		皮でできた女の子用の胸当て	A girl's chest guard made of leather	r005_description
 r005_152_004	003DD0	20		魔性のホルター	Bewitching Halter	r005_name
-r005_152_024	003DE4	44		攻撃力が上がる魔法のホルター	A magic halter that raises attack	r005_description
+r005_152_024	003DE4	44		攻撃力が上がる魔法のホルター	A magic halter that raises Attack	r005_description
 r005_153_004	003E38	20		エルブンホルター	Elven Halter	r005_name
 r005_153_024	003E4C	44		光の力に耐える魔法のホルター	A magic halter that resists holy power	r005_description
 r005_154_004	003EA0	20		ファイアーホルター	Fire Halter	r005_name
@@ -238,7 +238,7 @@ r005_159_024	0040BC	44		光の力が身に付く巫女の装束	Shrine maiden ga
 r005_160_004	004110	20		女王猫のホルター	Queen Cat Halter	r005_name
 r005_160_024	004124	44		女王にふさわしい美しいホルター	A beautiful halter fit for a queen	r005_description
 r005_161_004	004178	20		力のホルター	Power Halter	r005_name
-r005_161_024	00418C	44		攻撃力が上がる騎士のホルター	A knight's halter that raises attack	r005_description
+r005_161_024	00418C	44		攻撃力が上がる騎士のホルター	A knight's halter that raises Attack	r005_description
 r005_162_004	0041E0	20		メイデンホルター	Maiden Halter	r005_name
 r005_162_024	0041F4	44		光の力に耐える神聖なホルター	A sacred halter that resists holy power	r005_description
 r005_163_004	004248	20		プリンセスホルター	Princess Halter	r005_name
@@ -276,15 +276,15 @@ r005_194_024	004EF4	44		氷の力に耐える盾	A shield that resists ice	r005_
 r005_195_004	004F48	20		光の盾	Holy Shield	r005_name
 r005_195_024	004F5C	44		光の力に耐える盾	A shield that resists holy power	r005_description
 r005_196_004	004FB0	20		力の盾	Power Shield	r005_name
-r005_196_024	004FC4	44		攻撃力が上がる盾	A shield that raises attack	r005_description
+r005_196_024	004FC4	44		攻撃力が上がる盾	A shield that raises Attack	r005_description
 r005_197_004	005018	20		必殺の盾	Killer Shield	r005_name
 r005_197_024	00502C	44		必殺の一撃が出やすくなる盾	A shield that raises Critical Hit chance	r005_description
 r005_198_004	005080	20		プラチナシールド	Platinum Shield	r005_name
 r005_198_024	005094	44		白金で作った硬いカイトシールド	A hard kite shield made of platinum	r005_description
 r005_199_004	0050E8	20		パワーカイト	Power Kite	r005_name
-r005_199_024	0050FC	44		攻撃力が上がるカイトシールド	A kite shield that raises attack	r005_description
+r005_199_024	0050FC	44		攻撃力が上がるカイトシールド	A kite shield that raises Attack	r005_description
 r005_200_004	005150	20		デタラメな盾	Nonsense Shield	r005_name
-r005_200_024	005164	44		防御力はないのに攻撃力が上がる盾	No defense, yet this shield raises attack	r005_description
+r005_200_024	005164	44		防御力はないのに攻撃力が上がる盾	No defense, yet this shield raises Attack	r005_description
 r005_201_004	0051B8	20		聖者の盾	Saint's Shield	r005_name
 r005_201_024	0051CC	44		光の力が身に付く盾	A shield that grants holy power	r005_description
 r005_202_004	005220	20		ロイヤルシールド	Royal Shield	r005_name
@@ -310,7 +310,7 @@ r005_213_024	0056AC	44		魔法の力で身を守ってくれる指輪	A ring tha
 r005_214_004	005700	20		ルビーの指輪	Ruby Ring	r005_name
 r005_214_024	005714	44		炎の力に耐える指輪	A ring that resists fire	r005_description
 r005_215_004	005768	20		蛇の指輪	Snake Ring	r005_name
-r005_215_024	00577C	44		攻撃力が上がる指輪	A ring that raises attack	r005_description
+r005_215_024	00577C	44		攻撃力が上がる指輪	A ring that raises Attack	r005_description
 r005_216_004	0057D0	20		ヒスイの指輪	Jade Ring	r005_name
 r005_216_024	0057E4	44		美しい宝石の指輪	A ring with a beautiful jewel	r005_description
 r005_217_004	005838	20		打撃の指輪	Impact Ring	r005_name
@@ -344,7 +344,7 @@ r005_230_024	005D94	44		黒い宝石の指輪	A ring with a black jewel	r005_des
 r005_231_004	005DE8	20		雪の指輪	Snow Ring	r005_name
 r005_231_024	005DFC	44		氷の力に耐える指輪	A ring that resists ice	r005_description
 r005_232_004	005E50	20		切り裂きの指輪	Slasher Ring	r005_name
-r005_232_024	005E64	44		攻撃力が上がる指輪	A ring that raises attack	r005_description
+r005_232_024	005E64	44		攻撃力が上がる指輪	A ring that raises Attack	r005_description
 r005_233_004	005EB8	20		必殺の指輪	Killer Ring	r005_name
 r005_233_024	005ECC	44		必殺の一撃が出やすくなる指輪	A ring that raises Critical Hit chance	r005_description
 r005_234_004	005F20	20		大打撃の指輪	Big Impact Ring	r005_name
@@ -362,7 +362,7 @@ r005_239_024	00613C	44		炎の力に耐える指輪	A ring that resists fire	r00
 r005_240_004	006190	20		水切りの指輪	Water-Skip Ring	r005_name
 r005_240_024	0061A4	44		水の力に耐える指輪	A ring that resists water	r005_description
 r005_241_004	0061F8	20		力の指輪	Power Ring	r005_name
-r005_241_024	00620C	44		攻撃力が上がる指輪	A ring that raises attack	r005_description
+r005_241_024	00620C	44		攻撃力が上がる指輪	A ring that raises Attack	r005_description
 r005_242_004	006260	20		巫女の指輪	Shrine Maiden Ring	r005_name
 r005_242_024	006274	44		光の力が身に付く指輪	A ring that grants holy power	r005_description
 r005_243_004	0062C8	20		ダイヤの指輪	Diamond Ring	r005_name
@@ -380,7 +380,7 @@ r005_248_024	0064E4	44		光の力が身に付く指輪	A ring that grants holy p
 r005_249_004	006538	20		狼の指輪	Wolf Ring	r005_name
 r005_249_024	00654C	44		必殺の一撃が出やすくなる指輪	A ring that raises Critical Hit chance	r005_description
 r005_250_004	0065A0	20		タイガーリング	Tiger Ring	r005_name
-r005_250_024	0065B4	44		攻撃力が上がる指輪	A ring that raises attack	r005_description
+r005_250_024	0065B4	44		攻撃力が上がる指輪	A ring that raises Attack	r005_description
 r005_251_004	006608	20		プリンセスリング	Princess Ring	r005_name
 r005_251_024	00661C	44		究極の美と力を持つ指輪	A ring of ultimate beauty and power	r005_description
 r005_270_004	006DC0	20		キルトの靴	Quilted Shoes	r005_name
@@ -406,7 +406,7 @@ r005_279_024	00717C	44		光の力に耐える靴	Shoes that resist holy power	r0
 r005_280_004	0071D0	20		アイアンブーツ	Iron Boots	r005_name
 r005_280_024	0071E4	44		鉄製の頑丈なブーツ	Tough iron boots	r005_description
 r005_281_004	007238	20		怪力の靴	Mighty Shoes	r005_name
-r005_281_024	00724C	44		攻撃力が上がる靴	Shoes that raise attack	r005_description
+r005_281_024	00724C	44		攻撃力が上がる靴	Shoes that raise Attack	r005_description
 r005_282_004	0072A0	20		シルバーブーツ	Silver Boots	r005_name
 r005_282_024	0072B4	44		銀製の立派なブーツ	Splendid silver boots	r005_description
 r005_283_004	007308	20		黒猫の靴	Black Cat Shoes	r005_name
@@ -438,6 +438,6 @@ r005_295_024	0077FC	44		氷の力に耐えるブーツ	Boots that resist ice	r00
 r005_296_004	007850	20		光のパンプス	Holy Pumps	r005_name
 r005_296_024	007864	44		光の力が身に付くパンプス	Pumps that grant holy power	r005_description
 r005_297_004	0078B8	20		狼の靴	Wolf Shoes	r005_name
-r005_297_024	0078CC	44		攻撃力が上がる靴	Shoes that raise attack	r005_description
+r005_297_024	0078CC	44		攻撃力が上がる靴	Shoes that raise Attack	r005_description
 r005_298_004	007920	20		プリンセスブーツ	Princess Boots	r005_name
 r005_298_024	007934	44		究極の美と力を持つブーツ	Boots of ultimate beauty and power	r005_description

@@ -26,7 +26,7 @@ r014_020_028	000938	84		宝箱をわがままで無理やり開けます	Forces 
 r014_021_000	000990	28		もっと魔物見つけたい	I want more monsters!	r014_name
 r014_021_028	0009AC	84		しばらくの間魔物が出現しやすくなります	Monsters appear more often for a while	r014_description
 r014_022_000	000A04	28		戦うのめんどくさーい	Fighting's annoying!	r014_name
-r014_022_028	000A20	84		しばらくの間敵と出会わなくなります	You won't run into enemies for a while	r014_description
+r014_022_028	000A20	84		しばらくの間敵と出会わなくなります	Makes monsters appear less often for a while	r014_description
 r014_028_000	000CBC	28		あたしが先よ	Ladies first!	r014_name
 r014_028_028	000CD8	84		必ず先手を取れます	You always get to go first	r014_description
 r014_029_000	000D30	28		あんたらじゃまよ	Get lost!	r014_name
