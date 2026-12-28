@@ -1,61 +1,61 @@
 id	offset	bytes	speaker	jp	en	box
-m038_000	000100	10		町へ入る		com_lmap
-m038_001	00010A	10		外に出る		com_lmap
-m038_002	000114	10		そのまま		com_lmap
-m038_003	00011E	14		町へ入ります		com_lmap
-m038_004	00012C	12		迷宮に入る		com_lmap
-m038_005	000138	20		門が閉まっています		com_lmap
-m038_006	00014C	34		これ以上　アイテムを持てません。		com_lmap
-m038_007	00016E	18		を　手に入れた。		com_lmap
-m038_008	000180	18		何も見つからない		com_lmap
-m038_009	000192	24		アイテムを見つけました		com_lmap
-m038_010	0001AA	6		終了		com_lmap
-m038_011	0001B0	6		あと		com_lmap
-m038_012	0001B6	6		無し		com_lmap
-m038_013	0001BC	8		完了！		com_lmap
-m038_014	0001C4	40		町の人達のクエスト以外には通用しません		com_lmap
-m038_015	0001EC	24		クエストは残ってません		com_lmap
-m038_016	000204	12		のわがまま		com_lmap
-m038_017	000210	20		リターンを使用する		com_lmap
-m038_018	000224	22		リターンを使用しない		com_lmap
-m038_019	00023A	16		門を開けた！！		com_lmap
-m038_020	00024A	38		クエストを消した：最大ＷＰが５減った		com_lmap
-m038_021	000270	32		魔物やアイテムの数が増えました		com_lmap
-m038_022	000290	30		魔物のレべルを１０下げました		com_lmap
-m038_023	0002AE	30		魔物のレべルを１０上げました		com_lmap
-m038_024	0002CC	28		アイテム出現率を上げました		com_lmap
-m038_025	0002E8	30		魔物が落すお金を増やしました		com_lmap
-m038_026	000306	38		魔物から得られる経験値を増やしました		com_lmap
-m038_027	00032C	22		攻撃力が上がりました		com_lmap
-m038_028	000342	36		町のキャラクターが美形になりました		com_lmap
-m038_029	000366	18		迷宮が現れました		com_lmap
-m038_030	000378	6		ＨＰ		com_lmap
-m038_031	00037E	6		ＭＰ		com_lmap
-m038_032	000384	6		ＷＰ		com_lmap
-m038_033	00038A	6		残り		com_lmap
-m038_034	000390	12		魔物レベル		com_lmap
-m038_035	00039C	20		町の人達のクエスト		com_lmap
-m038_036	0003B0	42		このクエストをクリアしたことにしますか？		com_lmap
-m038_037	0003DA	6		はい		com_lmap
-m038_038	0003E0	8		いいえ		com_lmap
-m038_039	0003E8	6		戻る		com_lmap
-m038_040	0003EE	6		決定		com_lmap
-m038_041	0003F4	6		探す		com_lmap
-m038_042	0003FA	6		使う		com_lmap
-m038_043	000400	6		回復		com_lmap
-m038_044	000406	10		わがまま		com_lmap
-m038_045	000410	10		メニュー		com_lmap
-m038_046	00041A	10		リターン		com_lmap
-m038_047	000424	10		クエスト		com_lmap
-m038_048	00042E	12		ページ変更		com_lmap
-m038_049	00043A	14		カーソル移動		com_lmap
-m038_050	000448	6		選択		com_lmap
+m038_000	000100	10		町へ入る	Enter Town	com_lmap
+m038_001	00010A	10		外に出る	Go Outside	com_lmap
+m038_002	000114	10		そのまま	Stay Here	com_lmap
+m038_003	00011E	14		町へ入ります	Enter the town.	com_lmap
+m038_004	00012C	12		迷宮に入る	Enter Dungeon	com_lmap
+m038_005	000138	20		門が閉まっています	The gate is closed.	com_lmap
+m038_006	00014C	34		これ以上　アイテムを持てません。	You can't carry any more.	com_lmap
+m038_007	00016E	18		を　手に入れた。	 obtained.	com_lmap
+m038_008	000180	18		何も見つからない	You find nothing.	com_lmap
+m038_009	000192	24		アイテムを見つけました	You found an item.	com_lmap
+m038_010	0001AA	6		終了	Ended	com_lmap
+m038_011	0001B0	6		あと	Left	com_lmap
+m038_012	0001B6	6		無し	None	com_lmap
+m038_013	0001BC	8		完了！	Done!	com_lmap
+m038_014	0001C4	40		町の人達のクエスト以外には通用しません	Works only on town quests.	com_lmap
+m038_015	0001EC	24		クエストは残ってません	There are no quests left.	com_lmap
+m038_016	000204	12		のわがまま	's Pouts	com_lmap
+m038_017	000210	20		リターンを使用する	Use Return	com_lmap
+m038_018	000224	22		リターンを使用しない	Don't Use Return	com_lmap
+m038_019	00023A	16		門を開けた！！	The gate is open!!	com_lmap
+m038_020	00024A	38		クエストを消した：最大ＷＰが５減った	Quest erased: max PP down by 5.	com_lmap
+m038_021	000270	32		魔物やアイテムの数が増えました	There are now more monsters and items.	com_lmap
+m038_022	000290	30		魔物のレべルを１０下げました	Monster levels went down by 10.	com_lmap
+m038_023	0002AE	30		魔物のレべルを１０上げました	Monster levels went up by 10.	com_lmap
+m038_024	0002CC	28		アイテム出現率を上げました	Items now appear more often.	com_lmap
+m038_025	0002E8	30		魔物が落すお金を増やしました	Monsters now drop more money.	com_lmap
+m038_026	000306	38		魔物から得られる経験値を増やしました	Monsters now give more EXP.	com_lmap
+m038_027	00032C	22		攻撃力が上がりました	Attack went up.	com_lmap
+m038_028	000342	36		町のキャラクターが美形になりました	Everyone in town is gorgeous now.	com_lmap
+m038_029	000366	18		迷宮が現れました	A dungeon has appeared.	com_lmap
+m038_030	000378	6		ＨＰ	HP	com_lmap
+m038_031	00037E	6		ＭＰ	MP	com_lmap
+m038_032	000384	6		ＷＰ	PP	com_lmap
+m038_033	00038A	6		残り	Left	com_lmap
+m038_034	000390	12		魔物レベル	Monster Level	com_lmap
+m038_035	00039C	20		町の人達のクエスト	Town Quests	com_lmap
+m038_036	0003B0	42		このクエストをクリアしたことにしますか？	Count this quest as cleared?	com_lmap
+m038_037	0003DA	6		はい	Yes	com_lmap
+m038_038	0003E0	8		いいえ	No	com_lmap
+m038_039	0003E8	6		戻る	Back	com_lmap
+m038_040	0003EE	6		決定	Confirm	com_lmap
+m038_041	0003F4	6		探す	Search	com_lmap
+m038_042	0003FA	6		使う	Use	com_lmap
+m038_043	000400	6		回復	Heal	com_lmap
+m038_044	000406	10		わがまま	Pout	com_lmap
+m038_045	000410	10		メニュー	Menu	com_lmap
+m038_046	00041A	10		リターン	Return	com_lmap
+m038_047	000424	10		クエスト	Quests	com_lmap
+m038_048	00042E	12		ページ変更	Turn Page	com_lmap
+m038_049	00043A	14		カーソル移動	Move Cursor	com_lmap
+m038_050	000448	6		選択	Select	com_lmap
 m038_051	00044E	4		／		com_lmap
-m038_052	000452	20		迷宮に入りますか？		com_lmap
-m038_053	000466	26		リターンを使用しますか？		com_lmap
+m038_052	000452	20		迷宮に入りますか？	Enter the dungeon?	com_lmap
+m038_053	000466	26		リターンを使用しますか？	Use Return?	com_lmap
 m038_054	000480	6		？？		com_lmap
-m038_055	000486	28		わがままを選んでください。		com_lmap
-m038_056	0004A2	48		クリアしたことにするクエストを選んでください。		com_lmap
-m038_057	0004D2	8		おわり		com_lmap
-m038_058	0004DA	30		ここの地形は、変更できません		com_lmap
-m038_059	0004F8	20		ここでは使えません		com_lmap
+m038_055	000486	28		わがままを選んでください。	Choose a Pout.	com_lmap
+m038_056	0004A2	48		クリアしたことにするクエストを選んでください。	Choose a quest to count as cleared.	com_lmap
+m038_057	0004D2	8		おわり	Done	com_lmap
+m038_058	0004DA	30		ここの地形は、変更できません	The terrain here can't be changed.	com_lmap
+m038_059	0004F8	20		ここでは使えません	You can't use that here.	com_lmap

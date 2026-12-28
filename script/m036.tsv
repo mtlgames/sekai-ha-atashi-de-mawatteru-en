@@ -1,110 +1,110 @@
 id	offset	bytes	speaker	jp	en	box
-m036_001	0001F8	8		：防御		battle
-m036_002	000200	14		逃げ出した…		battle
-m036_003	00020E	22		を本当にまねますか？		battle
-m036_004	000224	8		：沈黙		battle
-m036_005	00022C	8		：逃走		battle
-m036_006	000234	22		ペナルティを選びます		battle
-m036_007	00024A	12		：力尽きた		battle
-m036_008	000256	16		全滅しました。		battle
-m036_009	000266	10		戦闘開始		battle
-m036_010	000270	28		使用できる魔法がありません		battle
-m036_011	00028C	32		使用できるアイテムがありません		battle
-m036_012	0002AC	6		：毒		battle
-m036_013	0002B2	12		：酔っ払い		battle
-m036_014	0002BE	8		：睡眠		battle
-m036_015	0002C6	12		：ふらつき		battle
-m036_016	0002D2	8		：凍え		battle
-m036_017	0002DA	14		：攻撃力上昇		battle
-m036_018	0002E8	12		：効果無し		battle
-m036_019	0002F4	14		：魔法バリア		battle
-m036_020	000302	8		：封印		battle
-m036_021	00030A	8		：マヒ		battle
-m036_022	000312	8		：沈黙		battle
-m036_023	00031A	12		：光バリア		battle
-m036_024	000326	12		：炎バリア		battle
-m036_025	000332	12		：氷バリア		battle
-m036_026	00033E	16		：魔法効果消滅		battle
-m036_027	00034E	14		：光属性上昇		battle
-m036_028	00035C	14		：炎属性上昇		battle
-m036_029	00036A	14		：氷属性上昇		battle
-m036_030	000378	14		：マヒ　回復		battle
-m036_031	000386	18		：マヒ　行動不能		battle
-m036_032	000398	12		：酔っ払い		battle
-m036_033	0003A4	14		：睡眠　回復		battle
-m036_034	0003B2	18		：睡眠　行動不能		battle
-m036_035	0003C4	20		：ふらつき行動不能		battle
-m036_036	0003D8	14		：封印　解除		battle
-m036_037	0003E6	14		：沈黙　回復		battle
-m036_038	0003F4	22		魔物は、いなくなった		battle
-m036_039	00040A	16		戦いに勝った！		battle
+m036_001	0001F8	8		：防御	: Defending	battle
+m036_002	000200	14		逃げ出した…	Ran away...	battle
+m036_003	00020E	22		を本当にまねますか？	: Really mimic this one?	battle
+m036_004	000224	8		：沈黙	: Silenced	battle
+m036_005	00022C	8		：逃走	: Fled	battle
+m036_006	000234	22		ペナルティを選びます	Time to pick a penalty.	battle
+m036_007	00024A	12		：力尽きた	: Collapsed	battle
+m036_008	000256	16		全滅しました。	Your party was wiped out.	battle
+m036_009	000266	10		戦闘開始	Battle start!	battle
+m036_010	000270	28		使用できる魔法がありません	You have no magic you can use.	battle
+m036_011	00028C	32		使用できるアイテムがありません	You have no items you can use.	battle
+m036_012	0002AC	6		：毒	: Poisoned	battle
+m036_013	0002B2	12		：酔っ払い	: Drunk	battle
+m036_014	0002BE	8		：睡眠	: Asleep	battle
+m036_015	0002C6	12		：ふらつき	: Staggered	battle
+m036_016	0002D2	8		：凍え	: Frozen	battle
+m036_017	0002DA	14		：攻撃力上昇	: Attack Up	battle
+m036_018	0002E8	12		：効果無し	: No Effect	battle
+m036_019	0002F4	14		：魔法バリア	: Magic Barrier	battle
+m036_020	000302	8		：封印	: Sealed	battle
+m036_021	00030A	8		：マヒ	: Paralyzed	battle
+m036_022	000312	8		：沈黙	: Silenced	battle
+m036_023	00031A	12		：光バリア	: Holy Barrier	battle
+m036_024	000326	12		：炎バリア	: Fire Barrier	battle
+m036_025	000332	12		：氷バリア	: Ice Barrier	battle
+m036_026	00033E	16		：魔法効果消滅	: Magic Dispelled	battle
+m036_027	00034E	14		：光属性上昇	: Holy Power Up	battle
+m036_028	00035C	14		：炎属性上昇	: Fire Power Up	battle
+m036_029	00036A	14		：氷属性上昇	: Ice Power Up	battle
+m036_030	000378	14		：マヒ　回復	: Paralysis Cured	battle
+m036_031	000386	18		：マヒ　行動不能	: Still Paralyzed	battle
+m036_032	000398	12		：酔っ払い	: Drunk	battle
+m036_033	0003A4	14		：睡眠　回復	: Woke Up	battle
+m036_034	0003B2	18		：睡眠　行動不能	: Asleep, No Turn	battle
+m036_035	0003C4	20		：ふらつき行動不能	: Staggered	battle
+m036_036	0003D8	14		：封印　解除	: Seal Broken	battle
+m036_037	0003E6	14		：沈黙　回復	: Silence Cured	battle
+m036_038	0003F4	22		魔物は、いなくなった	The monsters are gone.	battle
+m036_039	00040A	16		戦いに勝った！	You won the battle!	battle
 m036_040	00041A	10		 ＥＸＰ		battle
 m036_041	000424	6		 Ｇ		battle
-m036_042	00042A	18		兜を装備できない		battle
-m036_043	00043C	16		兜を装備できる		battle
-m036_044	00044C	18		鎧を装備できない		battle
-m036_045	00045E	16		鎧を装備できる		battle
-m036_046	00046E	24		武器・盾を装備できない		battle
-m036_047	000486	20		剣・盾を装備できる		battle
-m036_048	00049A	22		棍棒・盾を装備できる		battle
-m036_049	0004B0	20		斧・盾を装備できる		battle
-m036_050	0004C4	20		槍・盾を装備できる		battle
-m036_051	0004D8	20		杖・盾を装備できる		battle
-m036_052	0004EC	22		弓矢・盾を装備できる		battle
-m036_053	000502	18		指輪を装備できる		battle
-m036_054	000514	20		指輪を装備できない		battle
-m036_055	000528	16		靴を装備できる		battle
-m036_056	000538	18		靴を装備できない		battle
-m036_057	00054A	18		兜をはずしました		battle
-m036_058	00055C	18		兜を装備できない		battle
-m036_059	00056E	16		兜が装備できる		battle
-m036_060	00057E	18		鎧をはずしました		battle
-m036_061	000590	18		鎧を装備できない		battle
-m036_062	0005A2	16		鎧が装備できる		battle
-m036_063	0005B2	24		武器、盾をはずしました		battle
-m036_064	0005CA	20		武器をはずしました		battle
-m036_065	0005DE	18		盾をはずしました		battle
-m036_066	0005F0	24		武器・盾を装備できない		battle
-m036_067	000608	20		剣・盾が装備できる		battle
-m036_068	00061C	20		武器をはずしました		battle
-m036_069	000630	22		棍棒・盾が装備できる		battle
-m036_070	000646	20		斧・盾が装備できる		battle
-m036_071	00065A	20		槍・盾が装備できる		battle
-m036_072	00066E	20		杖・盾が装備できる		battle
-m036_073	000682	22		弓矢・盾が装備できる		battle
-m036_074	000698	18		指輪が装備できる		battle
-m036_075	0006AA	20		指輪をはずしました		battle
-m036_076	0006BE	20		指輪を装備できない		battle
-m036_077	0006D2	16		靴が装備できる		battle
-m036_078	0006E2	18		靴をはずしました		battle
-m036_079	0006F4	18		靴を装備できない		battle
-m036_080	000706	10		先制攻撃		battle
-m036_081	000710	30		攻撃：武器で敵を攻撃します。		battle
-m036_082	00072E	50		魔法：魔法を使います。{lf}　　　ＭＰを消費します。		battle
-m036_083	000760	68		わがまま：魔物にわがままを言います。{lf}　　　　　ＷＰを消費します。		battle
-m036_084	0007A4	34		アイテム：薬や爆弾を使用します。		battle
-m036_085	0007C6	38		守る：敵を攻撃せず守りに専念します。		battle
-m036_086	0007EC	62		逃げる：戦闘から逃げ出し、安全な場所へ{lf}　　　　移動します。		battle
-m036_087	00082A	10		残りＷＰ		battle
-m036_088	000834	10		魔法選択		battle
-m036_089	00083E	10		属性選択		battle
-m036_090	000848	14		アイテム選択		battle
-m036_091	000856	14		わがまま選択		battle
-m036_092	000864	20		は、実は弱かった！		battle
-m036_093	000878	58		※何かわがままを言いたいけれど{lf}　　　まだ思いつかない！		battle
-m036_094	0008B2	4		頭		battle
-m036_095	0008B6	4		体		battle
-m036_096	0008BA	4		腕		battle
-m036_097	0008BE	4		足		battle
-m036_098	0008C2	8		まねる		battle
-m036_099	0008CA	10		いらない		battle
-m036_100	0008D4	18		を真似しました。		battle
-m036_101	0008E6	8		おわり		battle
-m036_102	0008EE	8		はずれ		battle
-m036_103	0008F6	10		ひっさつ		battle
-m036_104	000900	8		バリア		battle
-m036_105	000908	6		どく		battle
-m036_106	00090E	12		覚えた呪文		battle
-m036_107	00091A	10		消費ＭＰ		battle
-m036_108	000924	18		わがまま言い放題		battle
-m036_109	000936	14		獲得しました		battle
+m036_042	00042A	18		兜を装備できない	Can't equip helmets	battle
+m036_043	00043C	16		兜を装備できる	Can equip helmets	battle
+m036_044	00044C	18		鎧を装備できない	Can't equip armor	battle
+m036_045	00045E	16		鎧を装備できる	Can equip armor	battle
+m036_046	00046E	24		武器・盾を装備できない	Can't equip weapons or shields	battle
+m036_047	000486	20		剣・盾を装備できる	Can equip swords and shields	battle
+m036_048	00049A	22		棍棒・盾を装備できる	Can equip clubs and shields	battle
+m036_049	0004B0	20		斧・盾を装備できる	Can equip axes and shields	battle
+m036_050	0004C4	20		槍・盾を装備できる	Can equip spears and shields	battle
+m036_051	0004D8	20		杖・盾を装備できる	Can equip staves and shields	battle
+m036_052	0004EC	22		弓矢・盾を装備できる	Can equip bows and shields	battle
+m036_053	000502	18		指輪を装備できる	Can equip rings	battle
+m036_054	000514	20		指輪を装備できない	Can't equip rings	battle
+m036_055	000528	16		靴を装備できる	Can equip shoes	battle
+m036_056	000538	18		靴を装備できない	Can't equip shoes	battle
+m036_057	00054A	18		兜をはずしました	Helmet removed	battle
+m036_058	00055C	18		兜を装備できない	Can't equip helmets	battle
+m036_059	00056E	16		兜が装備できる	Can equip helmets	battle
+m036_060	00057E	18		鎧をはずしました	Armor removed	battle
+m036_061	000590	18		鎧を装備できない	Can't equip armor	battle
+m036_062	0005A2	16		鎧が装備できる	Can equip armor	battle
+m036_063	0005B2	24		武器、盾をはずしました	Weapon and shield removed	battle
+m036_064	0005CA	20		武器をはずしました	Weapon removed	battle
+m036_065	0005DE	18		盾をはずしました	Shield removed	battle
+m036_066	0005F0	24		武器・盾を装備できない	Can't equip weapons or shields	battle
+m036_067	000608	20		剣・盾が装備できる	Can equip swords and shields	battle
+m036_068	00061C	20		武器をはずしました	Weapon removed	battle
+m036_069	000630	22		棍棒・盾が装備できる	Can equip clubs and shields	battle
+m036_070	000646	20		斧・盾が装備できる	Can equip axes and shields	battle
+m036_071	00065A	20		槍・盾が装備できる	Can equip spears and shields	battle
+m036_072	00066E	20		杖・盾が装備できる	Can equip staves and shields	battle
+m036_073	000682	22		弓矢・盾が装備できる	Can equip bows and shields	battle
+m036_074	000698	18		指輪が装備できる	Can equip rings	battle
+m036_075	0006AA	20		指輪をはずしました	Ring removed	battle
+m036_076	0006BE	20		指輪を装備できない	Can't equip rings	battle
+m036_077	0006D2	16		靴が装備できる	Can equip shoes	battle
+m036_078	0006E2	18		靴をはずしました	Shoes removed	battle
+m036_079	0006F4	18		靴を装備できない	Can't equip shoes	battle
+m036_080	000706	10		先制攻撃	First Strike!	battle
+m036_081	000710	30		攻撃：武器で敵を攻撃します。	Attack: Hit an enemy with your weapon.	battle
+m036_082	00072E	50		魔法：魔法を使います。{lf}　　　ＭＰを消費します。	Magic: Cast a spell.{lf}Uses MP.	battle
+m036_083	000760	68		わがまま：魔物にわがままを言います。{lf}　　　　　ＷＰを消費します。	Pout: Pout at the monsters.{lf}Uses PP.	battle
+m036_084	0007A4	34		アイテム：薬や爆弾を使用します。	Item: Use medicine, bombs and so on.	battle
+m036_085	0007C6	38		守る：敵を攻撃せず守りに専念します。	Defend: Don't attack, just focus on defense.	battle
+m036_086	0007EC	62		逃げる：戦闘から逃げ出し、安全な場所へ{lf}　　　　移動します。	Run: Escape from the battle and move{lf}to a safe place.	battle
+m036_087	00082A	10		残りＷＰ	PP Left	battle
+m036_088	000834	10		魔法選択	Spells	battle
+m036_089	00083E	10		属性選択	Element	battle
+m036_090	000848	14		アイテム選択	Items	battle
+m036_091	000856	14		わがまま選択	Pouts	battle
+m036_092	000864	20		は、実は弱かった！	 was just a wimp!	battle
+m036_093	000878	58		※何かわがままを言いたいけれど{lf}　　　まだ思いつかない！	* You want to pout about something,{lf}but nothing comes to mind yet!	battle
+m036_094	0008B2	4		頭	Head	battle
+m036_095	0008B6	4		体	Body	battle
+m036_096	0008BA	4		腕	Hands	battle
+m036_097	0008BE	4		足	Feet	battle
+m036_098	0008C2	8		まねる	Mimic	battle
+m036_099	0008CA	10		いらない	No Thanks	battle
+m036_100	0008D4	18		を真似しました。	 mimicked.	battle
+m036_101	0008E6	8		おわり	Done	battle
+m036_102	0008EE	8		はずれ	Miss	battle
+m036_103	0008F6	10		ひっさつ	Critical	battle
+m036_104	000900	8		バリア	Barrier	battle
+m036_105	000908	6		どく	Poison	battle
+m036_106	00090E	12		覚えた呪文	Learned	battle
+m036_107	00091A	10		消費ＭＰ	MP Cost	battle
+m036_108	000924	18		わがまま言い放題	Pout Frenzy	battle
+m036_109	000936	14		獲得しました	 gained!	battle

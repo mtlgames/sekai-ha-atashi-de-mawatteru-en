@@ -1,161 +1,161 @@
 id	offset	bytes	speaker	jp	en	box
-r016_000_004	000010	44		ダミー		r016_name
-r016_004_004	000100	44		一人回復		r016_name
-r016_005_004	00013C	44		全員回復		r016_name
-r016_006_004	000178	44		全員治す		r016_name
-r016_007_004	0001B4	44		聖なる光		r016_name
-r016_008_004	0001F0	44		天使の光		r016_name
-r016_009_004	00022C	44		光のバリア		r016_name
-r016_010_004	000268	44		光の剣		r016_name
-r016_011_004	0002A4	44		炎のつぶて		r016_name
-r016_012_004	0002E0	44		炎のカーテン		r016_name
-r016_013_004	00031C	44		炎のヤリ		r016_name
-r016_014_004	000358	44		炎の嵐		r016_name
-r016_015_004	000394	44		炎のバリア		r016_name
-r016_016_004	0003D0	44		熱血		r016_name
-r016_017_004	00040C	44		炎の剣		r016_name
-r016_018_004	000448	44		氷のつぶて		r016_name
-r016_019_004	000484	44		氷のカーテン		r016_name
-r016_020_004	0004C0	44		氷のヤリ		r016_name
-r016_021_004	0004FC	44		吹雪		r016_name
-r016_022_004	000538	44		氷のバリア		r016_name
-r016_023_004	000574	44		氷結		r016_name
-r016_024_004	0005B0	44		氷の剣		r016_name
-r016_025_004	0005EC	44		魔法の矢		r016_name
-r016_026_004	000628	44		睡眠		r016_name
-r016_027_004	000664	44		クリア		r016_name
-r016_028_004	0006A0	44		魔法反射		r016_name
-r016_029_004	0006DC	44		封印		r016_name
-r016_030_004	000718	44		瀕死		r016_name
-r016_031_004	000754	44		体力吸収		r016_name
-r016_032_004	000790	44		針		r016_name
-r016_033_004	0007CC	44		鋭いくちばし		r016_name
-r016_034_004	000808	44		飛びかかり		r016_name
-r016_035_004	000844	44		やわらか頭突き		r016_name
-r016_036_004	000880	44		二段切り		r016_name
-r016_037_004	0008BC	44		突撃		r016_name
-r016_038_004	0008F8	44		炎爆弾		r016_name
-r016_039_004	000934	44		魔法の矢		r016_name
-r016_040_004	000970	44		毒針		r016_name
-r016_041_004	0009AC	44		一人回復		r016_name
-r016_042_004	0009E8	44		誘惑のキス		r016_name
-r016_043_004	000A24	44		炎のつぶて		r016_name
-r016_044_004	000A60	44		氷のつぶて		r016_name
-r016_045_004	000A9C	44		炎のカーテン		r016_name
-r016_046_004	000AD8	44		炎の針		r016_name
-r016_047_004	000B14	44		力の一撃		r016_name
-r016_048_004	000B50	44		炎のヤリ		r016_name
-r016_049_004	000B8C	44		突撃		r016_name
-r016_050_004	000BC8	44		脳天直撃		r016_name
-r016_051_004	000C04	44		突撃		r016_name
-r016_052_004	000C40	44		強烈な一撃		r016_name
-r016_053_004	000C7C	44		カギ裂き		r016_name
-r016_054_004	000CB8	44		癒し		r016_name
-r016_055_004	000CF4	44		炎のつぶて		r016_name
-r016_056_004	000D30	44		瀕死		r016_name
-r016_057_004	000D6C	44		竜巻切り		r016_name
-r016_058_004	000DA8	44		金切り声		r016_name
-r016_059_004	000DE4	44		炎のやわらか頭突き		r016_name
-r016_060_004	000E20	44		炎のステップ		r016_name
-r016_061_004	000E5C	44		聖なる光		r016_name
-r016_062_004	000E98	44		炎のカーテン		r016_name
-r016_063_004	000ED4	44		氷のカーテン		r016_name
-r016_064_004	000F10	44		光の矢		r016_name
-r016_065_004	000F4C	44		強烈な一撃		r016_name
-r016_066_004	000F88	44		水鉄砲		r016_name
-r016_067_004	000FC4	44		水のやわらか頭突き		r016_name
-r016_068_004	001000	44		連打		r016_name
-r016_069_004	00103C	44		氷のヤリ		r016_name
-r016_070_004	001078	44		必殺剣		r016_name
-r016_071_004	0010B4	44		乱れ斬り		r016_name
-r016_072_004	0010F0	44		連続射撃		r016_name
-r016_073_004	00112C	44		氷のカーテン		r016_name
-r016_074_004	001168	44		氷のステップ		r016_name
-r016_075_004	0011A4	44		吹雪		r016_name
-r016_076_004	0011E0	44		大暴れ		r016_name
-r016_077_004	00121C	44		力の一撃		r016_name
-r016_078_004	001258	44		毒の飛びかかり		r016_name
-r016_079_004	001294	44		氷のつぶて		r016_name
-r016_080_004	0012D0	44		氷結の大地		r016_name
-r016_081_004	00130C	44		必殺剣		r016_name
-r016_082_004	001348	44		暗殺剣		r016_name
-r016_083_004	001384	44		惨殺剣		r016_name
-r016_084_004	0013C0	44		ひっかき		r016_name
-r016_085_004	0013FC	44		女王の一撃		r016_name
-r016_086_004	001438	44		毒のやわらか頭突き		r016_name
-r016_087_004	001474	44		封印		r016_name
-r016_088_004	0014B0	44		毒の息		r016_name
-r016_089_004	0014EC	44		後ろ蹴り		r016_name
-r016_090_004	001528	44		睡眠		r016_name
-r016_091_004	001564	44		のしかかり		r016_name
-r016_092_004	0015A0	44		炎ののしかかり		r016_name
-r016_093_004	0015DC	44		氷ののしかかり		r016_name
-r016_094_004	001618	44		体力吸収		r016_name
-r016_095_004	001654	44		キラーウイップ		r016_name
-r016_096_004	001690	44		脳天直撃		r016_name
-r016_097_004	0016CC	44		光の剣		r016_name
-r016_098_004	001708	44		急所直撃		r016_name
-r016_099_004	001744	44		吹雪		r016_name
-r016_100_004	001780	44		回転斬り		r016_name
-r016_101_004	0017BC	44		毒ののしかかり		r016_name
-r016_102_004	0017F8	44		帝王の一撃		r016_name
-r016_103_004	001834	44		炎の嵐		r016_name
-r016_105_004	0018AC	44		回復の杖		r016_name
-r016_106_004	0018E8	44		狼の一撃		r016_name
-r016_107_004	001924	44		猛虎の一撃		r016_name
-r016_108_004	001960	44		熱血		r016_name
-r016_109_004	00199C	44		必殺剣		r016_name
-r016_110_004	0019D8	44		炎の必殺剣		r016_name
-r016_111_004	001A14	44		氷の必殺剣		r016_name
-r016_112_004	001A50	44		睡眠		r016_name
-r016_113_004	001A8C	44		炎の杖		r016_name
-r016_114_004	001AC8	44		吹雪		r016_name
-r016_115_004	001B04	44		連続槍		r016_name
-r016_116_004	001B40	44		大暴れ		r016_name
-r016_117_004	001B7C	44		ドラゴンクロー		r016_name
-r016_119_004	001BF4	44		冷たい翼		r016_name
-r016_120_004	001C30	44		ドレインチョップ		r016_name
-r016_121_004	001C6C	44		フレイムチョップ		r016_name
-r016_122_004	001CA8	44		コールドチョップ		r016_name
-r016_123_004	001CE4	44		死のスライス		r016_name
-r016_124_004	001D20	44		氷のつぶて		r016_name
-r016_125_004	001D5C	44		天使の光		r016_name
-r016_126_004	001D98	44		水神剣		r016_name
-r016_127_004	001DD4	44		混沌の制裁		r016_name
-r016_128_004	001E10	44		混沌の光		r016_name
-r016_129_004	001E4C	44		飛空殺		r016_name
-r016_130_004	001E88	44		爆炎殺		r016_name
-r016_131_004	001EC4	44		撃氷殺		r016_name
-r016_132_004	001F00	44		死の光剣		r016_name
-r016_133_004	001F3C	44		熱血		r016_name
-r016_134_004	001F78	44		吹雪		r016_name
-r016_135_004	001FB4	44		急所直撃		r016_name
-r016_136_004	001FF0	44		岩石落し		r016_name
-r016_137_004	00202C	44		ポイズンブレス		r016_name
-r016_138_004	002068	44		ファイアーブレス		r016_name
-r016_139_004	0020A4	44		ブリザードブレス		r016_name
-r016_140_004	0020E0	44		地獄の息吹		r016_name
-r016_141_004	00211C	44		ドレインキッス		r016_name
-r016_142_004	002158	44		炎の斧		r016_name
-r016_143_004	002194	44		万能薬		r016_name
-r016_144_004	0021D0	44		死の光剣		r016_name
-r016_145_004	00220C	44		熱血		r016_name
-r016_146_004	002248	44		隠しナイフ		r016_name
-r016_147_004	002284	44		ボディプレス		r016_name
-r016_148_004	0022C0	44		毒の矢		r016_name
-r016_149_004	0022FC	44		狙い撃ち		r016_name
-r016_150_004	002338	44		往復ビンタ		r016_name
-r016_151_004	002374	44		即死ビンタ		r016_name
-r016_152_004	0023B0	44		魔鏡		r016_name
-r016_153_004	0023EC	44		炎の嵐		r016_name
-r016_154_004	002428	44		眠りの杖		r016_name
-r016_155_004	002464	44		熱血		r016_name
-r016_156_004	0024A0	44		エンジェルチョップ		r016_name
-r016_157_004	0024DC	44		なぎ払い		r016_name
-r016_158_004	002518	44		死の杖		r016_name
-r016_159_004	002554	44		天使の光		r016_name
-r016_161_004	0025CC	44		ドレインスタッフ		r016_name
-r016_162_004	002608	44		顔面ひっかき		r016_name
-r016_163_004	002644	44		炎の杖		r016_name
-r016_164_004	002680	44		吹雪		r016_name
-r016_165_004	0026BC	44		ドレインキッス		r016_name
+r016_000_004	000010	44		ダミー	Dummy	r016_name
+r016_004_004	000100	44		一人回復	Heal	r016_name
+r016_005_004	00013C	44		全員回復	Heal All	r016_name
+r016_006_004	000178	44		全員治す	Cure All	r016_name
+r016_007_004	0001B4	44		聖なる光	Holy Light	r016_name
+r016_008_004	0001F0	44		天使の光	Angel Light	r016_name
+r016_009_004	00022C	44		光のバリア	Holy Barrier	r016_name
+r016_010_004	000268	44		光の剣	Holy Sword	r016_name
+r016_011_004	0002A4	44		炎のつぶて	Fireball	r016_name
+r016_012_004	0002E0	44		炎のカーテン	Fire Curtain	r016_name
+r016_013_004	00031C	44		炎のヤリ	Fire Spear	r016_name
+r016_014_004	000358	44		炎の嵐	Firestorm	r016_name
+r016_015_004	000394	44		炎のバリア	Fire Barrier	r016_name
+r016_016_004	0003D0	44		熱血	Hot Blood	r016_name
+r016_017_004	00040C	44		炎の剣	Fire Blade	r016_name
+r016_018_004	000448	44		氷のつぶて	Iceball	r016_name
+r016_019_004	000484	44		氷のカーテン	Ice Curtain	r016_name
+r016_020_004	0004C0	44		氷のヤリ	Ice Spear	r016_name
+r016_021_004	0004FC	44		吹雪	Blizzard	r016_name
+r016_022_004	000538	44		氷のバリア	Ice Barrier	r016_name
+r016_023_004	000574	44		氷結	Freeze	r016_name
+r016_024_004	0005B0	44		氷の剣	Ice Blade	r016_name
+r016_025_004	0005EC	44		魔法の矢	Magic Arrow	r016_name
+r016_026_004	000628	44		睡眠	Sleep	r016_name
+r016_027_004	000664	44		クリア	Clear	r016_name
+r016_028_004	0006A0	44		魔法反射	Reflect	r016_name
+r016_029_004	0006DC	44		封印	Seal	r016_name
+r016_030_004	000718	44		瀕死	Weaken	r016_name
+r016_031_004	000754	44		体力吸収	Drain	r016_name
+r016_032_004	000790	44		針	Stinger	r016_name
+r016_033_004	0007CC	44		鋭いくちばし	Sharp Beak	r016_name
+r016_034_004	000808	44		飛びかかり	Pounce	r016_name
+r016_035_004	000844	44		やわらか頭突き	Squishy Headbutt	r016_name
+r016_036_004	000880	44		二段切り	Double Slash	r016_name
+r016_037_004	0008BC	44		突撃	Charge	r016_name
+r016_038_004	0008F8	44		炎爆弾	Fire Bomb	r016_name
+r016_039_004	000934	44		魔法の矢	Magic Arrow	r016_name
+r016_040_004	000970	44		毒針	Poison Stinger	r016_name
+r016_041_004	0009AC	44		一人回復	Heal	r016_name
+r016_042_004	0009E8	44		誘惑のキス	Tempting Kiss	r016_name
+r016_043_004	000A24	44		炎のつぶて	Fireball	r016_name
+r016_044_004	000A60	44		氷のつぶて	Iceball	r016_name
+r016_045_004	000A9C	44		炎のカーテン	Fire Curtain	r016_name
+r016_046_004	000AD8	44		炎の針	Fire Stinger	r016_name
+r016_047_004	000B14	44		力の一撃	Power Strike	r016_name
+r016_048_004	000B50	44		炎のヤリ	Fire Spear	r016_name
+r016_049_004	000B8C	44		突撃	Charge	r016_name
+r016_050_004	000BC8	44		脳天直撃	Skull Crusher	r016_name
+r016_051_004	000C04	44		突撃	Charge	r016_name
+r016_052_004	000C40	44		強烈な一撃	Vicious Blow	r016_name
+r016_053_004	000C7C	44		カギ裂き	Hook Rip	r016_name
+r016_054_004	000CB8	44		癒し	Soothe	r016_name
+r016_055_004	000CF4	44		炎のつぶて	Fireball	r016_name
+r016_056_004	000D30	44		瀕死	Weaken	r016_name
+r016_057_004	000D6C	44		竜巻切り	Tornado Slash	r016_name
+r016_058_004	000DA8	44		金切り声	Shriek	r016_name
+r016_059_004	000DE4	44		炎のやわらか頭突き	Fiery Squishy Headbutt	r016_name
+r016_060_004	000E20	44		炎のステップ	Fire Step	r016_name
+r016_061_004	000E5C	44		聖なる光	Holy Light	r016_name
+r016_062_004	000E98	44		炎のカーテン	Fire Curtain	r016_name
+r016_063_004	000ED4	44		氷のカーテン	Ice Curtain	r016_name
+r016_064_004	000F10	44		光の矢	Holy Arrow	r016_name
+r016_065_004	000F4C	44		強烈な一撃	Vicious Blow	r016_name
+r016_066_004	000F88	44		水鉄砲	Squirt Gun	r016_name
+r016_067_004	000FC4	44		水のやわらか頭突き	Watery Squishy Headbutt	r016_name
+r016_068_004	001000	44		連打	Barrage	r016_name
+r016_069_004	00103C	44		氷のヤリ	Ice Spear	r016_name
+r016_070_004	001078	44		必殺剣	Deathblow	r016_name
+r016_071_004	0010B4	44		乱れ斬り	Wild Slashes	r016_name
+r016_072_004	0010F0	44		連続射撃	Rapid Fire	r016_name
+r016_073_004	00112C	44		氷のカーテン	Ice Curtain	r016_name
+r016_074_004	001168	44		氷のステップ	Ice Step	r016_name
+r016_075_004	0011A4	44		吹雪	Blizzard	r016_name
+r016_076_004	0011E0	44		大暴れ	Rampage	r016_name
+r016_077_004	00121C	44		力の一撃	Power Strike	r016_name
+r016_078_004	001258	44		毒の飛びかかり	Poisonous Pounce	r016_name
+r016_079_004	001294	44		氷のつぶて	Iceball	r016_name
+r016_080_004	0012D0	44		氷結の大地	Frozen Earth	r016_name
+r016_081_004	00130C	44		必殺剣	Deathblow	r016_name
+r016_082_004	001348	44		暗殺剣	Assassin's Blade	r016_name
+r016_083_004	001384	44		惨殺剣	Butcher's Blade	r016_name
+r016_084_004	0013C0	44		ひっかき	Scratch	r016_name
+r016_085_004	0013FC	44		女王の一撃	Queen's Strike	r016_name
+r016_086_004	001438	44		毒のやわらか頭突き	Venomous Squishy Headbutt	r016_name
+r016_087_004	001474	44		封印	Seal	r016_name
+r016_088_004	0014B0	44		毒の息	Poison Breath	r016_name
+r016_089_004	0014EC	44		後ろ蹴り	Back Kick	r016_name
+r016_090_004	001528	44		睡眠	Sleep	r016_name
+r016_091_004	001564	44		のしかかり	Body Slam	r016_name
+r016_092_004	0015A0	44		炎ののしかかり	Fiery Body Slam	r016_name
+r016_093_004	0015DC	44		氷ののしかかり	Icy Body Slam	r016_name
+r016_094_004	001618	44		体力吸収	Drain	r016_name
+r016_095_004	001654	44		キラーウイップ	Killer Whip	r016_name
+r016_096_004	001690	44		脳天直撃	Skull Crusher	r016_name
+r016_097_004	0016CC	44		光の剣	Holy Sword	r016_name
+r016_098_004	001708	44		急所直撃	Vital Hit	r016_name
+r016_099_004	001744	44		吹雪	Blizzard	r016_name
+r016_100_004	001780	44		回転斬り	Spin Slash	r016_name
+r016_101_004	0017BC	44		毒ののしかかり	Venomous Body Slam	r016_name
+r016_102_004	0017F8	44		帝王の一撃	Emperor's Strike	r016_name
+r016_103_004	001834	44		炎の嵐	Firestorm	r016_name
+r016_105_004	0018AC	44		回復の杖	Healing Staff	r016_name
+r016_106_004	0018E8	44		狼の一撃	Feral Strike	r016_name
+r016_107_004	001924	44		猛虎の一撃	Tiger Strike	r016_name
+r016_108_004	001960	44		熱血	Hot Blood	r016_name
+r016_109_004	00199C	44		必殺剣	Deathblow	r016_name
+r016_110_004	0019D8	44		炎の必殺剣	Fiery Deathblow	r016_name
+r016_111_004	001A14	44		氷の必殺剣	Icy Deathblow	r016_name
+r016_112_004	001A50	44		睡眠	Sleep	r016_name
+r016_113_004	001A8C	44		炎の杖	Flame Staff	r016_name
+r016_114_004	001AC8	44		吹雪	Blizzard	r016_name
+r016_115_004	001B04	44		連続槍	Spear Flurry	r016_name
+r016_116_004	001B40	44		大暴れ	Rampage	r016_name
+r016_117_004	001B7C	44		ドラゴンクロー	Dragon Claw	r016_name
+r016_119_004	001BF4	44		冷たい翼	Cold Wings	r016_name
+r016_120_004	001C30	44		ドレインチョップ	Drain Chop	r016_name
+r016_121_004	001C6C	44		フレイムチョップ	Flame Chop	r016_name
+r016_122_004	001CA8	44		コールドチョップ	Cold Chop	r016_name
+r016_123_004	001CE4	44		死のスライス	Slice of Death	r016_name
+r016_124_004	001D20	44		氷のつぶて	Iceball	r016_name
+r016_125_004	001D5C	44		天使の光	Angel Light	r016_name
+r016_126_004	001D98	44		水神剣	Water God's Sword	r016_name
+r016_127_004	001DD4	44		混沌の制裁	Chaos Punishment	r016_name
+r016_128_004	001E10	44		混沌の光	Chaos Light	r016_name
+r016_129_004	001E4C	44		飛空殺	Skyfall Kill	r016_name
+r016_130_004	001E88	44		爆炎殺	Blazing Kill	r016_name
+r016_131_004	001EC4	44		撃氷殺	Icebreaker Kill	r016_name
+r016_132_004	001F00	44		死の光剣	Lightsword of Death	r016_name
+r016_133_004	001F3C	44		熱血	Hot Blood	r016_name
+r016_134_004	001F78	44		吹雪	Blizzard	r016_name
+r016_135_004	001FB4	44		急所直撃	Vital Hit	r016_name
+r016_136_004	001FF0	44		岩石落し	Rock Drop	r016_name
+r016_137_004	00202C	44		ポイズンブレス	Poison Breath	r016_name
+r016_138_004	002068	44		ファイアーブレス	Fire Breath	r016_name
+r016_139_004	0020A4	44		ブリザードブレス	Blizzard Breath	r016_name
+r016_140_004	0020E0	44		地獄の息吹	Breath of Hell	r016_name
+r016_141_004	00211C	44		ドレインキッス	Drain Kiss	r016_name
+r016_142_004	002158	44		炎の斧	Fire Axe	r016_name
+r016_143_004	002194	44		万能薬	Panacea	r016_name
+r016_144_004	0021D0	44		死の光剣	Lightsword of Death	r016_name
+r016_145_004	00220C	44		熱血	Hot Blood	r016_name
+r016_146_004	002248	44		隠しナイフ	Hidden Knife	r016_name
+r016_147_004	002284	44		ボディプレス	Body Press	r016_name
+r016_148_004	0022C0	44		毒の矢	Poison Arrow	r016_name
+r016_149_004	0022FC	44		狙い撃ち	Snipe	r016_name
+r016_150_004	002338	44		往復ビンタ	Double Slap	r016_name
+r016_151_004	002374	44		即死ビンタ	Slap of Death	r016_name
+r016_152_004	0023B0	44		魔鏡	Magic Mirror	r016_name
+r016_153_004	0023EC	44		炎の嵐	Firestorm	r016_name
+r016_154_004	002428	44		眠りの杖	Sleep Staff	r016_name
+r016_155_004	002464	44		熱血	Hot Blood	r016_name
+r016_156_004	0024A0	44		エンジェルチョップ	Angel Chop	r016_name
+r016_157_004	0024DC	44		なぎ払い	Mowing Sweep	r016_name
+r016_158_004	002518	44		死の杖	Staff of Death	r016_name
+r016_159_004	002554	44		天使の光	Angel Light	r016_name
+r016_161_004	0025CC	44		ドレインスタッフ	Drain Staff	r016_name
+r016_162_004	002608	44		顔面ひっかき	Face Scratch	r016_name
+r016_163_004	002644	44		炎の杖	Flame Staff	r016_name
+r016_164_004	002680	44		吹雪	Blizzard	r016_name
+r016_165_004	0026BC	44		ドレインキッス	Drain Kiss	r016_name

@@ -1,203 +1,203 @@
 id	offset	bytes	speaker	jp	en	box
-r033_000_000	00000C	20		パンチ		r033_name
-r033_000_020	000020	84		パンチ		r033_description
-r033_001_000	000098	20		バッチダガー		r033_name
-r033_001_020	0000AC	84		ワーネコの短剣☆連続攻撃が出やすい		r033_description
-r033_002_000	000124	20		バスターナイフ		r033_name
-r033_002_020	000138	84		鋭い短剣☆連続攻撃が出やすい		r033_description
-r033_003_000	0001B0	20		隠しナイフ		r033_name
-r033_003_020	0001C4	84		コアクマの短剣☆連続攻撃が出やすい		r033_description
-r033_004_000	00023C	20		カギ爪		r033_name
-r033_004_020	000250	84		海賊のカギ爪☆連続攻撃が出やすい		r033_description
-r033_005_000	0002C8	20		ブッチャーナイフ		r033_name
-r033_005_020	0002DC	84		巨大な肉切りナイフ☆連続攻撃が出やすい		r033_description
-r033_006_000	000354	20		ポイズンダガー		r033_name
-r033_006_020	000368	84		毒の短剣☆連続攻撃が出やすい		r033_description
-r033_007_000	0003E0	20		クナイ		r033_name
-r033_007_020	0003F4	84		忍者の短剣☆連続攻撃が必ず出る		r033_description
-r033_008_000	00046C	20		女王の守り刀		r033_name
-r033_008_020	000480	84		豪華な短剣☆連続攻撃が出やすい		r033_description
-r033_009_000	0004F8	20		聖者の短剣		r033_name
-r033_009_020	00050C	84		不死の魔物に効く短剣☆連続攻撃がやたらと出る		r033_description
-r033_010_000	000584	20		古びた剣		r033_name
-r033_010_020	000598	84		古びた剣☆必殺の一撃が出やすい		r033_description
-r033_011_000	000610	20		ショートソード		r033_name
-r033_011_020	000624	84		短い剣☆必殺の一撃が出やすい		r033_description
-r033_012_000	00069C	20		ロングソード		r033_name
-r033_012_020	0006B0	84		長剣☆必殺の一撃が出やすい		r033_description
-r033_013_000	000728	20		ブロードソード		r033_name
-r033_013_020	00073C	84		広刃の剣☆必殺の一撃が出やすい		r033_description
-r033_014_000	0007B4	20		水の剣		r033_name
-r033_014_020	0007C8	84		水の力を持つ剣☆必殺の一撃が出やすい		r033_description
-r033_015_000	000840	20		ソードオブファイア		r033_name
-r033_015_020	000854	84		炎を吐く剣☆必殺の一撃が出やすい		r033_description
-r033_016_000	0008CC	20		ポイズンソード		r033_name
-r033_016_020	0008E0	84		毒の剣☆必殺の一撃が出やすい		r033_description
-r033_017_000	000958	20		バスタード		r033_name
-r033_017_020	00096C	84		強力な剣☆必殺の一撃が出やすい		r033_description
-r033_018_000	0009E4	20		ソードオブブリーズ		r033_name
-r033_018_020	0009F8	84		氷塊を吐く剣☆必殺の一撃が出やすい		r033_description
-r033_019_000	000A70	20		大打撃の剣		r033_name
-r033_019_020	000A84	84		打撃力のある剣☆必殺の一撃が出やすい		r033_description
-r033_020_000	000AFC	20		ブレードデタラメ		r033_name
-r033_020_020	000B10	84		何ダメージ出るか分からないでたらめな剣		r033_description
-r033_021_000	000B88	20		ホリーブレード		r033_name
-r033_021_020	000B9C	84		幽霊も斬れる剣☆必殺の一撃が出やすい		r033_description
-r033_022_000	000C14	20		カイザーシミター		r033_name
-r033_022_020	000C28	84		帝王の円月刀☆必殺の一撃が出やすい		r033_description
-r033_023_000	000CA0	20		ファイアーマスター		r033_name
-r033_023_020	000CB4	84		炎の長剣☆必殺の一撃が出やすい		r033_description
-r033_024_000	000D2C	20		ブリザードマスター		r033_name
-r033_024_020	000D40	84		吹雪の長剣☆必殺の一撃が出やすい		r033_description
-r033_025_000	000DB8	20		狼のレイピア		r033_name
-r033_025_020	000DCC	84		鋭い細身の剣☆必殺の一撃が出やすい		r033_description
-r033_026_000	000E44	20		ソードオブロード		r033_name
-r033_026_020	000E58	84		君主の剣☆必殺の一撃が出やすい		r033_description
-r033_027_000	000ED0	20		カタナ		r033_name
-r033_027_020	000EE4	84		鋭い刀☆連続攻撃が出やすい		r033_description
-r033_028_000	000F5C	20		コテツ		r033_name
-r033_028_020	000F70	84		名刀コテツ☆連続攻撃が出やすい		r033_description
-r033_029_000	000FE8	20		キクイチモンジ		r033_name
-r033_029_020	000FFC	84		名刀キクイチモンジ☆連続攻撃が出やすい		r033_description
-r033_030_000	001074	20		マサムネ		r033_name
-r033_030_020	001088	84		名刀マサムネ☆連続攻撃が出やすい		r033_description
-r033_031_000	001100	20		ムラマサ		r033_name
-r033_031_020	001114	84		究極の刀☆連続攻撃が出やすい		r033_description
-r033_032_000	00118C	20		シックル		r033_name
-r033_032_020	0011A0	84		巨大な鎌☆複数の敵をなぎ倒すことがある		r033_description
-r033_033_000	001218	20		ハンドアクス		r033_name
-r033_033_020	00122C	84		手斧☆攻撃力大		r033_description
-r033_034_000	0012A4	20		シルバーアックス		r033_name
-r033_034_020	0012B8	84		銀製の斧☆複数の敵をなぎ倒すことがある		r033_description
-r033_035_000	001330	20		ファイアーアックス		r033_name
-r033_035_020	001344	84		火を吐く斧		r033_description
-r033_036_000	0013BC	20		ゴールドアックス		r033_name
-r033_036_020	0013D0	84		純金の斧☆複数の敵をなぎ倒すことがある		r033_description
-r033_037_000	001448	20		バトルアクス		r033_name
-r033_037_020	00145C	84		戦闘用の斧☆攻撃力大		r033_description
-r033_038_000	0014D4	20		ランバーアックス		r033_name
-r033_038_020	0014E8	84		巨木を切り倒す斧☆攻撃力大		r033_description
-r033_039_000	001560	20		ハルバード		r033_name
-r033_039_020	001574	84		長柄の戦斧☆複数の敵をなぎ倒すことがある		r033_description
-r033_040_000	0015EC	20		クラブ		r033_name
-r033_040_020	001600	84		木のこん棒☆ふらつかせやすい		r033_description
-r033_041_000	001678	20		スパイクドクラブ		r033_name
-r033_041_020	00168C	84		トゲつきこん棒☆ふらつかせやすい		r033_description
-r033_042_000	001704	20		ヌンチャク		r033_name
-r033_042_020	001718	84		連続攻撃の出る奇妙なこん棒		r033_description
-r033_043_000	001790	20		ヘビークラブ		r033_name
-r033_043_020	0017A4	84		巨大なこん棒☆ふらつかせやすい		r033_description
-r033_044_000	00181C	20		ゴブリクラブ		r033_name
-r033_044_020	001830	84		巨大なトゲつきこん棒☆ふらつかせやすい		r033_description
-r033_045_000	0018A8	20		アイアンクラブ		r033_name
-r033_045_020	0018BC	84		鉄のこん棒☆ふらつかせやすい		r033_description
-r033_046_000	001934	20		シルバークラブ		r033_name
-r033_046_020	001948	84		銀のこん棒☆ふらつかせやすい		r033_description
-r033_047_000	0019C0	20		ゴールデンクラブ		r033_name
-r033_047_020	0019D4	84		黄金のこん棒☆ふらつかせやすい		r033_description
-r033_048_000	001A4C	20		杖		r033_name
-r033_048_020	001A60	84		木製の杖		r033_description
-r033_049_000	001AD8	20		魔女の杖		r033_name
-r033_049_020	001AEC	84		敵を時々封印する杖		r033_description
-r033_050_000	001B64	20		炎の杖		r033_name
-r033_050_020	001B78	84		敵を殴ると炎の嵐を噴き出す杖		r033_description
-r033_051_000	001BF0	20		吹雪の杖		r033_name
-r033_051_020	001C04	84		敵を殴ると吹雪を噴き出す杖		r033_description
-r033_052_000	001C7C	20		眠りの杖		r033_name
-r033_052_020	001C90	84		敵を眠らせる杖		r033_description
-r033_053_000	001D08	20		死の杖		r033_name
-r033_053_020	001D1C	84		敵を瀕死にさせる杖		r033_description
-r033_054_000	001D94	20		賢者の杖		r033_name
-r033_054_020	001DA8	84		光を放つ杖		r033_description
-r033_055_000	001E20	20		ドレインスタッフ		r033_name
-r033_055_020	001E34	84		敵の体力を吸い取る杖		r033_description
-r033_056_000	001EAC	20		回復の杖		r033_name
-r033_056_020	001EC0	84		仲間全員の体力を回復させる究極の杖		r033_description
-r033_057_000	001F38	20		スピア		r033_name
-r033_057_020	001F4C	84		木の槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_058_000	001FC4	20		ロングスピア		r033_name
-r033_058_020	001FD8	84		長い槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_059_000	002050	20		氷の槍		r033_name
-r033_059_020	002064	84		氷のつぶてを吐く槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_060_000	0020DC	20		アイアンスピア		r033_name
-r033_060_020	0020F0	84		鉄の槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_061_000	002168	20		ランス		r033_name
-r033_061_020	00217C	84		馬上で使う長い槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_062_000	0021F4	20		メイデンスピア		r033_name
-r033_062_020	002208	84		光の力を持つ槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_063_000	002280	20		シニスタースピア		r033_name
-r033_063_020	002294	84		時々敵の急所を直撃する槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_064_000	00230C	20		タイガーフォーク		r033_name
-r033_064_020	002320	84		あらゆる敵を餌食にする槍☆前後の敵２匹を貫通攻撃		r033_description
-r033_065_000	002398	20		狩人の弓		r033_name
-r033_065_020	0023AC	84		狩りに使う弓矢☆後列の敵も狙える		r033_description
-r033_066_000	002424	20		ショートボウ		r033_name
-r033_066_020	002438	84		短い弓矢☆後列の敵も狙える		r033_description
-r033_067_000	0024B0	20		ミドルボウ		r033_name
-r033_067_020	0024C4	84		手ごろな弓矢☆後列の敵も狙える		r033_description
-r033_068_000	00253C	20		蛇の弓		r033_name
-r033_068_020	002550	84		毒を持つ弓矢☆後列の敵も狙える		r033_description
-r033_069_000	0025C8	20		炎の弓		r033_name
-r033_069_020	0025DC	84		炎を吐く弓矢☆後列の敵も狙える		r033_description
-r033_070_000	002654	20		ロングボウ		r033_name
-r033_070_020	002668	84		大きな弓矢☆後列の敵も狙える		r033_description
-r033_071_000	0026E0	20		エルフの弓		r033_name
-r033_071_020	0026F4	84		妖精の弓矢☆後列の敵も狙える		r033_description
-r033_072_000	00276C	20		エルフの弓Ｆｉｒｅ		r033_name
-r033_072_020	002780	84		炎の力を持つ妖精の弓矢☆後列の敵も狙える		r033_description
-r033_073_000	0027F8	20		エルフの弓Ｉｃｅ		r033_name
-r033_073_020	00280C	84		氷の力を持つ妖精の弓矢☆後列の敵も狙える		r033_description
-r033_074_000	002884	20		氷の弓		r033_name
-r033_074_020	002898	84		氷塊を吐く弓矢☆後列の敵も狙える		r033_description
-r033_075_000	002910	20		連射の弓		r033_name
-r033_075_020	002924	84		☆連続攻撃が出る☆後列の敵も狙える		r033_description
-r033_076_000	00299C	20		光の弓		r033_name
-r033_076_020	0029B0	84		聖なる光を放つ弓矢☆後列の敵も狙える		r033_description
-r033_077_000	002A28	20		魔術師の弓		r033_name
-r033_077_020	002A3C	84		魔力が回復する弓矢☆後列の敵も狙える		r033_description
-r033_078_000	002AB4	20		シルフの弓		r033_name
-r033_078_020	002AC8	84		風の精霊シルフの弓矢☆後列の敵も狙える		r033_description
-r033_079_000	002B40	20		プリンセスボウ		r033_name
-r033_079_020	002B54	84		体力回復能力も持つ究極の弓矢☆後列の敵も狙える		r033_description
-r033_080_000	002BCC	20		武器８０		r033_name
-r033_080_020	002BE0	84		説明：武器８０		r033_description
-r033_081_000	002C58	20		武器８１		r033_name
-r033_081_020	002C6C	84		説明：武器８１		r033_description
-r033_082_000	002CE4	20		武器８２		r033_name
-r033_082_020	002CF8	84		説明：武器８２		r033_description
-r033_083_000	002D70	20		武器８３		r033_name
-r033_083_020	002D84	84		説明：武器８３		r033_description
-r033_084_000	002DFC	20		武器８４		r033_name
-r033_084_020	002E10	84		説明：武器８４		r033_description
-r033_085_000	002E88	20		武器８５		r033_name
-r033_085_020	002E9C	84		説明：武器８５		r033_description
-r033_086_000	002F14	20		武器８６		r033_name
-r033_086_020	002F28	84		説明：武器８６		r033_description
-r033_087_000	002FA0	20		武器８７		r033_name
-r033_087_020	002FB4	84		説明：武器８７		r033_description
-r033_088_000	00302C	20		武器８８		r033_name
-r033_088_020	003040	84		説明：武器８８		r033_description
-r033_089_000	0030B8	20		武器８９		r033_name
-r033_089_020	0030CC	84		説明：武器８９		r033_description
-r033_090_000	003144	20		武器９０		r033_name
-r033_090_020	003158	84		説明：武器９０		r033_description
-r033_091_000	0031D0	20		武器９１		r033_name
-r033_091_020	0031E4	84		説明：武器９１		r033_description
-r033_092_000	00325C	20		武器９２		r033_name
-r033_092_020	003270	84		説明：武器９２		r033_description
-r033_093_000	0032E8	20		武器９３		r033_name
-r033_093_020	0032FC	84		説明：武器９３		r033_description
-r033_094_000	003374	20		武器９４		r033_name
-r033_094_020	003388	84		説明：武器９４		r033_description
-r033_095_000	003400	20		武器９５		r033_name
-r033_095_020	003414	84		説明：武器９５		r033_description
-r033_096_000	00348C	20		武器９６		r033_name
-r033_096_020	0034A0	84		説明：武器９６		r033_description
-r033_097_000	003518	20		武器９７		r033_name
-r033_097_020	00352C	84		説明：武器９７		r033_description
-r033_098_000	0035A4	20		武器９８		r033_name
-r033_098_020	0035B8	84		説明：武器９８		r033_description
-r033_099_000	003630	20		武器９９		r033_name
-r033_099_020	003644	84		説明：武器９９		r033_description
-r033_100_000	0036BC	20		武器１００		r033_name
-r033_100_020	0036D0	84		説明：武器１００		r033_description
+r033_000_000	00000C	20		パンチ	Punch	r033_name
+r033_000_020	000020	84		パンチ	Punch	r033_description
+r033_001_000	000098	20		バッチダガー	Feline Dagger	r033_name
+r033_001_020	0000AC	84		ワーネコの短剣☆連続攻撃が出やすい	A Warcat's dagger☆ Frequent Multi-Hits	r033_description
+r033_002_000	000124	20		バスターナイフ	Buster Knife	r033_name
+r033_002_020	000138	84		鋭い短剣☆連続攻撃が出やすい	A sharp dagger☆ Frequent Multi-Hits	r033_description
+r033_003_000	0001B0	20		隠しナイフ	Hidden Knife	r033_name
+r033_003_020	0001C4	84		コアクマの短剣☆連続攻撃が出やすい	A Devil Girl's dagger☆ Frequent Multi-Hits	r033_description
+r033_004_000	00023C	20		カギ爪	Hook Claw	r033_name
+r033_004_020	000250	84		海賊のカギ爪☆連続攻撃が出やすい	A pirate's hook claw☆ Frequent Multi-Hits	r033_description
+r033_005_000	0002C8	20		ブッチャーナイフ	Butcher Knife	r033_name
+r033_005_020	0002DC	84		巨大な肉切りナイフ☆連続攻撃が出やすい	A giant meat knife☆ Frequent Multi-Hits	r033_description
+r033_006_000	000354	20		ポイズンダガー	Poison Dagger	r033_name
+r033_006_020	000368	84		毒の短剣☆連続攻撃が出やすい	A poison dagger☆ Frequent Multi-Hits	r033_description
+r033_007_000	0003E0	20		クナイ	Kunai	r033_name
+r033_007_020	0003F4	84		忍者の短剣☆連続攻撃が必ず出る	A ninja's dagger☆ Always lands Multi-Hits	r033_description
+r033_008_000	00046C	20		女王の守り刀	Queen's Guardblade	r033_name
+r033_008_020	000480	84		豪華な短剣☆連続攻撃が出やすい	A luxurious dagger☆ Frequent Multi-Hits	r033_description
+r033_009_000	0004F8	20		聖者の短剣	Saint's Dagger	r033_name
+r033_009_020	00050C	84		不死の魔物に効く短剣☆連続攻撃がやたらと出る	A dagger that works on undead☆ Multi-Hits like crazy	r033_description
+r033_010_000	000584	20		古びた剣	Ancient Blade	r033_name
+r033_010_020	000598	84		古びた剣☆必殺の一撃が出やすい	An ancient blade☆ Frequent Critical Hits	r033_description
+r033_011_000	000610	20		ショートソード	Short Sword	r033_name
+r033_011_020	000624	84		短い剣☆必殺の一撃が出やすい	A short sword☆ Frequent Critical Hits	r033_description
+r033_012_000	00069C	20		ロングソード	Long Sword	r033_name
+r033_012_020	0006B0	84		長剣☆必殺の一撃が出やすい	A long sword☆ Frequent Critical Hits	r033_description
+r033_013_000	000728	20		ブロードソード	Broadsword	r033_name
+r033_013_020	00073C	84		広刃の剣☆必殺の一撃が出やすい	A wide-bladed sword☆ Frequent Critical Hits	r033_description
+r033_014_000	0007B4	20		水の剣	Water Sword	r033_name
+r033_014_020	0007C8	84		水の力を持つ剣☆必殺の一撃が出やすい	A sword with water power☆ Frequent Critical Hits	r033_description
+r033_015_000	000840	20		ソードオブファイア	Fire Sword	r033_name
+r033_015_020	000854	84		炎を吐く剣☆必殺の一撃が出やすい	A fire-spitting sword☆ Frequent Critical Hits	r033_description
+r033_016_000	0008CC	20		ポイズンソード	Poison Sword	r033_name
+r033_016_020	0008E0	84		毒の剣☆必殺の一撃が出やすい	A poison sword☆ Frequent Critical Hits	r033_description
+r033_017_000	000958	20		バスタード	Bastard Sword	r033_name
+r033_017_020	00096C	84		強力な剣☆必殺の一撃が出やすい	A powerful sword☆ Frequent Critical Hits	r033_description
+r033_018_000	0009E4	20		ソードオブブリーズ	Sword of Freeze	r033_name
+r033_018_020	0009F8	84		氷塊を吐く剣☆必殺の一撃が出やすい	An ice-spitting sword☆ Frequent Critical Hits	r033_description
+r033_019_000	000A70	20		大打撃の剣	Big Impact Sword	r033_name
+r033_019_020	000A84	84		打撃力のある剣☆必殺の一撃が出やすい	A sword with real impact☆ Frequent Critical Hits	r033_description
+r033_020_000	000AFC	20		ブレードデタラメ	Nonsense Blade	r033_name
+r033_020_020	000B10	84		何ダメージ出るか分からないでたらめな剣	A nonsense sword. Damage? Anyone's guess	r033_description
+r033_021_000	000B88	20		ホリーブレード	Holy Blade	r033_name
+r033_021_020	000B9C	84		幽霊も斬れる剣☆必殺の一撃が出やすい	A sword that cuts even ghosts☆ Frequent Critical Hits	r033_description
+r033_022_000	000C14	20		カイザーシミター	Kaiser Scimitar	r033_name
+r033_022_020	000C28	84		帝王の円月刀☆必殺の一撃が出やすい	An emperor's scimitar☆ Frequent Critical Hits	r033_description
+r033_023_000	000CA0	20		ファイアーマスター	Fire Master	r033_name
+r033_023_020	000CB4	84		炎の長剣☆必殺の一撃が出やすい	A long sword of fire☆ Frequent Critical Hits	r033_description
+r033_024_000	000D2C	20		ブリザードマスター	Blizzard Master	r033_name
+r033_024_020	000D40	84		吹雪の長剣☆必殺の一撃が出やすい	A long sword of blizzards☆ Frequent Critical Hits	r033_description
+r033_025_000	000DB8	20		狼のレイピア	Wolf Rapier	r033_name
+r033_025_020	000DCC	84		鋭い細身の剣☆必殺の一撃が出やすい	A sharp, slender sword☆ Frequent Critical Hits	r033_description
+r033_026_000	000E44	20		ソードオブロード	Sword of Lords	r033_name
+r033_026_020	000E58	84		君主の剣☆必殺の一撃が出やすい	The sword of lords☆ Frequent Critical Hits	r033_description
+r033_027_000	000ED0	20		カタナ	Katana	r033_name
+r033_027_020	000EE4	84		鋭い刀☆連続攻撃が出やすい	A sharp katana☆ Frequent Multi-Hits	r033_description
+r033_028_000	000F5C	20		コテツ	Kotetsu	r033_name
+r033_028_020	000F70	84		名刀コテツ☆連続攻撃が出やすい	The famed katana Kotetsu☆ Frequent Multi-Hits	r033_description
+r033_029_000	000FE8	20		キクイチモンジ	Kikuichimonji	r033_name
+r033_029_020	000FFC	84		名刀キクイチモンジ☆連続攻撃が出やすい	The famed katana Kikuichimonji☆ Frequent Multi-Hits	r033_description
+r033_030_000	001074	20		マサムネ	Masamune	r033_name
+r033_030_020	001088	84		名刀マサムネ☆連続攻撃が出やすい	The famed katana Masamune☆ Frequent Multi-Hits	r033_description
+r033_031_000	001100	20		ムラマサ	Muramasa	r033_name
+r033_031_020	001114	84		究極の刀☆連続攻撃が出やすい	The ultimate katana☆ Frequent Multi-Hits	r033_description
+r033_032_000	00118C	20		シックル	Sickle	r033_name
+r033_032_020	0011A0	84		巨大な鎌☆複数の敵をなぎ倒すことがある	A giant sickle☆ Can mow down several enemies	r033_description
+r033_033_000	001218	20		ハンドアクス	Hand Axe	r033_name
+r033_033_020	00122C	84		手斧☆攻撃力大	A hand axe☆ High attack	r033_description
+r033_034_000	0012A4	20		シルバーアックス	Silver Axe	r033_name
+r033_034_020	0012B8	84		銀製の斧☆複数の敵をなぎ倒すことがある	A silver axe☆ Can mow down several enemies	r033_description
+r033_035_000	001330	20		ファイアーアックス	Fire Axe	r033_name
+r033_035_020	001344	84		火を吐く斧	An axe that spits fire	r033_description
+r033_036_000	0013BC	20		ゴールドアックス	Gold Axe	r033_name
+r033_036_020	0013D0	84		純金の斧☆複数の敵をなぎ倒すことがある	A pure gold axe☆ Can mow down several enemies	r033_description
+r033_037_000	001448	20		バトルアクス	Battle Axe	r033_name
+r033_037_020	00145C	84		戦闘用の斧☆攻撃力大	An axe made for battle☆ High attack	r033_description
+r033_038_000	0014D4	20		ランバーアックス	Lumber Axe	r033_name
+r033_038_020	0014E8	84		巨木を切り倒す斧☆攻撃力大	An axe that fells giant trees☆ High attack	r033_description
+r033_039_000	001560	20		ハルバード	Halberd	r033_name
+r033_039_020	001574	84		長柄の戦斧☆複数の敵をなぎ倒すことがある	A long-handled battle axe☆ Can mow down several enemies	r033_description
+r033_040_000	0015EC	20		クラブ	Club	r033_name
+r033_040_020	001600	84		木のこん棒☆ふらつかせやすい	A wooden club☆ Often Staggers enemies	r033_description
+r033_041_000	001678	20		スパイクドクラブ	Spiked Club	r033_name
+r033_041_020	00168C	84		トゲつきこん棒☆ふらつかせやすい	A spiked club☆ Often Staggers enemies	r033_description
+r033_042_000	001704	20		ヌンチャク	Nunchaku	r033_name
+r033_042_020	001718	84		連続攻撃の出る奇妙なこん棒	A strange club that lands Multi-Hits	r033_description
+r033_043_000	001790	20		ヘビークラブ	Heavy Club	r033_name
+r033_043_020	0017A4	84		巨大なこん棒☆ふらつかせやすい	A giant club☆ Often Staggers enemies	r033_description
+r033_044_000	00181C	20		ゴブリクラブ	Goblin Club	r033_name
+r033_044_020	001830	84		巨大なトゲつきこん棒☆ふらつかせやすい	A giant spiked club☆ Often Staggers enemies	r033_description
+r033_045_000	0018A8	20		アイアンクラブ	Iron Club	r033_name
+r033_045_020	0018BC	84		鉄のこん棒☆ふらつかせやすい	An iron club☆ Often Staggers enemies	r033_description
+r033_046_000	001934	20		シルバークラブ	Silver Club	r033_name
+r033_046_020	001948	84		銀のこん棒☆ふらつかせやすい	A silver club☆ Often Staggers enemies	r033_description
+r033_047_000	0019C0	20		ゴールデンクラブ	Golden Club	r033_name
+r033_047_020	0019D4	84		黄金のこん棒☆ふらつかせやすい	A golden club☆ Often Staggers enemies	r033_description
+r033_048_000	001A4C	20		杖	Staff	r033_name
+r033_048_020	001A60	84		木製の杖	A wooden staff	r033_description
+r033_049_000	001AD8	20		魔女の杖	Witch's Staff	r033_name
+r033_049_020	001AEC	84		敵を時々封印する杖	A staff that sometimes Seals enemies	r033_description
+r033_050_000	001B64	20		炎の杖	Flame Staff	r033_name
+r033_050_020	001B78	84		敵を殴ると炎の嵐を噴き出す杖	A staff that unleashes Firestorm on impact	r033_description
+r033_051_000	001BF0	20		吹雪の杖	Blizzard Staff	r033_name
+r033_051_020	001C04	84		敵を殴ると吹雪を噴き出す杖	A staff that unleashes Blizzard on impact	r033_description
+r033_052_000	001C7C	20		眠りの杖	Sleep Staff	r033_name
+r033_052_020	001C90	84		敵を眠らせる杖	A staff that puts enemies to sleep	r033_description
+r033_053_000	001D08	20		死の杖	Staff of Death	r033_name
+r033_053_020	001D1C	84		敵を瀕死にさせる杖	A staff that leaves enemies near death	r033_description
+r033_054_000	001D94	20		賢者の杖	Sage's Staff	r033_name
+r033_054_020	001DA8	84		光を放つ杖	A staff that shoots out light	r033_description
+r033_055_000	001E20	20		ドレインスタッフ	Drain Staff	r033_name
+r033_055_020	001E34	84		敵の体力を吸い取る杖	A staff that drains enemies' HP	r033_description
+r033_056_000	001EAC	20		回復の杖	Healing Staff	r033_name
+r033_056_020	001EC0	84		仲間全員の体力を回復させる究極の杖	The ultimate staff. Restores all allies' HP	r033_description
+r033_057_000	001F38	20		スピア	Spear	r033_name
+r033_057_020	001F4C	84		木の槍☆前後の敵２匹を貫通攻撃	A wooden spear☆ Pierces 2 enemies in a line	r033_description
+r033_058_000	001FC4	20		ロングスピア	Long Spear	r033_name
+r033_058_020	001FD8	84		長い槍☆前後の敵２匹を貫通攻撃	A long spear☆ Pierces 2 enemies in a line	r033_description
+r033_059_000	002050	20		氷の槍	Spear of Ice	r033_name
+r033_059_020	002064	84		氷のつぶてを吐く槍☆前後の敵２匹を貫通攻撃	A spear that spits Iceballs☆ Pierces 2 enemies in a line	r033_description
+r033_060_000	0020DC	20		アイアンスピア	Iron Spear	r033_name
+r033_060_020	0020F0	84		鉄の槍☆前後の敵２匹を貫通攻撃	An iron spear☆ Pierces 2 enemies in a line	r033_description
+r033_061_000	002168	20		ランス	Lance	r033_name
+r033_061_020	00217C	84		馬上で使う長い槍☆前後の敵２匹を貫通攻撃	A long spear for riders☆ Pierces 2 enemies in a line	r033_description
+r033_062_000	0021F4	20		メイデンスピア	Maiden Spear	r033_name
+r033_062_020	002208	84		光の力を持つ槍☆前後の敵２匹を貫通攻撃	A spear with holy power☆ Pierces 2 enemies in a line	r033_description
+r033_063_000	002280	20		シニスタースピア	Sinister Spear	r033_name
+r033_063_020	002294	84		時々敵の急所を直撃する槍☆前後の敵２匹を貫通攻撃	A spear with occasional Vital Hits☆ Pierces 2 enemies in a line	r033_description
+r033_064_000	00230C	20		タイガーフォーク	Tiger Fork	r033_name
+r033_064_020	002320	84		あらゆる敵を餌食にする槍☆前後の敵２匹を貫通攻撃	A spear that preys on any enemy☆ Pierces 2 enemies in a line	r033_description
+r033_065_000	002398	20		狩人の弓	Hunter's Bow	r033_name
+r033_065_020	0023AC	84		狩りに使う弓矢☆後列の敵も狙える	A bow for hunting☆ Can target the back row	r033_description
+r033_066_000	002424	20		ショートボウ	Short Bow	r033_name
+r033_066_020	002438	84		短い弓矢☆後列の敵も狙える	A short bow☆ Can target the back row	r033_description
+r033_067_000	0024B0	20		ミドルボウ	Medium Bow	r033_name
+r033_067_020	0024C4	84		手ごろな弓矢☆後列の敵も狙える	A handy bow☆ Can target the back row	r033_description
+r033_068_000	00253C	20		蛇の弓	Snake Bow	r033_name
+r033_068_020	002550	84		毒を持つ弓矢☆後列の敵も狙える	A poison bow☆ Can target the back row	r033_description
+r033_069_000	0025C8	20		炎の弓	Flame Bow	r033_name
+r033_069_020	0025DC	84		炎を吐く弓矢☆後列の敵も狙える	A fire-spitting bow☆ Can target the back row	r033_description
+r033_070_000	002654	20		ロングボウ	Longbow	r033_name
+r033_070_020	002668	84		大きな弓矢☆後列の敵も狙える	A big bow☆ Can target the back row	r033_description
+r033_071_000	0026E0	20		エルフの弓	Elf Bow	r033_name
+r033_071_020	0026F4	84		妖精の弓矢☆後列の敵も狙える	An elf's bow☆ Can target the back row	r033_description
+r033_072_000	00276C	20		エルフの弓Ｆｉｒｅ	Elf Bow (Fire)	r033_name
+r033_072_020	002780	84		炎の力を持つ妖精の弓矢☆後列の敵も狙える	An elf's bow with fire power☆ Can target the back row	r033_description
+r033_073_000	0027F8	20		エルフの弓Ｉｃｅ	Elf Bow (Ice)	r033_name
+r033_073_020	00280C	84		氷の力を持つ妖精の弓矢☆後列の敵も狙える	An elf's bow with ice power☆ Can target the back row	r033_description
+r033_074_000	002884	20		氷の弓	Ice Bow	r033_name
+r033_074_020	002898	84		氷塊を吐く弓矢☆後列の敵も狙える	An ice-spitting bow☆ Can target the back row	r033_description
+r033_075_000	002910	20		連射の弓	Rapid-Fire Bow	r033_name
+r033_075_020	002924	84		☆連続攻撃が出る☆後列の敵も狙える	☆ Lands Multi-Hits☆ Can target the back row	r033_description
+r033_076_000	00299C	20		光の弓	Holy Bow	r033_name
+r033_076_020	0029B0	84		聖なる光を放つ弓矢☆後列の敵も狙える	A bow that shoots Holy Light☆ Can target the back row	r033_description
+r033_077_000	002A28	20		魔術師の弓	Wizard's Bow	r033_name
+r033_077_020	002A3C	84		魔力が回復する弓矢☆後列の敵も狙える	A bow that restores MP☆ Can target the back row	r033_description
+r033_078_000	002AB4	20		シルフの弓	Sylph Bow	r033_name
+r033_078_020	002AC8	84		風の精霊シルフの弓矢☆後列の敵も狙える	The bow of the wind spirit Sylph☆ Can target the back row	r033_description
+r033_079_000	002B40	20		プリンセスボウ	Princess Bow	r033_name
+r033_079_020	002B54	84		体力回復能力も持つ究極の弓矢☆後列の敵も狙える	The ultimate bow. Also restores HP☆ Can target the back row	r033_description
+r033_080_000	002BCC	20		武器８０	Weapon 80	r033_name
+r033_080_020	002BE0	84		説明：武器８０	Description: Weapon 80	r033_description
+r033_081_000	002C58	20		武器８１	Weapon 81	r033_name
+r033_081_020	002C6C	84		説明：武器８１	Description: Weapon 81	r033_description
+r033_082_000	002CE4	20		武器８２	Weapon 82	r033_name
+r033_082_020	002CF8	84		説明：武器８２	Description: Weapon 82	r033_description
+r033_083_000	002D70	20		武器８３	Weapon 83	r033_name
+r033_083_020	002D84	84		説明：武器８３	Description: Weapon 83	r033_description
+r033_084_000	002DFC	20		武器８４	Weapon 84	r033_name
+r033_084_020	002E10	84		説明：武器８４	Description: Weapon 84	r033_description
+r033_085_000	002E88	20		武器８５	Weapon 85	r033_name
+r033_085_020	002E9C	84		説明：武器８５	Description: Weapon 85	r033_description
+r033_086_000	002F14	20		武器８６	Weapon 86	r033_name
+r033_086_020	002F28	84		説明：武器８６	Description: Weapon 86	r033_description
+r033_087_000	002FA0	20		武器８７	Weapon 87	r033_name
+r033_087_020	002FB4	84		説明：武器８７	Description: Weapon 87	r033_description
+r033_088_000	00302C	20		武器８８	Weapon 88	r033_name
+r033_088_020	003040	84		説明：武器８８	Description: Weapon 88	r033_description
+r033_089_000	0030B8	20		武器８９	Weapon 89	r033_name
+r033_089_020	0030CC	84		説明：武器８９	Description: Weapon 89	r033_description
+r033_090_000	003144	20		武器９０	Weapon 90	r033_name
+r033_090_020	003158	84		説明：武器９０	Description: Weapon 90	r033_description
+r033_091_000	0031D0	20		武器９１	Weapon 91	r033_name
+r033_091_020	0031E4	84		説明：武器９１	Description: Weapon 91	r033_description
+r033_092_000	00325C	20		武器９２	Weapon 92	r033_name
+r033_092_020	003270	84		説明：武器９２	Description: Weapon 92	r033_description
+r033_093_000	0032E8	20		武器９３	Weapon 93	r033_name
+r033_093_020	0032FC	84		説明：武器９３	Description: Weapon 93	r033_description
+r033_094_000	003374	20		武器９４	Weapon 94	r033_name
+r033_094_020	003388	84		説明：武器９４	Description: Weapon 94	r033_description
+r033_095_000	003400	20		武器９５	Weapon 95	r033_name
+r033_095_020	003414	84		説明：武器９５	Description: Weapon 95	r033_description
+r033_096_000	00348C	20		武器９６	Weapon 96	r033_name
+r033_096_020	0034A0	84		説明：武器９６	Description: Weapon 96	r033_description
+r033_097_000	003518	20		武器９７	Weapon 97	r033_name
+r033_097_020	00352C	84		説明：武器９７	Description: Weapon 97	r033_description
+r033_098_000	0035A4	20		武器９８	Weapon 98	r033_name
+r033_098_020	0035B8	84		説明：武器９８	Description: Weapon 98	r033_description
+r033_099_000	003630	20		武器９９	Weapon 99	r033_name
+r033_099_020	003644	84		説明：武器９９	Description: Weapon 99	r033_description
+r033_100_000	0036BC	20		武器１００	Weapon 100	r033_name
+r033_100_020	0036D0	84		説明：武器１００	Description: Weapon 100	r033_description

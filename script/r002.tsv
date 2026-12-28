@@ -1,115 +1,115 @@
 id	offset	bytes	speaker	jp	en	box
-r002_000_000	00000C	24		シーザースサラダ		r002_name
-r002_000_024	000024	84		新鮮な野菜サラダ		r002_description
-r002_001_000	000094	24		マッシュポテト		r002_name
-r002_001_024	0000AC	84		香ばしく焼き上げた\マッシュポテト		r002_description
-r002_002_000	00011C	24		ポークジンジャー		r002_name
-r002_002_024	000134	84		豚肉のショウガ焼き		r002_description
-r002_003_000	0001A4	24		山ブドウのケーキ		r002_name
-r002_003_024	0001BC	84		山ブドウジャムを\たっぷり塗ったケーキ		r002_description
-r002_004_000	00022C	24		オイルサーディン		r002_name
-r002_004_024	000244	84		イワシの油漬けに\ピクルスを添えて		r002_description
-r002_005_000	0002B4	24		チキンナゲット		r002_name
-r002_005_024	0002CC	84		チキンナゲットをトマトソースかマスタードでどうぞ		r002_description
-r002_006_000	00033C	24		ニセイノシシポトフ		r002_name
-r002_006_024	000354	84		ニセイノシシの肉と野菜を煮込んだ\力のつくポトフ		r002_description
-r002_007_000	0003C4	24		ローストビーフ		r002_name
-r002_007_024	0003DC	84		肉汁たっぷりのローストビーフサラダ添え		r002_description
-r002_008_000	00044C	24		ニジマスのムニエル		r002_name
-r002_008_024	000464	84		バターで焼いたニジマス		r002_description
-r002_009_000	0004D4	24		チキンバスケット		r002_name
-r002_009_024	0004EC	84		カラリと揚げたフライドチキンとポテトの\セット		r002_description
-r002_010_000	00055C	24		ヒブタのソテー		r002_name
-r002_010_024	000574	84		ボリュームたっぷりのヒブタのソテー		r002_description
-r002_011_000	0005E4	24		ヤキイモサラダ		r002_name
-r002_011_024	0005FC	84		甘いヤキイモとフルーツのサラダ		r002_description
-r002_012_000	00066C	24		スパイシータコス		r002_name
-r002_012_024	000684	84		スパイスたっぷりの辛口タコス		r002_description
-r002_013_000	0006F4	24		エビフライ		r002_name
-r002_013_024	00070C	84		オマールエビのフライをタルタルソースで		r002_description
-r002_014_000	00077C	24		ダチョウのステーキ		r002_name
-r002_014_024	000794	84		ちょっとクセがありますが		r002_description
-r002_015_000	000804	24		キラーペリカンソテー		r002_name
-r002_015_024	00081C	84		キラーペリカンの手羽先とニンジンのソテー		r002_description
-r002_016_000	00088C	24		チョコレートマフィン		r002_name
-r002_016_024	0008A4	84		チョコレートたっぷりのマフィン		r002_description
-r002_017_000	000914	24		ホウレン草カレー		r002_name
-r002_017_024	00092C	84		ポークとホウレン草の緑色のカレー		r002_description
-r002_018_000	00099C	24		イカスミのパスタ		r002_name
-r002_018_024	0009B4	84		真っ黒なイカスミソースをからめたパスタ		r002_description
-r002_019_000	000A24	24		チキンのトマト煮		r002_name
-r002_019_024	000A3C	84		トマトやセロリとチキンを煮込んで		r002_description
-r002_020_000	000AAC	24		ソースディアブル		r002_name
-r002_020_024	000AC4	84		ローストビーフの\悪魔風ソース		r002_description
-r002_021_000	000B34	24		フルーツのゼリーよせ		r002_name
-r002_021_024	000B4C	84		バナナと桃とイチゴのゼリーよせ		r002_description
-r002_022_000	000BBC	24		ガーリックステーキ		r002_name
-r002_022_024	000BD4	84		刺激的なガーリック\ステーキにガーリック\ライスもどっさり		r002_description
-r002_023_000	000C44	24		カニクリームコロッケ		r002_name
-r002_023_024	000C5C	84		大きなカニのハサミを揚げたクリーミーな\クロケット		r002_description
-r002_024_000	000CCC	24		ウズラのステーキ		r002_name
-r002_024_024	000CE4	84		ウズラのステーキ\ホウレン草サラダ添え		r002_description
-r002_025_000	000D54	24		バッファローステーキ		r002_name
-r002_025_024	000D6C	84		バッファローブルの\ステーキ２００ｇ		r002_description
-r002_026_000	000DDC	24		チョコフォンデュ		r002_name
-r002_026_024	000DF4	84		お好みのフルーツに\チョコレートソースをからめてどうぞ		r002_description
-r002_027_000	000E64	24		シカ肉の香草焼き		r002_name
-r002_027_024	000E7C	84		シカ肉の香草焼き\ラディッシュソース		r002_description
-r002_028_000	000EEC	24		ヒラメのパイ包み		r002_name
-r002_028_024	000F04	84		大きなヒラメを丸ごとパイ皮で包んで\焼きました		r002_description
-r002_029_000	000F74	24		鴨のロースト		r002_name
-r002_029_024	000F8C	84		じっくり焼いた鴨肉とポテトのスフレ		r002_description
-r002_030_000	000FFC	24		モグラのカレーソース		r002_name
-r002_030_024	001014	84		アナゲリラのカレー\ソース煮		r002_description
-r002_031_000	001084	24		アップルパイ☆		r002_name
-r002_031_024	00109C	84		アップルパイにバニラアイスを添えて		r002_description
-r002_032_000	00110C	24		サーロインステーキ		r002_name
-r002_032_024	001124	84		特上サーロインのシャンピニオンステーキ		r002_description
-r002_033_000	001194	24		クラムチャウダー		r002_name
-r002_033_024	0011AC	84		ハマグリをホワイトクリームで煮込んだ\チャウダー		r002_description
-r002_034_000	00121C	24		フォワグラトリュフ		r002_name
-r002_034_024	001234	84		フォワグラのステーキ\トリュフ添え		r002_description
-r002_035_000	0012A4	24		キノコトカゲの串焼き		r002_name
-r002_035_024	0012BC	84		キノコトカゲとカオスダケのバーベキュー		r002_description
-r002_036_000	00132C	24		チェリーパイ☆		r002_name
-r002_036_024	001344	84		甘くて香ばしい\チェリーパイ		r002_description
-r002_037_000	0013B4	24		究極のステーキ		r002_name
-r002_037_024	0013CC	84		究極の極上ステーキ\つけ合せもたっぷり\何の肉かは内緒☆		r002_description
-r002_038_000	00143C	24		究極のシーフード		r002_name
-r002_038_024	001454	84		最高級のシーフードをぜいたくに使った究極のシーフードグリル		r002_description
-r002_039_000	0014C4	24		スイーツのアソート		r002_name
-r002_039_024	0014DC	84		世界のスイーツ１０種盛り合わせ		r002_description
-r002_040_000	00154C	24		コウモリシチュー		r002_name
-r002_040_024	001564	84		カラスコウモリのもも肉のシチュー		r002_description
-r002_041_000	0015D4	24		スライムゼリー		r002_name
-r002_041_024	0015EC	84		不思議な食感のゼリー		r002_description
-r002_042_000	00165C	24		イノシシステーキ		r002_name
-r002_042_024	001674	84		柔らかいニセイノシシステーキに山ブドウ\ソースをかけて		r002_description
-r002_043_000	0016E4	24		バクジャガバター焼き		r002_name
-r002_043_024	0016FC	84		バターでカリッと焼いたバクダンジャガイモ		r002_description
-r002_044_000	00176C	24		サツマイモクッキー		r002_name
-r002_044_024	001784	84		サツマイモクッキーにキャラメルソースをかけた超甘いスイーツ		r002_description
-r002_045_000	0017F4	24		ヒブタのワイン煮込み		r002_name
-r002_045_024	00180C	84		赤ワインでじっくり\煮込んだヒブタ		r002_description
-r002_046_000	00187C	24		ペリカンサラダ		r002_name
-r002_046_024	001894	84		さっと蒸した手羽先をほぐしてレタスに乗せた健康サラダ		r002_description
-r002_047_000	001904	24		焼き火ライム		r002_name
-r002_047_024	00191C	84		こんがり焼いたあつあつの火ライムソテー		r002_description
-r002_048_000	00198C	24		水ライムシチュー		r002_name
-r002_048_024	0019A4	84		水ライムと川魚を煮込んだシチュー		r002_description
-r002_049_000	001A14	24		ラディッシュサラダ		r002_name
-r002_049_024	001A2C	84		ダイコンと冬野菜の\シャキシャキサラダ		r002_description
-r002_050_000	001A9C	24		ローストバッファロー		r002_name
-r002_050_024	001AB4	84		じんわり焼いたヒレ肉に照り焼きソース		r002_description
-r002_051_000	001B24	24		モグラのバターソテー		r002_name
-r002_051_024	001B3C	84		バターで焼いたモグラのもも肉\エビフライ添え		r002_description
-r002_052_000	001BAC	24		ドクライムの地獄焼き		r002_name
-r002_052_024	001BC4	84		毒が抜けるまで強火で焼いた珍品料理		r002_description
-r002_053_000	001C34	24		スキ焼		r002_name
-r002_053_024	001C4C	84		甘く味付けしたソイ\ソースで牛肉をさっと煮ました		r002_description
-r002_054_000	001CBC	24		焼きジャンボチェリー		r002_name
-r002_054_024	001CD4	84		焼きジャンボチェリーにハチミツたっぷり		r002_description
-r002_055_000	001D44	24		ジゴクイヌの地獄焼き		r002_name
-r002_055_024	001D5C	84		ジゴクイヌの肝を地獄焼きにした地獄のような一皿		r002_description
-r002_056_000	001DCC	24		成長の精進サラダ		r002_name
-r002_056_024	001DE4	84		全能力値が上がるありがたいサラダ		r002_description
+r002_000_000	00000C	24		シーザースサラダ	Caesar Salad	r002_name
+r002_000_024	000024	84		新鮮な野菜サラダ	A salad of fresh vegetables.	r002_description
+r002_001_000	000094	24		マッシュポテト	Mashed Potatoes	r002_name
+r002_001_024	0000AC	84		香ばしく焼き上げた\マッシュポテト	Mashed Potatoes, baked golden and fragrant.	r002_description
+r002_002_000	00011C	24		ポークジンジャー	Ginger Pork	r002_name
+r002_002_024	000134	84		豚肉のショウガ焼き	Pork grilled with ginger.	r002_description
+r002_003_000	0001A4	24		山ブドウのケーキ	Wild Grape Cake	r002_name
+r002_003_024	0001BC	84		山ブドウジャムを\たっぷり塗ったケーキ	Cake spread thick with wild grape jam.	r002_description
+r002_004_000	00022C	24		オイルサーディン	Oily Sardines	r002_name
+r002_004_024	000244	84		イワシの油漬けに\ピクルスを添えて	Sardines in oil, with pickles on the side.	r002_description
+r002_005_000	0002B4	24		チキンナゲット	Chicken Nuggets	r002_name
+r002_005_024	0002CC	84		チキンナゲットをトマトソースかマスタードでどうぞ	Chicken Nuggets with tomato sauce or mustard.	r002_description
+r002_006_000	00033C	24		ニセイノシシポトフ	Fake Boar Pot-au-Feu	r002_name
+r002_006_024	000354	84		ニセイノシシの肉と野菜を煮込んだ\力のつくポトフ	A hearty stew of Fake Boar Meat and vegetables.	r002_description
+r002_007_000	0003C4	24		ローストビーフ	Roast Beef	r002_name
+r002_007_024	0003DC	84		肉汁たっぷりのローストビーフサラダ添え	Juicy Roast Beef with a side salad.	r002_description
+r002_008_000	00044C	24		ニジマスのムニエル	Trout Meuniere	r002_name
+r002_008_024	000464	84		バターで焼いたニジマス	Trout fried in butter.	r002_description
+r002_009_000	0004D4	24		チキンバスケット	Chicken Basket	r002_name
+r002_009_024	0004EC	84		カラリと揚げたフライドチキンとポテトの\セット	Crispy fried chicken with a side of fries.	r002_description
+r002_010_000	00055C	24		ヒブタのソテー	Firepig Saute	r002_name
+r002_010_024	000574	84		ボリュームたっぷりのヒブタのソテー	A great big helping of Firepig Saute.	r002_description
+r002_011_000	0005E4	24		ヤキイモサラダ	Baked Yam Salad	r002_name
+r002_011_024	0005FC	84		甘いヤキイモとフルーツのサラダ	A salad of sweet baked yam and fruit.	r002_description
+r002_012_000	00066C	24		スパイシータコス	Spicy Tacos	r002_name
+r002_012_024	000684	84		スパイスたっぷりの辛口タコス	Hot tacos with plenty of spice.	r002_description
+r002_013_000	0006F4	24		エビフライ	Fried Shrimp	r002_name
+r002_013_024	00070C	84		オマールエビのフライをタルタルソースで	Fried lobster with tartar sauce.	r002_description
+r002_014_000	00077C	24		ダチョウのステーキ	Ostrich Steak	r002_name
+r002_014_024	000794	84		ちょっとクセがありますが	It's a bit of an acquired taste, but...	r002_description
+r002_015_000	000804	24		キラーペリカンソテー	Killer Pelican Saute	r002_name
+r002_015_024	00081C	84		キラーペリカンの手羽先とニンジンのソテー	Sauteed Killer Pelican wings and carrots.	r002_description
+r002_016_000	00088C	24		チョコレートマフィン	Chocolate Muffin	r002_name
+r002_016_024	0008A4	84		チョコレートたっぷりのマフィン	A muffin loaded with chocolate.	r002_description
+r002_017_000	000914	24		ホウレン草カレー	Spinach Curry	r002_name
+r002_017_024	00092C	84		ポークとホウレン草の緑色のカレー	A green curry of pork and Spinach.	r002_description
+r002_018_000	00099C	24		イカスミのパスタ	Squid Ink Pasta	r002_name
+r002_018_024	0009B4	84		真っ黒なイカスミソースをからめたパスタ	Pasta tossed in jet-black squid ink sauce.	r002_description
+r002_019_000	000A24	24		チキンのトマト煮	Tomato Chicken Stew	r002_name
+r002_019_024	000A3C	84		トマトやセロリとチキンを煮込んで	Chicken stewed with tomatoes and celery.	r002_description
+r002_020_000	000AAC	24		ソースディアブル	Sauce Diable	r002_name
+r002_020_024	000AC4	84		ローストビーフの\悪魔風ソース	Roast Beef in a devilish sauce.	r002_description
+r002_021_000	000B34	24		フルーツのゼリーよせ	Fruit in Jelly	r002_name
+r002_021_024	000B4C	84		バナナと桃とイチゴのゼリーよせ	Banana, peach and strawberry in jelly.	r002_description
+r002_022_000	000BBC	24		ガーリックステーキ	Garlic Steak	r002_name
+r002_022_024	000BD4	84		刺激的なガーリック\ステーキにガーリック\ライスもどっさり	A punchy garlic steak with heaps of garlic rice.	r002_description
+r002_023_000	000C44	24		カニクリームコロッケ	Crab Croquettes	r002_name
+r002_023_024	000C5C	84		大きなカニのハサミを揚げたクリーミーな\クロケット	A creamy croquette with a big fried crab claw.	r002_description
+r002_024_000	000CCC	24		ウズラのステーキ	Quail Steak	r002_name
+r002_024_024	000CE4	84		ウズラのステーキ\ホウレン草サラダ添え	Quail Steak with a Spinach salad.	r002_description
+r002_025_000	000D54	24		バッファローステーキ	Buffalo Steak	r002_name
+r002_025_024	000D6C	84		バッファローブルの\ステーキ２００ｇ	A 200 g Buffalobull steak.	r002_description
+r002_026_000	000DDC	24		チョコフォンデュ	Chocolate Fondue	r002_name
+r002_026_024	000DF4	84		お好みのフルーツに\チョコレートソースをからめてどうぞ	Dip any fruit you like in chocolate sauce.	r002_description
+r002_027_000	000E64	24		シカ肉の香草焼き	Herb-Baked Venison	r002_name
+r002_027_024	000E7C	84		シカ肉の香草焼き\ラディッシュソース	Herb-Baked Venison in radish sauce.	r002_description
+r002_028_000	000EEC	24		ヒラメのパイ包み	Flounder en Croute	r002_name
+r002_028_024	000F04	84		大きなヒラメを丸ごとパイ皮で包んで\焼きました	A big whole flounder baked in pie crust.	r002_description
+r002_029_000	000F74	24		鴨のロースト	Roast Duck	r002_name
+r002_029_024	000F8C	84		じっくり焼いた鴨肉とポテトのスフレ	Slow-roasted duck and a potato souffle.	r002_description
+r002_030_000	000FFC	24		モグラのカレーソース	Mole in Curry Sauce	r002_name
+r002_030_024	001014	84		アナゲリラのカレー\ソース煮	Holey Guerrilla simmered in curry sauce.	r002_description
+r002_031_000	001084	24		アップルパイ☆	Apple Pie☆	r002_name
+r002_031_024	00109C	84		アップルパイにバニラアイスを添えて	Apple pie with vanilla ice cream.	r002_description
+r002_032_000	00110C	24		サーロインステーキ	Sirloin Steak	r002_name
+r002_032_024	001124	84		特上サーロインのシャンピニオンステーキ	Prime sirloin steak with champignons.	r002_description
+r002_033_000	001194	24		クラムチャウダー	Clam Chowder	r002_name
+r002_033_024	0011AC	84		ハマグリをホワイトクリームで煮込んだ\チャウダー	A chowder of clams stewed in white cream.	r002_description
+r002_034_000	00121C	24		フォワグラトリュフ	Foie Gras & Truffles	r002_name
+r002_034_024	001234	84		フォワグラのステーキ\トリュフ添え	Foie gras steak with truffles.	r002_description
+r002_035_000	0012A4	24		キノコトカゲの串焼き	Shroom Lizard Kebab	r002_name
+r002_035_024	0012BC	84		キノコトカゲとカオスダケのバーベキュー	Barbecued Shroom Lizard and Chaos Shroom.	r002_description
+r002_036_000	00132C	24		チェリーパイ☆	Cherry Pie☆	r002_name
+r002_036_024	001344	84		甘くて香ばしい\チェリーパイ	A sweet and fragrant cherry pie.	r002_description
+r002_037_000	0013B4	24		究極のステーキ	Ultimate Steak	r002_name
+r002_037_024	0013CC	84		究極の極上ステーキ\つけ合せもたっぷり\何の肉かは内緒☆	The ultimate steak and lots of sides. The meat is a secret☆	r002_description
+r002_038_000	00143C	24		究極のシーフード	Ultimate Seafood	r002_name
+r002_038_024	001454	84		最高級のシーフードをぜいたくに使った究極のシーフードグリル	A lavish platter of the finest grilled seafood.	r002_description
+r002_039_000	0014C4	24		スイーツのアソート	Assorted Sweets	r002_name
+r002_039_024	0014DC	84		世界のスイーツ１０種盛り合わせ	A platter of ten sweets from around the world.	r002_description
+r002_040_000	00154C	24		コウモリシチュー	Bat Stew	r002_name
+r002_040_024	001564	84		カラスコウモリのもも肉のシチュー	A stew of Crowbat drumsticks.	r002_description
+r002_041_000	0015D4	24		スライムゼリー	Slime Jelly	r002_name
+r002_041_024	0015EC	84		不思議な食感のゼリー	Jelly with a mysterious texture.	r002_description
+r002_042_000	00165C	24		イノシシステーキ	Boar Steak	r002_name
+r002_042_024	001674	84		柔らかいニセイノシシステーキに山ブドウ\ソースをかけて	Tender Fake Boar steak in wild grape sauce.	r002_description
+r002_043_000	0016E4	24		バクジャガバター焼き	Buttered Bomb Spud	r002_name
+r002_043_024	0016FC	84		バターでカリッと焼いたバクダンジャガイモ	Explosive Spud fried crisp in butter.	r002_description
+r002_044_000	00176C	24		サツマイモクッキー	Sweet Potato Cookies	r002_name
+r002_044_024	001784	84		サツマイモクッキーにキャラメルソースをかけた超甘いスイーツ	Super-sweet Sweet Potato Cookies in caramel sauce.	r002_description
+r002_045_000	0017F4	24		ヒブタのワイン煮込み	Wine-Braised Firepig	r002_name
+r002_045_024	00180C	84		赤ワインでじっくり\煮込んだヒブタ	Firepig simmered slowly in red wine.	r002_description
+r002_046_000	00187C	24		ペリカンサラダ	Pelican Salad	r002_name
+r002_046_024	001894	84		さっと蒸した手羽先をほぐしてレタスに乗せた健康サラダ	A healthy salad of steamed, shredded wings on lettuce.	r002_description
+r002_047_000	001904	24		焼き火ライム	Grilled Firelime	r002_name
+r002_047_024	00191C	84		こんがり焼いたあつあつの火ライムソテー	Piping hot Firelime, sauteed golden brown.	r002_description
+r002_048_000	00198C	24		水ライムシチュー	Waterlime Stew	r002_name
+r002_048_024	0019A4	84		水ライムと川魚を煮込んだシチュー	A stew of Waterlime and river fish.	r002_description
+r002_049_000	001A14	24		ラディッシュサラダ	Radish Salad	r002_name
+r002_049_024	001A2C	84		ダイコンと冬野菜の\シャキシャキサラダ	A crunchy salad of Radish and winter vegetables.	r002_description
+r002_050_000	001A9C	24		ローストバッファロー	Roast Buffalo	r002_name
+r002_050_024	001AB4	84		じんわり焼いたヒレ肉に照り焼きソース	Gently grilled fillet with teriyaki sauce.	r002_description
+r002_051_000	001B24	24		モグラのバターソテー	Butter-Fried Mole	r002_name
+r002_051_024	001B3C	84		バターで焼いたモグラのもも肉\エビフライ添え	Mole Thigh fried in butter, with Fried Shrimp.	r002_description
+r002_052_000	001BAC	24		ドクライムの地獄焼き	Hell-Fired Venomlime	r002_name
+r002_052_024	001BC4	84		毒が抜けるまで強火で焼いた珍品料理	A rare dish, seared on high heat until the poison is gone.	r002_description
+r002_053_000	001C34	24		スキ焼	Sukiyaki	r002_name
+r002_053_024	001C4C	84		甘く味付けしたソイ\ソースで牛肉をさっと煮ました	Beef lightly simmered in sweet soy sauce.	r002_description
+r002_054_000	001CBC	24		焼きジャンボチェリー	Grilled Jumbo Cherry	r002_name
+r002_054_024	001CD4	84		焼きジャンボチェリーにハチミツたっぷり	Grilled Jumbo Cherry with lots of honey.	r002_description
+r002_055_000	001D44	24		ジゴクイヌの地獄焼き	Hell-Fired Hellhound	r002_name
+r002_055_024	001D5C	84		ジゴクイヌの肝を地獄焼きにした地獄のような一皿	Hellhound Liver, hell-fired into one hell of a dish.	r002_description
+r002_056_000	001DCC	24		成長の精進サラダ	Growth Diet Salad	r002_name
+r002_056_024	001DE4	84		全能力値が上がるありがたいサラダ	A blessed salad that raises all your stats.	r002_description

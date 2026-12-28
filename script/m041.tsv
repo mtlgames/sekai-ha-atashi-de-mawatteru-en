@@ -1,92 +1,92 @@
 id	offset	bytes	speaker	jp	en	box
-m041_000	000184	12		武器を買う		shop
-m041_001	000190	18		武器を買います。		shop
-m041_002	0001A2	12		防具を買う		shop
-m041_003	0001AE	28		服や鎧、盾などを買います。		shop
-m041_004	0001CA	12		指輪を買う		shop
-m041_005	0001D6	18		指輪を買います。		shop
-m041_006	0001E8	12		道具を買う		shop
-m041_007	0001F4	26		魔法の品や薬を買います。		shop
-m041_008	00020E	10		何か買う		shop
-m041_009	000218	40		何か売ってもらえる物があれば買います。		shop
-m041_010	000240	14		持ち物を売る		shop
-m041_011	00024E	48		持っている武器や防具、魔法の品などを売ります。		shop
-m041_012	00027E	6		食事		shop
-m041_013	000284	46		料理を注文して食べます。能力値が上昇します。		shop
-m041_014	0002B2	6		休む		shop
-m041_015	0002B8	66		部屋に泊まって一晩休みます。ＨＰ・ＭＰ・ＷＰが完全に回復します。		shop
-m041_016	0002FA	16		モンスター図鑑		shop
-m041_017	00030A	56		これまでに出会ったことのあるモンスターの図鑑を見ます。		shop
-m041_018	000342	14		アイテム図鑑		shop
-m041_019	000350	56		これまでに手に入れたことのあるアイテムの図鑑を見ます。		shop
-m041_020	000388	14		武具屋を出る		shop
-m041_021	000396	22		移動画面に戻ります。		shop
-m041_022	0003AC	14		道具屋を出る		shop
-m041_023	0003BA	22		移動画面に戻ります。		shop
-m041_024	0003D0	12		広場を出る		shop
-m041_025	0003DC	22		移動画面に戻ります。		shop
-m041_026	0003F2	10		宿を出る		shop
-m041_027	0003FC	22		移動画面に戻ります。		shop
-m041_028	000412	20		お金が足りません。		shop
-m041_029	000426	36		持ち物がいっぱいなので買えません。		shop
-m041_030	00044A	28		大事な物なので売れません。		shop
-m041_031	000466	30		装備している物は売れません。		shop
-m041_032	000484	18		商品がありません		shop
-m041_033	000496	22		アイテムがありません		shop
-m041_036	0004B4	18		全部売りますか？		shop
-m041_037	0004C6	22		売るのをやめますか？		shop
-m041_038	0004DC	16		を売りますか？		shop
-m041_039	0004EC	16		を買いますか？		shop
-m041_040	0004FC	30		装備できませんが買いますか？		shop
-m041_041	00051A	22		今すぐ装備しますか？		shop
-m041_042	000530	60		「あたしって太らない子だしぃ。\　もう一人前食べちゃえ！」		shop
-m041_043	00056C	44		長旅ご苦労様でした\今日はもう休みますか？		shop
-m041_044	000598	46		食事をしていませんが\今日はもう休みますか？		shop
-m041_045	0005C6	18		セーブしますか？		shop
-m041_046	0005D8	22		おやすみなさい・・・		shop
-m041_047	0005EE	6		はい		shop
-m041_048	0005F4	8		いいえ		shop
-m041_049	0005FC	6		戻る		shop
-m041_050	000602	6		決定		shop
-m041_051	000608	6		変更		shop
-m041_052	00060E	6		使う		shop
-m041_053	000614	6		買う		shop
-m041_054	00061A	6		売る		shop
-m041_055	000620	12		キャラ切替		shop
-m041_056	00062C	14		装備箇所切替		shop
-m041_057	00063A	12		まとめ売り		shop
-m041_058	000646	12		ページ変更		shop
-m041_059	000652	14		カーソル移動		shop
-m041_060	000660	6		選択		shop
-m041_061	000666	6		なし		shop
-m041_062	00066C	6		攻撃		shop
-m041_063	000672	6		防御		shop
-m041_064	000678	10		ふらつき		shop
-m041_065	000682	12		耐ふらつき		shop
-m041_066	00068E	12		必殺の一撃		shop
-m041_067	00069A	8		商品名		shop
+m041_000	000184	12		武器を買う	Buy Weapons	shop
+m041_001	000190	18		武器を買います。	Buy weapons.	shop
+m041_002	0001A2	12		防具を買う	Buy Armor	shop
+m041_003	0001AE	28		服や鎧、盾などを買います。	Buy clothes, armor, shields and so on.	shop
+m041_004	0001CA	12		指輪を買う	Buy Rings	shop
+m041_005	0001D6	18		指輪を買います。	Buy rings.	shop
+m041_006	0001E8	12		道具を買う	Buy Items	shop
+m041_007	0001F4	26		魔法の品や薬を買います。	Buy magic goods and medicine.	shop
+m041_008	00020E	10		何か買う	Buy Something	shop
+m041_009	000218	40		何か売ってもらえる物があれば買います。	Buy something, if they have anything to sell you.	shop
+m041_010	000240	14		持ち物を売る	Sell Items	shop
+m041_011	00024E	48		持っている武器や防具、魔法の品などを売ります。	Sell your weapons, armor, magic goods and so on.	shop
+m041_012	00027E	6		食事	Eat	shop
+m041_013	000284	46		料理を注文して食べます。能力値が上昇します。	Order a dish and eat it. Raises your stats.	shop
+m041_014	0002B2	6		休む	Rest	shop
+m041_015	0002B8	66		部屋に泊まって一晩休みます。ＨＰ・ＭＰ・ＷＰが完全に回復します。	Take a room for the night. Fully restores HP, MP and PP.	shop
+m041_016	0002FA	16		モンスター図鑑	Bestiary	shop
+m041_017	00030A	56		これまでに出会ったことのあるモンスターの図鑑を見ます。	Read about the monsters you have met so far.	shop
+m041_018	000342	14		アイテム図鑑	Item Catalog	shop
+m041_019	000350	56		これまでに手に入れたことのあるアイテムの図鑑を見ます。	Read about the items you have found so far.	shop
+m041_020	000388	14		武具屋を出る	Exit Arms Shop	shop
+m041_021	000396	22		移動画面に戻ります。	Return to the travel screen.	shop
+m041_022	0003AC	14		道具屋を出る	Exit Item Shop	shop
+m041_023	0003BA	22		移動画面に戻ります。	Return to the travel screen.	shop
+m041_024	0003D0	12		広場を出る	Exit Plaza	shop
+m041_025	0003DC	22		移動画面に戻ります。	Return to the travel screen.	shop
+m041_026	0003F2	10		宿を出る	Exit Inn	shop
+m041_027	0003FC	22		移動画面に戻ります。	Return to the travel screen.	shop
+m041_028	000412	20		お金が足りません。	Not enough money.	shop
+m041_029	000426	36		持ち物がいっぱいなので買えません。	Bag's full. Can't buy that.	shop
+m041_030	00044A	28		大事な物なので売れません。	Too important to sell.	shop
+m041_031	000466	30		装備している物は売れません。	Can't sell equipped items.	shop
+m041_032	000484	18		商品がありません	Nothing for sale.	shop
+m041_033	000496	22		アイテムがありません	You have no items.	shop
+m041_036	0004B4	18		全部売りますか？	Sell all of them?	shop
+m041_037	0004C6	22		売るのをやめますか？	Stop selling?	shop
+m041_038	0004DC	16		を売りますか？	: Sell?	shop
+m041_039	0004EC	16		を買いますか？	: Buy?	shop
+m041_040	0004FC	30		装備できませんが買いますか？	Can't equip it. Buy anyway?	shop
+m041_041	00051A	22		今すぐ装備しますか？	Equip it now?	shop
+m041_042	000530	60		「あたしって太らない子だしぃ。\　もう一人前食べちゃえ！」	"I never gain weight, so...\I'm having seconds!"	shop
+m041_043	00056C	44		長旅ご苦労様でした\今日はもう休みますか？	That was a long trip, dear.\Turn in for the night?	shop
+m041_044	000598	46		食事をしていませんが\今日はもう休みますか？	You haven't eaten, dear.\Turn in anyway?	shop
+m041_045	0005C6	18		セーブしますか？	Save your game?	shop
+m041_046	0005D8	22		おやすみなさい・・・	Good night...	shop
+m041_047	0005EE	6		はい	Yes	shop
+m041_048	0005F4	8		いいえ	No	shop
+m041_049	0005FC	6		戻る	Back	shop
+m041_050	000602	6		決定	Confirm	shop
+m041_051	000608	6		変更	Change	shop
+m041_052	00060E	6		使う	Use	shop
+m041_053	000614	6		買う	Buy	shop
+m041_054	00061A	6		売る	Sell	shop
+m041_055	000620	12		キャラ切替	Character	shop
+m041_056	00062C	14		装備箇所切替	Gear Slot	shop
+m041_057	00063A	12		まとめ売り	Sell in Bulk	shop
+m041_058	000646	12		ページ変更	Turn Page	shop
+m041_059	000652	14		カーソル移動	Move Cursor	shop
+m041_060	000660	6		選択	Select	shop
+m041_061	000666	6		なし	None	shop
+m041_062	00066C	6		攻撃	Attack	shop
+m041_063	000672	6		防御	Defense	shop
+m041_064	000678	10		ふらつき	Stagger	shop
+m041_065	000682	12		耐ふらつき	Anti-Stagger	shop
+m041_066	00068E	12		必殺の一撃	Critical Hit	shop
+m041_067	00069A	8		商品名	Item	shop
 m041_068	0006A2	10		PAGE		shop
-m041_069	0006AC	6		値段		shop
+m041_069	0006AC	6		値段	Price	shop
 m041_070	0006B2	4		／		shop
 m041_071	0006B6	4		％		shop
 m041_072	0006BA	4		Ｇ		shop
-m041_073	0006BE	6		ＨＰ		shop
-m041_074	0006C4	6		ＭＰ		shop
-m041_075	0006CA	6		ＷＰ		shop
-m041_076	0006D0	8		経験値		shop
-m041_077	0006D8	12		ＨＰ最大値		shop
-m041_078	0006E4	12		ＭＰ最大値		shop
-m041_079	0006F0	12		ＷＰ最大値		shop
-m041_080	0006FC	6		強さ		shop
-m041_081	000702	8		丈夫さ		shop
-m041_082	00070A	8		素早さ		shop
-m041_083	000712	6		賢さ		shop
-m041_084	000718	6		注文		shop
-m041_085	00071E	14		いただきます		shop
-m041_086	00072C	16		ちょっとまって		shop
-m041_087	00073C	20		ごちそうさまでした		shop
-m041_088	000750	6		進む		shop
-m041_089	000756	26		ボタンを押してください。		shop
-m041_090	000770	12		図鑑を見る		shop
-m041_091	00077C	16		図鑑を見ます。		shop
-m041_092	00078C	16		（消費ＷＰ５）		shop
+m041_073	0006BE	6		ＨＰ	HP	shop
+m041_074	0006C4	6		ＭＰ	MP	shop
+m041_075	0006CA	6		ＷＰ	PP	shop
+m041_076	0006D0	8		経験値	EXP	shop
+m041_077	0006D8	12		ＨＰ最大値	Max HP	shop
+m041_078	0006E4	12		ＭＰ最大値	Max MP	shop
+m041_079	0006F0	12		ＷＰ最大値	Max PP	shop
+m041_080	0006FC	6		強さ	Strength	shop
+m041_081	000702	8		丈夫さ	Toughness	shop
+m041_082	00070A	8		素早さ	Speed	shop
+m041_083	000712	6		賢さ	Wisdom	shop
+m041_084	000718	6		注文	Order	shop
+m041_085	00071E	14		いただきます	Time to dig in!	shop
+m041_086	00072C	16		ちょっとまって	Wait a second.	shop
+m041_087	00073C	20		ごちそうさまでした	That was delicious!	shop
+m041_088	000750	6		進む	Next	shop
+m041_089	000756	26		ボタンを押してください。	Press a button.	shop
+m041_090	000770	12		図鑑を見る	Open Catalogs	shop
+m041_091	00077C	16		図鑑を見ます。	Look through the catalogs.	shop
+m041_092	00078C	16		（消費ＷＰ５）	(Costs 5 PP)	shop

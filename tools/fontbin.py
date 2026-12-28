@@ -66,6 +66,29 @@ class Font:
             out.extend(bytes((advance, 20, 0, 0, advance, 0, 0, 0)) + pixels)
         return bytes(out)
 
+    def condensed(self, first, scale):
+        """The printable ASCII glyphs squeezed to `scale` of their width, at code points first + (code - 0x20)."""
+        out = bytearray(self.data)
+        for code in range(0x21, 0x7F):
+            glyph = self.glyph(chr(code))
+            if self.table[first + code - 0x20]:
+                raise ValueError(f"U+{first + code - 0x20:04X} is taken")
+            w, h, x, y, adv, rows = glyph
+            narrow = max(1, round(w * scale))
+            pixels = bytearray((narrow * h + 1) // 2)
+            for r, row in enumerate(rows):
+                for c in range(narrow):
+                    value = 0
+                    for s in range(w):  # area average over the source interval
+                        value += row[s] * max(0, min((c + 1) * w, (s + 1) * narrow) - max(c * w, s * narrow))
+                    p = r * narrow + c
+                    pixels[p // 2] |= round(value / w) << (4 * (p % 2))
+            out += bytes(-len(out) % 4)
+            struct.pack_into("<I", out, 0x44 + 4 * (first + code - 0x20), len(out))
+            out += bytes((narrow, h, round(x * scale), y, max(1, round(adv * scale)), 0, 0, 0)) + pixels
+        struct.pack_into("<I", out, 0x44 + 4 * first, self.table[0x20])  # the space keeps its glyph
+        return bytes(out)
+
     def render(self, text):
         img = Image.new("RGBA", (self.width(text) + 16, 24), (90, 90, 90, 255))
         pen = 0

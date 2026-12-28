@@ -1,0 +1,192 @@
+"""String tokens: one private-use character draws a whole string, so fixed-width record fields hold full English.
+
+A 9-character item field stores U+E000+n. The three text entry points of the EBOOT (blit and two measuring
+functions) are hooked: a string holding a token is expanded into a stack buffer first. Nothing else changes.
+
+The strings live in FONT.BIN's own glyph table (65536 u32 offsets), in the entries of code points the game never
+draws, so the font keeps its size. The loader (0x08896680) adds the font address to every nonzero entry, pool words
+included; the stub subtracts it again. See docs/re/tokens.md.
+"""
+import struct
+
+import keystone
+
+BASE = 0x08804000 - 0x54  # VA - file offset in the ELF
+CAVE = 0x088C0000  # JIS -> UTF-16 table (0x088A4E0C), indexes past 0x7426: no JIS X 0208 code reaches them
+CAVE_END = 0x088C4E00
+FIRST, LAST = 0xE000, 0xF8FF
+POOL = ((0xA060, 0xDFFF), (0x3400, 0x4DFF))  # vacant table entries that hold the strings (A000: condensed letters)
+LIMIT = 500  # UTF-16 units in the expansion buffer
+FONT = 0x68  # text object -> font data
+
+# entry point: (displaced words, continuation after them). In both measuring functions the displaced pair is a
+# branch-likely on a null string, replayed by hand.
+HOOKS = {
+    "blit": (0x08896C58, "addiu $sp, $sp, -0x50; sw $ra, 0x2c($sp); j 0x08896C60; nop"),
+    "line": (0x0889723C, "beqz $a1, null; nop; lw $t3, 0x68($a0); j 0x08897268; nop; null: j 0x08897244; nop"),
+    "text": (0x0889732C, "beqz $a1, null; nop; lw $v0, 0x68($a0); j 0x08897358; nop; null: j 0x08897334; nop"),
+}
+
+# a0 = text object, a1 = string. t9 is only a scratch register here: the game is linked without PIC.
+ENTRY = """
+    beqz $a1, orig
+    move $t0, $a1
+scan:
+    lhu $t1, 0($t0)
+    beqz $t1, orig
+    addiu $t0, $t0, 2
+    srl $t1, $t1, 8
+    addiu $t1, $t1, -0xe0
+    sltiu $t1, $t1, 0x19
+    beqz $t1, scan
+    nop
+    addiu $sp, $sp, -0x420
+    sw $ra, 0x41c($sp)
+    jal EXPAND
+    addiu $t0, $sp, 0x10
+    jal orig
+    addiu $a1, $sp, 0x10
+    lw $ra, 0x41c($sp)
+    jr $ra
+    addiu $sp, $sp, 0x420
+orig:
+"""
+
+# a0 text object, a1 source, t0 destination; keeps a0, a2, a3. t9 counts the units left.
+EXPAND = """
+expand:
+    lw $t7, 0x68($a0)
+    addiu $t9, $zero, {limit}
+next:
+    lhu $t1, 0($a1)
+    beqz $t1, done
+    addiu $a1, $a1, 2
+    srl $t2, $t1, 8
+    addiu $t2, $t2, -0xe0
+    sltiu $t2, $t2, 0x19
+    beqz $t2, put
+    sll $t2, $t1, 2
+    addu $t2, $t7, $t2
+    lw $t2, 0x44($t2)
+    beqz $t2, next
+    addiu $t2, $t2, 4
+word:
+    lw $t3, 0($t2)
+    beqz $t3, next
+    addiu $t2, $t2, 4
+    subu $t3, $t3, $t7
+    addiu $t4, $zero, 2
+half:
+    andi $t5, $t3, 0xffff
+    beqz $t5, next
+    srl $t3, $t3, 16
+    beqz $t9, done
+    addiu $t9, $t9, -1
+    sh $t5, 0($t0)
+    addiu $t4, $t4, -1
+    bnez $t4, half
+    addiu $t0, $t0, 2
+    b word
+    nop
+put:
+    beqz $t9, done
+    addiu $t9, $t9, -1
+    sh $t1, 0($t0)
+    b next
+    addiu $t0, $t0, 2
+done:
+    jr $ra
+    sh $zero, 0($t0)
+"""
+
+
+# The typewriter breaks a line when the pen (state+8) has reached the limit (state+0x38, 16 px short of the pane), before
+# it draws the next glyph: safe for glyphs up to 16 px. For a token, compare the pen after the word instead (its
+# width is the pool entry's first word; the trailing space may hang over the edge).
+WRAP = (0x0881B0CC, """
+    lui $t0, 0x892
+    lw $t1, 0x5218($t0)
+    lhu $t1, -2($t1)
+    lh $v0, 8($a1)
+    srl $t2, $t1, 8
+    addiu $t2, $t2, -0xe0
+    sltiu $t2, $t2, 0x19
+    beqz $t2, compare
+    nop
+    lw $t0, 0x5a84($t0)
+    lw $t0, 0x68($t0)
+    sll $t1, $t1, 2
+    addu $t1, $t0, $t1
+    lw $t1, 0x44($t1)
+    beqz $t1, compare
+    nop
+    lw $t1, 0($t1)
+    subu $t1, $t1, $t0
+    addiu $t1, $t1, -SLACK
+    blez $t1, compare
+    nop
+    addu $v0, $v0, $t1
+compare:
+    j 0x0881B0D4
+    slt $at, $v0, $v1
+""")
+SLACK = 14  # 16 + 8 (the space's advance), less 10 px so that ink stays off the pane's border
+
+
+def assemble(source, address):
+    ks = keystone.Ks(keystone.KS_ARCH_MIPS, keystone.KS_MODE_MIPS32 | keystone.KS_MODE_LITTLE_ENDIAN)
+    code, _ = ks.asm(".set noreorder\n.set noat\n" + source, address)
+    return bytes(code)
+
+
+def patch_elf(elf):
+    """The decrypted EBOOT with the hooks and their code cave."""
+    out = bytearray(elf)
+    code = assemble(EXPAND.format(limit=LIMIT), CAVE)
+    hooks = [(entry, ENTRY.replace("EXPAND", hex(CAVE)) + original.replace(";", "\n"))
+             for entry, original in HOOKS.values()]
+    hooks.append((WRAP[0], WRAP[1].replace("SLACK", str(SLACK))))
+    for entry, source in hooks:
+        start = CAVE + len(code)
+        code += assemble(source, start)
+        out[entry - BASE:entry - BASE + 8] = struct.pack("<II", 0x08000000 | start >> 2 & 0x3FFFFFF, 0)
+    at = CAVE - BASE
+    if any(elf[at:at + len(code)]) or CAVE + len(code) > CAVE_END:
+        raise ValueError("code cave is not free")
+    out[at:at + len(code)] = code
+    return bytes(out)
+
+
+class Pool:
+    """Distinct strings, each one token. A pool entry is its width in pixels (u32), then UTF-16 and a terminator."""
+
+    def __init__(self, width):
+        self.strings, self.width = {}, width
+
+    def token(self, text):
+        if not text or any(not 0x0A <= ord(c) < 0xE000 for c in text) or len(text) > LIMIT:
+            raise ValueError(f"cannot pool {text!r}")
+        n = self.strings.setdefault(text, len(self.strings))
+        if FIRST + n > LAST:
+            raise ValueError("out of tokens")
+        return chr(FIRST + n)
+
+    def write(self, font):
+        """FONT.BIN with the pool and token entries in its glyph table."""
+        out = bytearray(font)
+        table = struct.unpack_from("<65536I", font, 0x44)
+        spans = [[0x44 + 4 * a, 0x44 + 4 * (b + 1)] for a, b in POOL]
+        for a, b in (*POOL, (FIRST, LAST)):
+            if any(table[a:b + 1]):
+                raise ValueError(f"glyphs in the pool range {a:04X}-{b:04X}")
+        for text, n in self.strings.items():
+            raw = struct.pack("<I", self.width(text)) + text.encode("utf-16le") + b"\0\0"
+            raw += bytes(-len(raw) % 4)
+            span = next((s for s in spans if s[0] + len(raw) <= s[1]), None)
+            if span is None:
+                raise ValueError("string pool is full")
+            out[span[0]:span[0] + len(raw)] = raw
+            struct.pack_into("<I", out, 0x44 + 4 * (FIRST + n), span[0])
+            span[0] += len(raw)
+        self.left = sum(b - a for a, b in spans)
+        return bytes(out)

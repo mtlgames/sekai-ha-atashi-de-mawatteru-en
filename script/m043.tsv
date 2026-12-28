@@ -1,32 +1,32 @@
 id	offset	bytes	speaker	jp	en	box
-m043_000	0000C4	6		見る		zcom
-m043_001	0000CA	6		説明		zcom
-m043_002	0000D0	8		動かす		zcom
-m043_003	0000D8	10		イベント		zcom
-m043_018	00011A	6		武器		zcom
-m043_019	000120	10		帽子・兜		zcom
-m043_020	00012A	8		服・鎧		zcom
-m043_021	000132	4		盾		zcom
-m043_022	000136	6		指輪		zcom
-m043_023	00013C	4		靴		zcom
-m043_024	000140	10		アイテム		zcom
-m043_025	00014A	6		選択		zcom
-m043_026	000150	6		決定		zcom
-m043_027	000156	6		終了		zcom
+m043_000	0000C4	6		見る	Look	zcom
+m043_001	0000CA	6		説明	Description	zcom
+m043_002	0000D0	8		動かす	Move	zcom
+m043_003	0000D8	10		イベント	Event	zcom
+m043_018	00011A	6		武器	Weapons	zcom
+m043_019	000120	10		帽子・兜	Hats/Helmets	zcom
+m043_020	00012A	8		服・鎧	Clothes/Armor	zcom
+m043_021	000132	4		盾	Shields	zcom
+m043_022	000136	6		指輪	Rings	zcom
+m043_023	00013C	4		靴	Shoes	zcom
+m043_024	000140	10		アイテム	Items	zcom
+m043_025	00014A	6		選択	Select	zcom
+m043_026	000150	6		決定	Confirm	zcom
+m043_027	000156	6		終了	Exit	zcom
 m043_028	00015C	8		？？？		zcom
 m043_029	000164	4		／		zcom
-m043_030	000168	10		売り値：		zcom
+m043_030	000168	10		売り値：	Sells for:	zcom
 m043_031	000172	4		Ｇ		zcom
-m043_032	000176	8		攻撃力		zcom
-m043_033	00017E	6		属性		zcom
-m043_034	000184	6		なし		zcom
-m043_035	00018A	4		炎		zcom
-m043_036	00018E	4		氷		zcom
-m043_037	000192	4		光		zcom
-m043_038	000196	4		闇		zcom
-m043_039	00019A	14		ふらつかせる		zcom
-m043_040	0001A8	12		必殺の一撃		zcom
-m043_041	0001B4	8		防御力		zcom
-m043_042	0001BC	12		耐ふらつき		zcom
-m043_043	0001C8	10		魔法　：		zcom
-m043_044	0001D2	10		ＭＰ回復		zcom
+m043_032	000176	8		攻撃力	Attack	zcom
+m043_033	00017E	6		属性	Element	zcom
+m043_034	000184	6		なし	None	zcom
+m043_035	00018A	4		炎	Fire	zcom
+m043_036	00018E	4		氷	Ice	zcom
+m043_037	000192	4		光	Holy	zcom
+m043_038	000196	4		闇	Dark	zcom
+m043_039	00019A	14		ふらつかせる	Stagger	zcom
+m043_040	0001A8	12		必殺の一撃	Critical Hit	zcom
+m043_041	0001B4	8		防御力	Defense	zcom
+m043_042	0001BC	12		耐ふらつき	Anti-Stagger	zcom
+m043_043	0001C8	10		魔法　：	Magic:	zcom
+m043_044	0001D2	10		ＭＰ回復	MP Recovery	zcom

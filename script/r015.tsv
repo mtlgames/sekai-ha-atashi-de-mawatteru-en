@@ -1,60 +1,60 @@
 id	offset	bytes	speaker	jp	en	box
-r015_000_000	00000C	20		一人回復		r015_name
-r015_000_020	000020	84		一人のＨＰを回復		r015_description
-r015_001_000	000078	20		全員回復		r015_name
-r015_001_020	00008C	84		味方全員のＨＰを回復		r015_description
-r015_002_000	0000E4	20		治療		r015_name
-r015_002_020	0000F8	84		味方全員の状態異常を回復		r015_description
-r015_003_000	000150	20		聖なる光		r015_name
-r015_003_020	000164	84		敵１匹に光のダメージ		r015_description
-r015_004_000	0001BC	20		天使の光		r015_name
-r015_004_020	0001D0	84		敵全員に光のダメージ		r015_description
-r015_005_000	000228	20		光のバリア		r015_name
-r015_005_020	00023C	84		敵の光攻撃ダメージを軽減する		r015_description
-r015_006_000	000294	20		光の剣		r015_name
-r015_006_020	0002A8	84		味方全員の武器に光属性を与える		r015_description
-r015_007_000	000300	20		炎のつぶて		r015_name
-r015_007_020	000314	84		敵１匹に炎のダメージ		r015_description
-r015_008_000	00036C	20		炎のカーテン		r015_name
-r015_008_020	000380	84		敵前衛２匹に炎のダメージ		r015_description
-r015_009_000	0003D8	20		炎のヤリ		r015_name
-r015_009_020	0003EC	84		左列２匹か右列２匹に炎のダメージ		r015_description
-r015_010_000	000444	20		炎の嵐		r015_name
-r015_010_020	000458	84		敵全員に炎のダメージ		r015_description
-r015_011_000	0004B0	20		炎のバリア		r015_name
-r015_011_020	0004C4	84		敵の炎攻撃ダメージを軽減する		r015_description
-r015_012_000	00051C	20		熱血		r015_name
-r015_012_020	000530	84		味方一人の攻撃力を高める		r015_description
-r015_013_000	000588	20		炎の剣		r015_name
-r015_013_020	00059C	84		味方全員の武器に炎属性を与える		r015_description
-r015_014_000	0005F4	20		氷のつぶて		r015_name
-r015_014_020	000608	84		敵１匹に氷のダメージ		r015_description
-r015_015_000	000660	20		氷のカーテン		r015_name
-r015_015_020	000674	84		敵前衛２匹に氷のダメージ		r015_description
-r015_016_000	0006CC	20		氷のヤリ		r015_name
-r015_016_020	0006E0	84		左列２匹か右列２匹に氷のダメージ		r015_description
-r015_017_000	000738	20		吹雪		r015_name
-r015_017_020	00074C	84		敵全員に氷のダメージ		r015_description
-r015_018_000	0007A4	20		氷のバリア		r015_name
-r015_018_020	0007B8	84		敵の氷攻撃ダメージを軽減する		r015_description
-r015_019_000	000810	20		氷結		r015_name
-r015_019_020	000824	84		敵全員を凍えさせる		r015_description
-r015_020_000	00087C	20		氷の剣		r015_name
-r015_020_020	000890	84		味方全員の武器に氷属性を与える		r015_description
-r015_021_000	0008E8	20		魔法の矢		r015_name
-r015_021_020	0008FC	84		敵１匹に無属性のダメージ		r015_description
-r015_022_000	000954	20		睡眠		r015_name
-r015_022_020	000968	84		敵全員を眠らせる		r015_description
-r015_023_000	0009C0	20		クリア		r015_name
-r015_023_020	0009D4	84		敵にかかっている魔法を消す		r015_description
-r015_024_000	000A2C	20		魔法反射		r015_name
-r015_024_020	000A40	84		味方一人に魔法を跳ね返すバリアを張る		r015_description
-r015_025_000	000A98	20		封印		r015_name
-r015_025_020	000AAC	84		敵一匹の特殊攻撃を封じる		r015_description
-r015_026_000	000B04	20		瀕死		r015_name
-r015_026_020	000B18	84		敵一匹のＨＰを１にする		r015_description
-r015_027_000	000B70	20		体力吸収		r015_name
-r015_027_020	000B84	84		敵全員のＨＰを吸出し、味方のＨＰに加える		r015_description
-r015_028_000	000BDC	20		ワープ		r015_name
-r015_029_000	000C48	20		リターン		r015_name
-r015_029_020	000C5C	84		最後に泊まった宿屋のある町に戻る		r015_description
+r015_000_000	00000C	20		一人回復	Heal	r015_name
+r015_000_020	000020	84		一人のＨＰを回復	Restores one ally's HP	r015_description
+r015_001_000	000078	20		全員回復	Heal All	r015_name
+r015_001_020	00008C	84		味方全員のＨＰを回復	Restores all allies' HP	r015_description
+r015_002_000	0000E4	20		治療	Cure	r015_name
+r015_002_020	0000F8	84		味方全員の状態異常を回復	Cures all allies' status ailments	r015_description
+r015_003_000	000150	20		聖なる光	Holy Light	r015_name
+r015_003_020	000164	84		敵１匹に光のダメージ	Holy damage to one enemy	r015_description
+r015_004_000	0001BC	20		天使の光	Angel Light	r015_name
+r015_004_020	0001D0	84		敵全員に光のダメージ	Holy damage to all enemies	r015_description
+r015_005_000	000228	20		光のバリア	Holy Barrier	r015_name
+r015_005_020	00023C	84		敵の光攻撃ダメージを軽減する	Reduces damage from enemy holy attacks	r015_description
+r015_006_000	000294	20		光の剣	Holy Sword	r015_name
+r015_006_020	0002A8	84		味方全員の武器に光属性を与える	Adds the holy element to all allies' weapons	r015_description
+r015_007_000	000300	20		炎のつぶて	Fireball	r015_name
+r015_007_020	000314	84		敵１匹に炎のダメージ	Fire damage to one enemy	r015_description
+r015_008_000	00036C	20		炎のカーテン	Fire Curtain	r015_name
+r015_008_020	000380	84		敵前衛２匹に炎のダメージ	Fire damage to 2 front-row enemies	r015_description
+r015_009_000	0003D8	20		炎のヤリ	Fire Spear	r015_name
+r015_009_020	0003EC	84		左列２匹か右列２匹に炎のダメージ	Fire damage to 2 enemies on the left or right	r015_description
+r015_010_000	000444	20		炎の嵐	Firestorm	r015_name
+r015_010_020	000458	84		敵全員に炎のダメージ	Fire damage to all enemies	r015_description
+r015_011_000	0004B0	20		炎のバリア	Fire Barrier	r015_name
+r015_011_020	0004C4	84		敵の炎攻撃ダメージを軽減する	Reduces damage from enemy fire attacks	r015_description
+r015_012_000	00051C	20		熱血	Hot Blood	r015_name
+r015_012_020	000530	84		味方一人の攻撃力を高める	Raises one ally's attack	r015_description
+r015_013_000	000588	20		炎の剣	Fire Blade	r015_name
+r015_013_020	00059C	84		味方全員の武器に炎属性を与える	Adds the fire element to all allies' weapons	r015_description
+r015_014_000	0005F4	20		氷のつぶて	Iceball	r015_name
+r015_014_020	000608	84		敵１匹に氷のダメージ	Ice damage to one enemy	r015_description
+r015_015_000	000660	20		氷のカーテン	Ice Curtain	r015_name
+r015_015_020	000674	84		敵前衛２匹に氷のダメージ	Ice damage to 2 front-row enemies	r015_description
+r015_016_000	0006CC	20		氷のヤリ	Ice Spear	r015_name
+r015_016_020	0006E0	84		左列２匹か右列２匹に氷のダメージ	Ice damage to 2 enemies on the left or right	r015_description
+r015_017_000	000738	20		吹雪	Blizzard	r015_name
+r015_017_020	00074C	84		敵全員に氷のダメージ	Ice damage to all enemies	r015_description
+r015_018_000	0007A4	20		氷のバリア	Ice Barrier	r015_name
+r015_018_020	0007B8	84		敵の氷攻撃ダメージを軽減する	Reduces damage from enemy ice attacks	r015_description
+r015_019_000	000810	20		氷結	Freeze	r015_name
+r015_019_020	000824	84		敵全員を凍えさせる	Freezes all enemies	r015_description
+r015_020_000	00087C	20		氷の剣	Ice Blade	r015_name
+r015_020_020	000890	84		味方全員の武器に氷属性を与える	Adds the ice element to all allies' weapons	r015_description
+r015_021_000	0008E8	20		魔法の矢	Magic Arrow	r015_name
+r015_021_020	0008FC	84		敵１匹に無属性のダメージ	Non-elemental damage to one enemy	r015_description
+r015_022_000	000954	20		睡眠	Sleep	r015_name
+r015_022_020	000968	84		敵全員を眠らせる	Puts all enemies to sleep	r015_description
+r015_023_000	0009C0	20		クリア	Clear	r015_name
+r015_023_020	0009D4	84		敵にかかっている魔法を消す	Dispels the magic on enemies	r015_description
+r015_024_000	000A2C	20		魔法反射	Reflect	r015_name
+r015_024_020	000A40	84		味方一人に魔法を跳ね返すバリアを張る	Gives one ally a barrier that reflects magic	r015_description
+r015_025_000	000A98	20		封印	Seal	r015_name
+r015_025_020	000AAC	84		敵一匹の特殊攻撃を封じる	Seals one enemy's special attacks	r015_description
+r015_026_000	000B04	20		瀕死	Weaken	r015_name
+r015_026_020	000B18	84		敵一匹のＨＰを１にする	Cuts one enemy's HP to 1	r015_description
+r015_027_000	000B70	20		体力吸収	Drain	r015_name
+r015_027_020	000B84	84		敵全員のＨＰを吸出し、味方のＨＰに加える	Drains all enemies' HP to heal your allies	r015_description
+r015_028_000	000BDC	20		ワープ	Warp	r015_name
+r015_029_000	000C48	20		リターン	Return	r015_name
+r015_029_020	000C5C	84		最後に泊まった宿屋のある町に戻る	Returns you to the last town where you stayed at an inn	r015_description

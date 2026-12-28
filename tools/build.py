@@ -50,7 +50,8 @@ def main():
         import marker
         marker.build_markers(args.out)
     else:
-        build_image(args.out, lambda path, data: data)
+        import english
+        english.build_english(args.out)
 
 
 if __name__ == "__main__":

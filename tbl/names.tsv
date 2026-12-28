@@ -1,0 +1,837 @@
+name	english
+未定	Undecided
+なし	None
+ダミー	Dummy
+体	{blank}
+個	{blank}
+匹	{blank}
+房	{blank}
+本	{blank}
+全員治す	Cure All
+トサカコウモリ	Roosterbat
+ニセイノシシ	Fake Boar
+チカラウシ	Mighty Bull
+ニケネコ	Tuxedo Cat
+サキュバス	Succubus
+ヒブタ	Firepig
+バッファローブル	Buffalobull
+バクダンイモ	Bomb Potato
+ミサイルダイコン	Missile Radish
+ノロイピーマン	Cursed Pepper
+ワーネコ	Warcat
+ブラックワーネコ	Black Warcat
+ワーネコクイーン	Warcat Queen
+ワーワン	Wardog
+パワーワン	Power Wardog
+テイオウワーワン	Wardog Emperor
+皇帝ワーペン	Warpenguin Kaiser
+カワウソードマン	Otter Swordsman
+カワウソーサラー	Otter Wizard
+カモノハシーフ	Platypus Thief
+ネコマタ	Forked Cat
+ぎりぎりネコマタ	Mage Cat
+いただきネコマタ	Ninja Cat
+ゴブリンキッド	Young Goblin
+ゴブリキッド	Young Goblin
+ゴブリン	Goblin
+ウイザードリル	Wizardrill
+ニンゲンザウルス	Humanosaurus
+ワルキリー	Valkyrie
+ダークエルフ	Dark Elf
+ホノオジゴク	Inferno
+フブキジゴク	Frozen Hell
+スライム	Slime
+火ライム	Firelime
+水ライム	Waterlime
+ドクライム	Venomlime
+ワライオバケ	Grinning Spook
+アツイオバケ	Hot Spook
+サムイオバケ	Cold Spook
+ホネファイター	Bone Fighter
+アクマノヨロイ	Demon Armor
+ファイアードリル	Firedrill
+ブリザードリル	Blizardrill
+くノ一	Kunoichi
+アナゲリラ	Holey Guerrilla
+キラーペリカン	Killer Pelican
+キノコトカゲ	Shroom Lizard
+イモムシ	Tuberpillar
+キラーチェリー	Killer Cherry
+オオカミ女	Werewolf Girl
+ドンキーメイジ	Donkey Mage
+ランバーダック	Lumberduck
+サムライウルフ	Samurai Wolf
+ショーグンウルフ	Shogun Wolf
+ユキオンナ	Snow Lady
+コアクマ	Devil Girl
+ホネウイザード	Bone Wizard
+黒のウオリアー	Black Warrior
+紅のウオリアー	Crimson Warrior
+紺青のウオリアー	Azure Warrior
+カメンのマジョ	Masked Witch
+灼熱のマジョ	Fiery Witch
+極寒のマジョ	Frigid Witch
+ケンタウレス	Centauress
+ジゴクイヌ	Hellhound
+マンモストロル	Mammoth Troll
+森のドラゴン	Forest Dragon
+炎のドラゴン	Fire Dragon
+氷のドラゴン	Ice Dragon
+ワーヴァイパー	Warviper
+サキュバスクイン	Succubus Queen
+オンナケンシ	Swordswoman
+フーガの女狐	Fugue Vixen
+炎のエルフ	Fire Elf
+氷のエルフ	Ice Elf
+クイーンエルフ	Queen Elf
+イーグルウイッチ	Eagle Witch
+タイガーレディ	Tiger Lady
+プリンセスカオス	Princess Chaos
+海賊キッド	Young Pirate
+海賊ゴブリン	Goblin Pirate
+コスライム	Mini Slime
+コ火ライム	Mini Firelime
+コ水ライム	Mini Waterlime
+コドクライム	Mini Venomlime
+クサムシ	Grassbug
+ドクムシ	Venombug
+ヒムシ	Firebug
+ミズムシ	Waterbug
+はぐれワーワン	Stray Wardog
+はぐれオバケ	Stray Spook
+はぐれゴブリン	Stray Goblin
+はぐれスライム	Stray Slime
+孤独のウオリアー	Lonely Warrior
+孤独のマジョ	Lonely Witch
+炎のウオリアー	Fire Warrior
+炎のマジョ	Fire Witch
+氷のウオリアー	Ice Warrior
+氷のマジョ	Ice Witch
+キラワレピーマン	Hated Pepper
+シイタケトカゲ	Shiitake Lizard
+炎のパワーワン	Fiery Wardog
+炎のスライム	Fiery Slime
+ザウルスレックス	Saurus Rex
+ドンキーウイズ	Donkey Wiz
+一人回復	Heal
+全員回復	Heal All
+治療	Cure
+聖なる光	Holy Light
+天使の光	Angel Light
+光のバリア	Holy Barrier
+光の剣	Holy Sword
+炎のつぶて	Fireball
+炎のカーテン	Fire Curtain
+炎のヤリ	Fire Spear
+炎の嵐	Firestorm
+炎のバリア	Fire Barrier
+熱血	Hot Blood
+炎の剣	Fire Blade
+氷のつぶて	Iceball
+氷のカーテン	Ice Curtain
+氷のヤリ	Ice Spear
+吹雪	Blizzard
+氷吹雪	Blizzard
+氷のバリア	Ice Barrier
+氷結	Freeze
+氷の剣	Ice Blade
+魔法の矢	Magic Arrow
+睡眠	Sleep
+クリア	Clear
+魔法反射	Reflect
+封印	Seal
+瀕死	Weaken
+体力吸収	Drain
+魔力回復	MP Recovery
+ワープ	Warp
+リターン	Return
+特殊攻撃	Special Attack
+（特殊攻撃＝なし）	(No Special Attack)
+鋭いくちばし	Sharp Beak
+突撃	Charge
+後ろ蹴り	Back Kick
+顔面ひっかき	Face Scratch
+癒し	Soothe
+大暴れ	Rampage
+炎爆弾	Fire Bomb
+ボディプレス	Body Press
+連続射撃	Rapid Fire
+往復ビンタ	Double Slap
+即死ビンタ	Slap of Death
+飛びかかり	Pounce
+毒の飛びかかり	Poisonous Pounce
+女王の一撃	Queen's Strike
+力の一撃	Power Strike
+帝王の一撃	Emperor's Strike
+竜巻切り	Tornado Slash
+脳天直撃	Skull Crusher
+強烈な一撃	Vicious Blow
+連打	Barrage
+回転斬り	Spin Slash
+なぎ払い	Mowing Sweep
+狙い撃ち	Snipe
+炎のステップ	Fire Step
+氷のステップ	Ice Step
+のしかかり	Body Slam
+炎ののしかかり	Fiery Body Slam
+氷ののしかかり	Icy Body Slam
+毒ののしかかり	Venomous Body Slam
+ドレインチョップ	Drain Chop
+フレイムチョップ	Flame Chop
+コールドチョップ	Cold Chop
+エンジェルチョップ	Angel Chop
+二段切り	Double Slash
+暗殺剣	Assassin's Blade
+惨殺剣	Butcher's Blade
+ひっかき	Scratch
+金切り声	Shriek
+毒の息	Poison Breath
+キラーウイップ	Killer Whip
+狼の一撃	Feral Strike
+猛虎の一撃	Tiger Strike
+必殺剣	Deathblow
+炎の必殺剣	Fiery Deathblow
+氷の必殺剣	Icy Deathblow
+乱れ斬り	Wild Slashes
+ドレインキッス	Drain Kiss
+隠しナイフ	Hidden Knife
+針	Stinger
+毒針	Poison Stinger
+炎の針	Fire Stinger
+やわらか頭突き	Squishy Headbutt
+炎のやわらか頭突き	Fiery Squishy Headbutt
+水のやわらか頭突き	Watery Squishy Headbutt
+毒のやわらか頭突き	Venomous Squishy Headbutt
+誘惑のキス	Tempting Kiss
+カギ裂き	Hook Rip
+光の矢	Holy Arrow
+毒の矢	Poison Arrow
+水鉄砲	Squirt Gun
+氷結の大地	Frozen Earth
+急所直撃	Vital Hit
+連続槍	Spear Flurry
+ドラゴンクロー	Dragon Claw
+冷たい翼	Cold Wings
+死のスライス	Slice of Death
+水神剣	Water God's Sword
+混沌	Chaos
+混沌の制裁	Chaos Punishment
+混沌の光	Chaos Light
+飛空殺	Skyfall Kill
+爆炎殺	Blazing Kill
+撃氷殺	Icebreaker Kill
+死の光剣	Lightsword of Death
+岩石落し	Rock Drop
+ポイズンブレス	Poison Breath
+ファイアーブレス	Fire Breath
+ブリザードブレス	Blizzard Breath
+地獄の息吹	Breath of Hell
+炎の斧	Fire Axe
+トライファング	Triple Fang
+連続攻撃	Multi-Hit
+毒の連続攻撃	Poison Multi-Hit
+貫通	Pierce
+毒	Poison
+なぎ倒し	Mow Down
+説明なし	No Description
+回復薬	Potion
+万能薬	Panacea
+魔法の薬	Magic Potion
+光の魔弾	Holy Missile
+光爆弾	Holy Bomb
+光除けの魔札	Holy Ward Card
+光器の粉	Holy Arms Powder
+炎の魔弾	Fire Missile
+炎の貫通弾	Fire Piercer
+溶岩爆弾	Lava Bomb
+炎除けの魔札	Fire Ward Card
+熱血の丸薬	Hot Blood Pill
+炎器の油	Fire Arms Oil
+氷の魔弾	Ice Missile
+氷爆弾	Ice Bomb
+氷の貫通弾	Ice Piercer
+吹雪爆弾	Blizzard Bomb
+氷除けの魔札	Ice Ward Card
+氷結爆弾	Freeze Bomb
+氷器の水	Ice Arms Water
+マジックミサイル	Magic Missile
+夢爆弾	Dream Bomb
+浄化の札	Purity Card
+魔鏡	Magic Mirror
+封印の札	Seal Card
+ぎりぎり爆弾	Brink Bomb
+いただき爆弾	Yoink Bomb
+戦闘アイテム予約	Reserved Battle Item
+やどやへもどる	Return to Inn
+鉄のカギ	Iron Key
+銀のカギ	Silver Key
+金のカギ	Gold Key
+クサムシの羽	Grassbug Wing
+ニセイノシシの毛皮	Fake Boar Pelt
+ドクムシの羽	Venombug Wing
+ヒムシの羽	Firebug Wing
+イモムシの皮	Tuberpillar Peel
+ヒブタの毛皮	Firepig Pelt
+ニケネコの毛皮	Tuxedo Cat Pelt
+ミズムシの羽	Waterbug Wing
+トカゲダケ	Lizard Shroom
+トカゲのもも肉	Lizard Thigh
+チカラウシの毛皮	Mighty Bull Pelt
+緑竜のウロコ	Green Dragon Scale
+赤竜のウロコ	Red Dragon Scale
+青竜のウロコ	Blue Dragon Scale
+地獄犬の毛皮	Hellhound Pelt
+トサカコウモリの足	Roosterbat Leg
+ネコ耳帽子	Cat-Ear Hat
+イモムシの肉	Tuberpillar Meat
+盗まれたイヤリング	Stolen Earring
+ペリカンのトサカ	Pelican Crest
+魔法のソロバン	Magic Abacus
+黒のコサージュ	Black Corsage
+毒の砥石	Poison Whetstone
+ゴブリキッドの腕輪	Young Goblin Bangle
+暗闇の水晶	Crystal of Darkness
+身勝手の輝石	Selfish Gemstone
+氷の鏡	Mirror of Ice
+将軍の軍配	Shogun's War Fan
+青い勾玉	Blue Magatama
+赤い勾玉	Red Magatama
+黒い勾玉	Black Magatama
+白い勾玉	White Magatama
+天使の紋章	Angel Crest
+鏡の紋章	Mirror Crest
+地獄の紋章	Evil Crest
+天使の紋章’	Angel Crest’
+鏡の紋章’	Mirror Crest’
+地獄の紋章’	Evil Crest’
+君主の剣帯	Lord's Sword Belt
+ブロンズコイン	Bronze Coin
+シルバーコイン	Silver Coin
+ゴールドコイン	Gold Coin
+十万ギルバート券	100,000 Gilbert Note
+未設定	Not Set
+コウモリのもも肉	Bat Drumstick
+スライムの干物	Dried Slime
+ニセイノシシの肉	Fake Boar Meat
+バクダンジャガイモ	Explosive Spud
+サツマイモ	Sweet Potato
+ヒブタバラ肉	Firepig Belly
+ペリカンの手羽先	Pelican Wing Tips
+火ライムの干物	Dried Firelime
+水ライムの干物	Dried Waterlime
+ダイコン	Radish
+水牛のヒレ肉	Buffalo Fillet
+モグラのもも肉	Mole Thigh
+ドクライムの干物	Dried Venomlime
+牛肉	Beef
+ジャンボチェリー	Jumbo Cherry
+ジゴクイヌの肝	Hellhound Liver
+精進の薬草	Training Herb
+スモールヘルム	Small Helm
+ブロンズヘルム	Bronze Helm
+火戦士のヘルム	Fire Warrior Helm
+兜	Warlord's Helm
+氷戦士のヘルム	Ice Warrior Helm
+アイアンヘルム	Iron Helm
+マンモスヘルム	Mammoth Helm
+メイデンヘルム	Maiden Helm
+シニスターヘルム	Sinister Helm
+ブラックヘルム	Black Helm
+炎のヘルム	Flame Helm
+氷のヘルム	Ice Helm
+麦わら帽子	Straw Hat
+コーン	Pointy Hat
+鈴の帽子	Bell Hat
+花の帽子	Flower Hat
+狩人の帽子	Hunter's Hat
+ファイアーコーン	Pointy Fire Hat
+パイレーツキャップ	Pirate Cap
+パイレーツハット	Pirate Hat
+アツイ帽子	Hot Hat
+貝殻帽子	Seashell Hat
+ゴブリキャップＳ	Goblin Cap S
+ゴブリキャップＬ	Goblin Cap L
+ブリザードコーン	Pointy Blizzard Hat
+侍の烏帽子	Samurai Eboshi
+水獣のフード	Water Beast Hood
+北国の帽子	Northern Hat
+クロネコの帽子	Black Cat Hat
+サムイ帽子	Cold Hat
+雪女の帽子	Snow Lady's Hat
+忍の頭巾	Shinobi Hood
+女王猫の帽子	Queen Cat Hat
+世捨て人の帽子	Hermit's Hat
+呪いのコーン	Pointy Cursed Hat
+ゴーストフード	Ghost Hood
+死後のフード	Afterlife Hood
+ランバーキャップ	Lumber Cap
+光のフード	Holy Hood
+勇虎の戦帽	Brave Tiger Hat
+リボン	Ribbon
+ガラスのティアラ	Glass Tiara
+魔少女のリボン	Witch Girl Ribbon
+盗賊のバンダナ	Thief's Bandana
+銀のティアラ	Silver Tiara
+光のバンダナ	Holy Bandana
+炎のバンダナ	Flame Bandana
+氷のバンダナ	Ice Bandana
+力のティアラ	Power Tiara
+死のティアラ	Tiara of Death
+聖女のリボン	Saint's Ribbon
+力のリボン	Power Ribbon
+黄金のティアラ	Golden Tiara
+プリンセスティアラ	Princess Tiara
+キルトのスカート	Quilted Skirt
+デニムのスカート	Denim Skirt
+レザースカート	Leather Skirt
+ネコのドレス	Cat Dress
+エプロンドレス	Apron Dress
+悪女のレオタード	Bad Girl Leotard
+防火服	Fireproof Suit
+ヨットパーカー	Yacht Parka
+海賊ベスト	Pirate Vest
+ネコのドレス＋	Cat Dress +
+闇のドレス	Dark Dress
+光のドレス	Holy Dress
+雪のワンピース	Snow Dress
+剣士の着物	Swordsman Kimono
+ネコのドレス＋＋	Cat Dress ++
+力のジャケット	Power Jacket
+バラのタキシード	Rose Tuxedo
+タイガーワンピース	Tiger Dress
+キャミソール	Camisole
+セーラー服	Sailor Suit
+光のメイド服	Holy Maid Outfit
+危ないレオタード	Risky Leotard
+ダッフルコート	Duffle Coat
+サマーセーター	Summer Sweater
+闇のメイド服	Dark Maid Outfit
+超ミニスカート	Super Miniskirt
+ローブ	Robe
+スモールプレート	Small Plate
+蛇の肩当て	Snake Pauldrons
+レザーアーマー	Leather Armor
+炎のローブ	Flame Robe
+火霊のローブ	Fire Spirit Robe
+シェルアーマー	Shell Armor
+チェインメイル	Chain Mail
+氷のローブ	Ice Robe
+侍の鎧	Samurai Armor
+将軍の鎧	Shogun Armor
+水魔道士のローブ	Water Mage Robe
+プレートメイル	Plate Mail
+氷霊のローブ	Ice Spirit Robe
+嫌われ者のローブ	Outcast's Robe
+笑霊のローブ	Grinning Robe
+シニスターメイル	Sinister Mail
+死霊のローブ	Undead Robe
+メイジローブ	Mage Robe
+ザウルスアーマー	Saurus Armor
+ロイヤルアーマー	Royal Armor
+ブラックプレート	Black Plate
+ファイアープレート	Fire Plate
+コールドプレート	Cold Plate
+魔女のローブ	Witch's Robe
+炎魔女のローブ	Fire Witch Robe
+氷魔女のローブ	Ice Witch Robe
+光のローブ	Holy Robe
+毛皮のホルター	Fur Halter
+レザーホルター	Leather Halter
+魔性のホルター	Bewitching Halter
+エルブンホルター	Elven Halter
+ファイアーホルター	Fire Halter
+コールドホルター	Cold Halter
+シルバーホルター	Silver Halter
+クロネコのホルター	Black Cat Halter
+くノ一装束	Kunoichi Garb
+巫女装束	Shrine Maiden Garb
+女王猫のホルター	Queen Cat Halter
+力のホルター	Power Halter
+メイデンホルター	Maiden Halter
+プリンセスホルター	Princess Halter
+バックラー	Buckler
+スモールシールド	Small Shield
+ウッドシールド	Wooden Shield
+ラウンドシールド	Round Shield
+ブロンズシールド	Bronze Shield
+アイアンシールド	Iron Shield
+泉の盾	Spring Shield
+火の粉の盾	Ember Shield
+カイトシールド	Kite Shield
+エルブンシールド	Elven Shield
+水の盾	Water Shield
+火トカゲの盾	Salamander Shield
+氷のバックラー	Ice Buckler
+シルバーシールド	Silver Shield
+霜柱の盾	Frost Shield
+光の盾	Holy Shield
+力の盾	Power Shield
+必殺の盾	Killer Shield
+プラチナシールド	Platinum Shield
+パワーカイト	Power Kite
+デタラメな盾	Nonsense Shield
+聖者の盾	Saint's Shield
+ロイヤルシールド	Royal Shield
+黒鉄の盾	Black Iron Shield
+炎の盾	Flame Shield
+氷の盾	Ice Shield
+ドラゴンシールド	Dragon Shield
+ガードオブロード	Guard of Lords
+飾りの指輪	Decorative Ring
+ガラスの指輪	Glass Ring
+銅の指輪	Copper Ring
+守りの指輪	Guard Ring
+ルビーの指輪	Ruby Ring
+蛇の指輪	Snake Ring
+ヒスイの指輪	Jade Ring
+打撃の指輪	Impact Ring
+サファイアの指輪	Sapphire Ring
+耐炎の指輪	Anti-Fire Ring
+銀の指輪	Silver Ring
+炎地獄の指輪	Inferno Ring
+妖精の指輪	Fairy Ring
+火の精の指輪	Fire Sprite Ring
+水の精の指輪	Water Sprite Ring
+エメラルドの指輪	Emerald Ring
+金の指輪	Gold Ring
+光の指輪	Holy Ring
+吹雪地獄の指輪	Frozen Hell Ring
+耐寒の指輪	Anti-Ice Ring
+黒猫の指輪	Black Cat Ring
+雪の指輪	Snow Ring
+切り裂きの指輪	Slasher Ring
+必殺の指輪	Killer Ring
+大打撃の指輪	Big Impact Ring
+女王猫の指輪	Queen Cat Ring
+黒檀の指輪	Ebony Ring
+黒曜石の指輪	Obsidian Ring
+気付けの指輪	Smelling Salt Ring
+火消しの指輪	Firefighter Ring
+水切りの指輪	Water-Skip Ring
+力の指輪	Power Ring
+巫女の指輪	Shrine Maiden Ring
+ダイヤの指輪	Diamond Ring
+オパールの指輪	Opal Ring
+耐魔の指輪	Anti-Magic Ring
+灼熱の指輪	Scorching Ring
+極寒の指輪	Frigid Ring
+天使の指輪	Angel Ring
+狼の指輪	Wolf Ring
+タイガーリング	Tiger Ring
+プリンセスリング	Princess Ring
+キルトの靴	Quilted Shoes
+毛皮の靴	Fur Shoes
+長靴	Rain Boots
+革の靴	Leather Shoes
+パンプス	Pumps
+赤い靴	Red Shoes
+レザーブーツ	Leather Boots
+ブロンズブーツ	Bronze Boots
+船乗りの靴	Sailor's Shoes
+妖精の靴	Fairy Shoes
+アイアンブーツ	Iron Boots
+怪力の靴	Mighty Shoes
+シルバーブーツ	Silver Boots
+黒猫の靴	Black Cat Shoes
+雪のブーツ	Snow Boots
+必殺の靴	Killer Shoes
+女王猫の靴	Queen Cat Shoes
+聖人の靴	Saint's Shoes
+メイデンブーツ	Maiden Boots
+シニスターブーツ	Sinister Boots
+デタラメな靴	Nonsense Shoes
+ロイヤルブーツ	Royal Boots
+魔女のパンプス	Witch's Pumps
+ブラックブーツ	Black Boots
+炎のブーツ	Flame Boots
+氷のブーツ	Ice Boots
+光のパンプス	Holy Pumps
+狼の靴	Wolf Shoes
+プリンセスブーツ	Princess Boots
+パンチ	Punch
+バッチダガー	Feline Dagger
+バスターナイフ	Buster Knife
+カギ爪	Hook Claw
+ブッチャーナイフ	Butcher Knife
+ポイズンダガー	Poison Dagger
+クナイ	Kunai
+女王の守り刀	Queen's Guardblade
+聖者の短剣	Saint's Dagger
+古びた剣	Ancient Blade
+ショートソード	Short Sword
+ロングソード	Long Sword
+ブロードソード	Broadsword
+水の剣	Water Sword
+ソードオブファイア	Fire Sword
+ポイズンソード	Poison Sword
+バスタード	Bastard Sword
+ソードオブブリーズ	Sword of Freeze
+大打撃の剣	Big Impact Sword
+ブレードデタラメ	Nonsense Blade
+ホリーブレード	Holy Blade
+カイザーシミター	Kaiser Scimitar
+ファイアーマスター	Fire Master
+ブリザードマスター	Blizzard Master
+狼のレイピア	Wolf Rapier
+ソードオブロード	Sword of Lords
+カタナ	Katana
+コテツ	Kotetsu
+キクイチモンジ	Kikuichimonji
+マサムネ	Masamune
+ムラマサ	Muramasa
+シックル	Sickle
+ハンドアクス	Hand Axe
+シルバーアックス	Silver Axe
+ファイアーアックス	Fire Axe
+ゴールドアックス	Gold Axe
+バトルアクス	Battle Axe
+ランバーアックス	Lumber Axe
+ハルバード	Halberd
+クラブ	Club
+スパイクドクラブ	Spiked Club
+ヌンチャク	Nunchaku
+ヘビークラブ	Heavy Club
+ゴブリクラブ	Goblin Club
+アイアンクラブ	Iron Club
+シルバークラブ	Silver Club
+ゴールデンクラブ	Golden Club
+杖	Staff
+魔女の杖	Witch's Staff
+炎の杖	Flame Staff
+吹雪の杖	Blizzard Staff
+眠りの杖	Sleep Staff
+死の杖	Staff of Death
+賢者の杖	Sage's Staff
+ドレインスタッフ	Drain Staff
+回復の杖	Healing Staff
+スピア	Spear
+ロングスピア	Long Spear
+氷の槍	Spear of Ice
+アイアンスピア	Iron Spear
+ランス	Lance
+メイデンスピア	Maiden Spear
+シニスタースピア	Sinister Spear
+タイガーフォーク	Tiger Fork
+狩人の弓	Hunter's Bow
+ショートボウ	Short Bow
+ミドルボウ	Medium Bow
+蛇の弓	Snake Bow
+炎の弓	Flame Bow
+ロングボウ	Longbow
+エルフの弓	Elf Bow
+エルフの弓Ｆｉｒｅ	Elf Bow (Fire)
+エルフの弓Ｉｃｅ	Elf Bow (Ice)
+氷の弓	Ice Bow
+連射の弓	Rapid-Fire Bow
+光の弓	Holy Bow
+魔術師の弓	Wizard's Bow
+シルフの弓	Sylph Bow
+プリンセスボウ	Princess Bow
+シーザースサラダ	Caesar Salad
+マッシュポテト	Mashed Potatoes
+ポークジンジャー	Ginger Pork
+山ブドウのケーキ	Wild Grape Cake
+オイルサーディン	Oily Sardines
+チキンナゲット	Chicken Nuggets
+ニセイノシシポトフ	Fake Boar Pot-au-Feu
+ローストビーフ	Roast Beef
+ニジマスのムニエル	Trout Meuniere
+チキンバスケット	Chicken Basket
+ヒブタのソテー	Firepig Saute
+ヤキイモサラダ	Baked Yam Salad
+スパイシータコス	Spicy Tacos
+エビフライ	Fried Shrimp
+ダチョウのステーキ	Ostrich Steak
+キラーペリカンソテー	Killer Pelican Saute
+チョコレートマフィン	Chocolate Muffin
+ホウレン草カレー	Spinach Curry
+イカスミのパスタ	Squid Ink Pasta
+チキンのトマト煮	Tomato Chicken Stew
+ソースディアブル	Sauce Diable
+フルーツのゼリーよせ	Fruit in Jelly
+ガーリックステーキ	Garlic Steak
+カニクリームコロッケ	Crab Croquettes
+ウズラのステーキ	Quail Steak
+バッファローステーキ	Buffalo Steak
+チョコフォンデュ	Chocolate Fondue
+シカ肉の香草焼き	Herb-Baked Venison
+ヒラメのパイ包み	Flounder en Croute
+鴨のロースト	Roast Duck
+モグラのカレーソース	Mole in Curry Sauce
+アップルパイ☆	Apple Pie☆
+サーロインステーキ	Sirloin Steak
+クラムチャウダー	Clam Chowder
+フォワグラトリュフ	Foie Gras & Truffles
+キノコトカゲの串焼き	Shroom Lizard Kebab
+チェリーパイ☆	Cherry Pie☆
+究極のステーキ	Ultimate Steak
+究極のシーフード	Ultimate Seafood
+スイーツのアソート	Assorted Sweets
+コウモリシチュー	Bat Stew
+スライムゼリー	Slime Jelly
+イノシシステーキ	Boar Steak
+バクジャガバター焼き	Buttered Bomb Spud
+サツマイモクッキー	Sweet Potato Cookies
+ヒブタのワイン煮込み	Wine-Braised Firepig
+ペリカンサラダ	Pelican Salad
+焼き火ライム	Grilled Firelime
+水ライムシチュー	Waterlime Stew
+ラディッシュサラダ	Radish Salad
+ローストバッファロー	Roast Buffalo
+モグラのバターソテー	Butter-Fried Mole
+ドクライムの地獄焼き	Hell-Fired Venomlime
+スキ焼	Sukiyaki
+焼きジャンボチェリー	Grilled Jumbo Cherry
+ジゴクイヌの地獄焼き	Hell-Fired Hellhound
+成長の精進サラダ	Growth Diet Salad
+ワーネコ退治	Warcat Hunt
+さまよう骨	Wandering Bones
+セキドメ草	Coughstop Herb
+バクダンイモ退治	Bomb Potato Hunt
+山ブドウ狩り	Wild Grape Picking
+ネコマタ退治	Forked Cat Hunt
+ドクムシ退治	Venombug Hunt
+祝福の花集め	Birthday Flower Pick
+サキュバスクイン退治	Succubus Queen Hunt
+ヒブタ退治	Pigs in a Blanket
+ファイアードリル退治	Firedrill Hunt
+海賊キッド退治	Young Pirate Hunt
+海賊ゴブリン退治	Goblin Pirate Hunt
+ニケネコダケ集め	Tuxedo Shroom Hunt
+魔法のセンブリ集め	Magic Swertia Pick
+水晶のカケラ集め	Crystal Shard Hunt
+クイーンエルフ退治	Queen Elf Hunt
+渇きの真珠集め	Thirst Pearl Hunt
+とむらいの花集め	Mourning Flower Pick
+ミズムシ退治	Waterbug Hunt
+コ水ライム退治	Mini Waterlime Hunt
+サムライウルフ退治	Samurai Wolf Hunt
+ショーグンウルフ退治	Shogun Wolf Hunt
+ミサイルダイコン退治	Missile Radish Hunt
+皇帝ワーペン退治	Warpenguin Kaiser Hunt
+バッファローブル退治	Buffalobull Hunt
+ホウレン草集め	Spinach Collection
+ノコギリ石の結晶集め	Sawstone Crystal Hunt
+ユキオンナ退治	Snow Lady Hunt
+フーガの女狐退治	Fugue Vixen Hunt
+ワーネコクイーン退治	Warcat Queen Hunt
+カオスリンゴ集め	Chaos Apple Hunt
+ノロイピーマン退治	Cursed Pepper Hunt
+キノコトカゲ退治	Shroom Lizard Hunt
+カオスダケ集め	Chaos Shroom Hunt
+チカラウシ退治	Mighty Bull Hunt
+ワライオバケ退治	Grinning Spook Hunt
+スライム退治	Slime Hunt
+火ライム退治	Firelime Hunt
+水ライム退治	Waterlime Hunt
+数珠玉集め	Prayer Bead Hunt
+キラーチェリー退治	Killers in Bloom
+いただきネコマタ退治	Stealth Cats
+プリンセスカオス退治	Princess Chaos Hunt
+数珠玉	Prayer Bead
+ノコギリ石の結晶	Sawstone Crystal
+山ブドウ	Wild Grapes
+ホウレン草	Spinach
+祝福の花	Birthday Flower
+渇きの真珠	Pearl of Thirst
+魔法のセンブリ	Magic Swertia
+水晶のカケラ	Crystal Shard
+とむらいの花	Mourning Flower
+カオスリンゴ	Chaos Apple
+カオスダケ	Chaos Shroom
+ニケネコダケ	Tuxedo Shroom
+開始の町	Starting Town
+グラスタウン	Grass Town
+グレイブ村	Grave Town
+ファーム村	Farm Town
+フラウ村	Flower Town
+サキュバスフィールド	Succubus Field
+サキュバスＦ	Succubus Field
+ボンファイ村	Bonfire Town
+ポートタウン	Port Town
+サンディキャンプ	Sandy Camp
+サンディＣ	Sandy Camp
+オアシス村	Oasis Town
+火の山	Fire Mountain
+エルブンフィールド	Elven Field
+エルブンＦ	Elven Field
+マーシータウン	Marsh Town
+ウエストエンド	West End
+スノーブランチ	Snow Branch
+アイスフィールド	Ice Field
+アイスＦ	Ice Field
+北の村	North Town
+幽霊森	Ghost Forest
+雪女	Snow Lady
+フーガの国	Country Fugue
+アップルタウン	Apple Town
+マッシュルーム	Mushroom Woods
+ロスト	Lost
+チェリーポイント	Cherry Point
+チェリーＰ	Cherry Point
+ホーンテッド	Haunted
+終わりの村	Endsville
+賢者の森	Sage Forest
+地獄山	Evil Mountain
+カオスフィールド	Chaos Field
+カオスＦ	Chaos Field
+町	Town
+門・上	Gate (Up)
+門・下	Gate (Down)
+門・左	Gate (Left)
+門・右	Gate (Right)
+荒地	Wasteland
+草原	Prairie
+踊る森	Dancing Forest
+歌う草原	Singing Prairie
+オバケが出る墓場	Haunted Graveyard
+野菜の踊る畑	Dancing Field
+あたしの花畑	My Garden
+踊るたき火	Dancing Bonfire
+南の島	Southern Island
+砂漠	Desert
+噴水の泉	Fountain Spring
+火山	Volcano
+沼地	Swamp
+ユキダルマの雪原	Snowman Snowfield
+氷の池	Frozen Pond
+雪の森	Snowy Forest
+果樹園	Orchard
+キノコの森	Mushroom Forest
+桜	Cherry Trees
+海	Ocean
+迷宮入口	Dungeon Entrance
+城	Castle
+幽霊屋敷	Haunted Mansion
+最後の城	Final Castle
+地形が気に入らない	I hate this area!
+魔物やアイテム見つけたい	I wanna find stuff!
+魔物レベル変えたーい	The monsters stink!
+もっとアイテム出してよ	Where're the items!?
+ビンボーは嫌いよ	I hate being poor!
+経験値少なくない？	Gimme more EXP!
+クエストめんどくさーい	Quests are annoying!
+弱くする　レベル－１０	Weaker: Level -10
+強くする　レベル＋１０	Stronger: Level +10
+今日のあたしは熱いわよ	I'm hot stuff today!
+あたしって太らない子だし	I never gain weight!
+宝箱を開ける	Open the chest!
+もっと魔物見つけたい	I want more monsters!
+戦うのめんどくさーい	Fighting's annoying!
+あたしが先よ	Ladies first!
+あんたらじゃまよ	Get lost!
+準備するから待ちなさい	Wait till I'm ready!
+あんたは動くな！	Hey, stand still!
+あんたちょっと黙ってて！	Shut up, would you?
+みんな静かにしなさい！	Everybody, hush!
+あんたは消えなさい！	You there, vanish!
+あたしを一人にして！	Leave me alone!
+暑苦しいのはキライよ	I hate hotheads!
+寒い奴はキライよ	I hate cold fish!
+光属性って疲れるのよ	Holy stuff tires me!
+暗い奴はキライよ	I hate gloomy types!
+あんた、実は弱いでしょ	You're really a wimp!
+あんたら半分でいいわよ	Half of you will do!
+今日稼いだ経験値が半分に	Halve today's EXP
+今持っているお金が半分に	Halve my money
+どっちもヤダ	No to both!

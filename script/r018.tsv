@@ -1,149 +1,149 @@
 id	offset	bytes	speaker	jp	en	box
 r018_000_000	00000C	124		ＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＡＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＢＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣＣ		r018_description
-r018_001_000	000088	124		食材：コウモリのもも肉		r018_description
-r018_002_000	000104	124		アイテム：ニセイノシシの毛皮　　　　　　食材：ニセイノシシの肉		r018_description
-r018_003_000	000180	124		アイテム：チカラウシの毛皮　　　　　　　食材：牛肉		r018_description
-r018_004_000	0001FC	124		アイテム：ニケネコダケ　ニケネコの毛皮　　　　　　光の魔弾		r018_description
-r018_005_000	000278	124		リオン		r018_description
-r018_006_000	0002F4	124		アイテム：ヒブタの毛皮　炎の魔弾　　　　食材：ヒブタバラ肉		r018_description
-r018_007_000	000370	124		食材：水牛のヒレ肉		r018_description
-r018_008_000	0003EC	124		アイテム：光爆弾　炎爆弾　氷爆弾　夢爆弾食材：バクダンジャガイモ		r018_description
-r018_009_000	000468	124		武器：連射の弓　　　　　　　　　　　　　防具：レザーブーツ　　　　　　　　　　　食材：ダイコン		r018_description
-r018_010_000	0004E4	124		防具：呪いのコーン　嫌われ者のローブ		r018_description
-r018_011_000	000560	124		武器：バッチダガー　　　　　　　　　　　防具：毛皮のホルター　毛皮の靴　　　　　アイテム：回復薬		r018_description
-r018_012_000	0005DC	124		武器：ポイズンダガー　　　　　　　　　　防具：クロネコの帽子　クロネコのホルター　　　黒猫の指輪　黒猫の靴		r018_description
-r018_013_000	000658	124		武器：女王の守り刀　　　　　　　　　　　防具：女王猫の帽子　女王猫のホルター　　　　　女王猫の指輪　女王猫の靴		r018_description
-r018_014_000	0006D4	124		武器：ブロードソード　　　　　　　　　　防具：レザーアーマー　ブロンズシールド　　　　ブロンズブーツ		r018_description
-r018_015_000	000750	124		武器：バスタード　　　　　　　　　　　　防具：プレートメイル　アイアンブーツ		r018_description
-r018_016_000	0007CC	124		武器：カイザーシミター　　　　　　　　　防具：ロイヤルアーマー　ロイヤルシールド　　　ロイヤルブーツ		r018_description
-r018_017_000	000848	124		武器：氷の槍　　　　　　　　　　　　　　防具：氷のバックラー		r018_description
-r018_018_000	0008C4	124		キングリオン		r018_description
-r018_019_000	000940	124		武器：水の剣　　　　　　　　　　　　　　防具：貝殻帽子　シェルアーマー　　　　　アイテム：氷器の水　氷の魔弾		r018_description
-r018_020_000	0009BC	124		武器：吹雪の杖　　　　　　　　　　　　　防具：水獣のフード　水魔道士のローブ		r018_description
-r018_021_000	000A38	124		武器：ハンドアクス　　　　　　　　　　　防具：盗賊のバンダナ　レザーブーツ		r018_description
-r018_022_000	000AB4	124		武器：ミドルボウ　　　　　　　　　　　　防具：ガラスのティアラ　ネコのドレス　　　　　ガラスの指輪　パンプス		r018_description
-r018_023_000	000B30	124		武器：ロングボウ　　　　　　　　　　　　防具：銀のティアラ　ネコのドレス＋　　　　　　サファイアの指輪　赤い靴		r018_description
-r018_024_000	000BAC	124		武器：シルフの弓　　　　　　　　　　　　防具：黄金のティアラ　ネコのドレス＋＋　　　　オパールの指輪		r018_description
-r018_025_000	000C28	124		武器：ヘビークラブ　　　　　　　　　　　防具：ゴブリキャップＳ		r018_description
-r018_026_000	000CA4	124		武器：ゴブリクラブ　　　　　　　　　　　防具：ゴブリキャップＬ　怪力の靴		r018_description
-r018_027_000	000D20	124		デブリン		r018_description
-r018_028_000	000D9C	124		武器：ショートボウ　　　　　　　　　　　防具：コーン　ローブ　革の靴　　　　　　アイテム：マジックミサイル		r018_description
-r018_029_000	000E18	124		武器：バトルアクス　　　　　　　　　　　防具：ザウルスアーマー		r018_description
-r018_030_000	000E94	124		武器：メイデンスピア　　　　　　　　　　防具：メイデンヘルム　メイデンホルター　　　　巫女の指輪　メイデンブーツ		r018_description
-r018_031_000	000F10	124		くろのウオリアー		r018_description
-r018_032_000	000F8C	124		炎のウオリアー		r018_description
-r018_033_000	001008	124		氷のウオリアー		r018_description
-r018_034_000	001084	124		アイテム：炎の魔弾　炎爆弾　炎の貫通弾		r018_description
-r018_035_000	001100	124		アイテム：氷の魔弾　氷爆弾　氷の貫通弾		r018_description
-r018_036_000	00117C	124		防具：ヒスイの指輪　金の指輪　　　　　　　　　気付けの指輪　　　　　　　　　　　食材：スライムの干物		r018_description
-r018_037_000	0011F8	124		防具：ルビーの指輪　金の指輪　　　　　　　　　火消しの指輪　　　　　　　　　　　食材：火ライムの干物		r018_description
-r018_038_000	001274	124		防具：サファイアの指輪　金の指輪　　　　　　　水切りの指輪　　　　　　　　　　　食材：水ライムの干物		r018_description
-r018_039_000	0012F0	124		防具：黒檀の指輪　黒曜石の指輪　　　　　食材：ドクライムの干物		r018_description
-r018_040_000	00136C	124		防具：ゴーストフード　笑霊のローブ		r018_description
-r018_041_000	0013E8	124		防具：アツイ帽子　火霊のローブ		r018_description
-r018_042_000	001464	124		防具：サムイ帽子　氷霊のローブ		r018_description
-r018_043_000	0014E0	124		武器：古びた剣　　　　　　　　　　　　　防具：スモールヘルム　スモールプレート　　　　革の靴		r018_description
-r018_044_000	00155C	124		マダシンデネー		r018_description
-r018_045_000	0015D8	124		武器：シニスタースピア　　　　　　　　　防具：シニスターヘルム　シニスターメイル　　　シニスターブーツ		r018_description
-r018_046_000	001654	124		ヘビリンゴ		r018_description
-r018_047_000	0016D0	124		ホノオザウルス		r018_description
-r018_048_000	00174C	124		テツジン		r018_description
-r018_049_000	0017C8	124		アクトパス		r018_description
-r018_050_000	001844	124		アンクルドラゴン		r018_description
-r018_051_000	0018C0	124		デビルプリンス		r018_description
-r018_052_000	00193C	124		デビルプリンセス		r018_description
-r018_053_000	0019B8	124		カゲ		r018_description
-r018_054_000	001A34	124		デビルロード		r018_description
-r018_055_000	001AB0	124		食材：モグラのもも肉		r018_description
-r018_056_000	001B2C	124		食材：ペリカンの手羽先		r018_description
-r018_057_000	001BA8	124		アイテム：トカゲダケ　トカゲのもも肉		r018_description
-r018_058_000	001C24	124		アイテム：イモムシの肉　　　　　　　　　食材：サツマイモ		r018_description
-r018_059_000	001CA0	124		食材：ジャンボチェリー		r018_description
-r018_060_000	001D1C	124		ダルマ		r018_description
-r018_061_000	001D98	124		ヒダルマ		r018_description
-r018_062_000	001E14	124		ユキダルマ		r018_description
-r018_063_000	001E90	124		武器：眠りの杖　　　　　　　　　　　　　防具：メイジローブ　　　　　　　　　　　アイテム：魔法の薬		r018_description
-r018_064_000	001F0C	124		メイドール		r018_description
-r018_065_000	001F88	124		ワービートル		r018_description
-r018_066_000	002004	124		武器：ランバーアックス　　　　　　　　　防具：ランバーキャップ　力のジャケット		r018_description
-r018_067_000	002080	124		武器：カタナ　　　　　　　　　　　　　　防具：侍の烏帽子　侍の鎧		r018_description
-r018_068_000	0020FC	124		☆ウエストエンドの迷宮で天下統一を狙っているワーウルフ。		r018_description
-r018_069_000	002178	124		アクマノサイコロ		r018_description
-r018_070_000	0021F4	124		マホウノタテ		r018_description
-r018_071_000	002270	124		マホウノケン		r018_description
-r018_072_000	0022EC	124		マホウノユミ		r018_description
-r018_073_000	002368	124		ジゴクノサケビ		r018_description
-r018_074_000	0023E4	124		デタラメ		r018_description
-r018_075_000	002460	124		武器：死の杖　　　　　　　　　　　　　　防具：死後のフード　死霊のローブ　　　　アイテム：鏡の紋章’		r018_description
-r018_076_000	0024DC	124		ドロヌマ		r018_description
-r018_077_000	002558	124		ヒトツメオニ		r018_description
-r018_078_000	0025D4	124		フレイムフラワー		r018_description
-r018_079_000	002650	124		ミツメオニ		r018_description
-r018_080_000	0026CC	124		エレファントム		r018_description
-r018_081_000	002748	124		未定		r018_description
-r018_082_000	0027C4	124		未定		r018_description
-r018_083_000	002840	124		未定		r018_description
-r018_084_000	0028BC	124		未定		r018_description
-r018_085_000	002938	124		未定		r018_description
-r018_086_000	0029B4	124		未定		r018_description
-r018_087_000	002A30	124		未定		r018_description
-r018_088_000	002AAC	124		未定		r018_description
-r018_089_000	002B28	124		未定		r018_description
-r018_090_000	002BA4	124		武器：ハルバード　　　　　　　　　　　　防具：ブラックヘルム　ブラックプレート　　　　黒鉄の盾　ブラックブーツ		r018_description
-r018_091_000	002C20	124		武器：ファイアーマスター　　　　　　　　防具：炎のヘルム　ファイアープレート　　　　　炎の盾　炎のブーツ		r018_description
-r018_092_000	002C9C	124		武器：ブリザードマスター　　　　　　　　防具：氷のヘルム　コールドプレート　　　　　　氷の盾　氷のブーツ		r018_description
-r018_093_000	002D18	124		武器：ドレインスタッフ　　　　　　　　　防具：魔女のローブ　耐魔の指輪　　　　　アイテム：魔法の薬		r018_description
-r018_094_000	002D94	124		武器：炎の杖　　　　　　　　　　　　　　防具：炎魔女のローブ　灼熱の指輪　　　　アイテム：魔法の薬　熱血の丸薬		r018_description
-r018_095_000	002E10	124		武器：吹雪の杖　　　　　　　　　　　　　防具：氷魔女のローブ　極寒の指輪　　　　アイテム：魔法の薬		r018_description
-r018_096_000	002E8C	124		武器：ランス　　　　　　　　　　　　　　防具：パワーカイト		r018_description
-r018_097_000	002F08	124		アイテム：地獄犬の毛皮　地獄の紋章’　　食材：ジゴクイヌの肝		r018_description
-r018_098_000	002F84	124		防具：マンモスヘルム		r018_description
-r018_099_000	003000	124		アイテム：緑竜のウロコ		r018_description
-r018_100_000	00307C	124		アイテム：赤竜のウロコ		r018_description
-r018_101_000	0030F8	124		アイテム：青竜のウロコ		r018_description
-r018_102_000	003174	124		武器：隠しナイフ　　　　　　　　　　　　防具：魔少女のリボン　エプロンドレス　　　　　ルビーの指輪　赤い靴		r018_description
-r018_103_000	0031F0	124		武器：魔女の杖　　　　　　　　　　　　　防具：悪女のレオタード　ルビーの指輪　　　　　レザーブーツ		r018_description
-r018_104_000	00326C	124		武器：蛇の弓　　　　　　　　　　　　　　防具：蛇の肩当て　蛇の指輪　　　　　　　アイテム：氷の魔弾		r018_description
-r018_105_000	0032E8	124		☆サキュバスフィールドに住み着いた悪魔の女王。　　　　　　　　　　　　　　　　　防具：魔性のホルター		r018_description
-r018_106_000	003364	124		武器：キクイチモンジ　　　　　　　　　　防具：剣士の着物　切り裂きの指輪		r018_description
-r018_107_000	0033E0	124		防具：忍の頭巾　くノ一装束　必殺の指輪		r018_description
-r018_108_000	00345C	124		防具：雪女の帽子　雪のワンピース　　　　　　　雪の指輪　雪のブーツ　　　　　　　アイテム：氷結爆弾　白い勾玉		r018_description
-r018_109_000	0034D8	124		☆フーガの城に現れたニンジャ軍団の首領。武器：マサムネ		r018_description
-r018_110_000	003554	124		武器：エルフの弓　　　　　　　　　　　　防具：光のバンダナ　エルブンホルター　　　　　妖精の靴　妖精の指輪		r018_description
-r018_111_000	0035D0	124		武器：エルフの弓Ｆｉｒｅ　　　　　　　　防具：炎のバンダナ　ファイアーホルター　　　　妖精の靴　火の精の指輪		r018_description
-r018_112_000	00364C	124		武器：エルフの弓Ｉｃｅ　　　　　　　　　防具：氷のバンダナ　コールドホルター　　　　　妖精の靴　水の精の指輪		r018_description
-r018_113_000	0036C8	124		☆世界の乗っ取りを狙う闇のエルフの女王。闇のエルフのくせに光の魔法を使う。　　　防具：光のドレス		r018_description
-r018_114_000	003744	124		武器：回復の杖　　　　　　　　　　　　　防具：光のフード　光のローブ　天使の指輪　　　光のパンプス		r018_description
-r018_115_000	0037C0	124		武器：狼のレイピア　　　　　　　　　　　防具：バラのタキシード　狼の指輪　狼の靴アイテム：万能薬		r018_description
-r018_116_000	00383C	124		武器：タイガーフォーク　　　　　　　　　防具：勇虎の戦帽　タイガーワンピース　　　　　タイガーリング		r018_description
-r018_117_000	0038B8	124		☆ただ地上にいるだけで人々の心を荒ませ、世界を混沌の破滅へと導く、最強最悪の　　プリンセス。		r018_description
-r018_118_000	003934	124		未定		r018_description
-r018_119_000	0039B0	124		未定		r018_description
-r018_120_000	003A2C	124		防具：パイレーツキャップ　海賊ベスト　　　　　船乗りの靴		r018_description
-r018_121_000	003AA8	124		武器：カギ爪　　　　　　　　　　　　　　防具：パイレーツハット　海賊ベスト　　　　　　船乗りの靴		r018_description
-r018_122_000	003B24	124		武器：炎の弓　　　　　　　　　　　　　　防具：ファイアーコーン　炎のローブ　　　アイテム：炎の貫通弾		r018_description
-r018_123_000	003BA0	124		武器：氷の弓　　　　　　　　　　　　　　防具：ブリザードコーン　氷のローブ　　　アイテム：氷の貫通弾		r018_description
-r018_124_000	003C1C	124		防具：ガラスの指輪　銅の指輪　　　　　　食材：スライムの干物		r018_description
-r018_125_000	003C98	124		防具：ルビーの指輪　蛇の指輪　銀の指輪　食材：火ライムの干物		r018_description
-r018_126_000	003D14	124		防具：サファイアの指輪　銀の指輪　　　　　　　金の指輪　　　　　　　　　　　　　食材：水ライムの干物		r018_description
-r018_127_000	003D90	124		防具：蛇の指輪　銀の指輪　金の指輪　　　　　　黒檀の指輪　　　　　　　　　　　　食材：ドクライムの干物		r018_description
-r018_128_000	003E0C	124		アイテム：クサムシの羽		r018_description
-r018_129_000	003E88	124		アイテム：ドクムシの羽		r018_description
-r018_130_000	003F04	124		アイテム：ヒムシの羽		r018_description
-r018_131_000	003F80	124		アイテム：ミズムシの羽		r018_description
-r018_132_000	003FFC	124		☆たかがザコモンスターのくせに世界征服を夢見ている。絶対無理。　　　　　　　　　武器：ショートソード		r018_description
-r018_133_000	004078	124		☆何が楽しいのかいつも笑っているオバケ。防具：鈴の帽子		r018_description
-r018_134_000	0040F4	124		☆魔物は経験値を貢ぐために生きているという常識も知らなかったゴブリン。　　　　　武器：クラブ		r018_description
-r018_135_000	004170	124		☆ほうっておくと「？」で画面を埋め尽くしてしまうスライム。　　　　　　　　　　　防具：ルビーの指輪		r018_description
-r018_136_000	0041EC	124		☆強気なようで実は少々弱気なところのある戦士。　　　　　　　　　　　　　　　　　武器：シックル		r018_description
-r018_137_000	004268	124		☆わがまま娘よりは常識のある魔女。　　　武器：魔女の杖		r018_description
-r018_138_000	0042E4	124		☆熱い心の暴走が止まらない戦士。　　　　武器：ソードオブファイア　　　　　　　　防具：火戦士のヘルム		r018_description
-r018_139_000	004360	124		☆世に魔道を広めんとする魔女らしい魔女。武器：炎の杖　　　　　　　　　　　　　　防具：闇のドレス		r018_description
-r018_140_000	0043DC	124		☆無口で照れ屋の戦士。　　　　　　　　　武器：ソードオブブリーズ　　　　　　　　防具：氷戦士のヘルム　霜柱の盾		r018_description
-r018_141_000	004458	124		☆彼女の経験値は勇者への贈り物。　　　　武器：吹雪の杖　　　　　　　　　　　　　防具：耐寒の指輪		r018_description
-r018_142_000	0044D4	124		☆苦味と青臭さのせいでみんなに嫌われ、　根性の曲がってしまったピーマン。　　　　アイテム：封印の札		r018_description
-r018_143_000	004550	124		☆背中に奇妙なシイタケを生やしたトカゲ。アイテム：トカゲダケ　トカゲのもも肉		r018_description
-r018_144_000	0045CC	124		☆炎の魔物と言いながら炎属性を持たない、平凡でありきたりなパワーワン。　　　　　防具：火の粉の盾		r018_description
-r018_145_000	004648	124		☆炎のスライムは本当は「火ライム」と言うのでは。　　　　　　　　　　　　　　　　防具：耐炎の指輪		r018_description
-r018_146_000	0046C4	124		☆戦う熱い気持ちを斧にこめた、恐竜人間の王者（自称）。　　　　　　　　　　　　　武器：ファイアーアックス		r018_description
-r018_147_000	004740	124		☆「武器ちょうだい」って言ったのに薬しか出してくれなかった魔道士。　　　　　　　アイテム：万能薬		r018_description
+r018_001_000	000088	124		食材：コウモリのもも肉	Ingredient: Bat Drumstick	r018_description
+r018_002_000	000104	124		アイテム：ニセイノシシの毛皮　　　　　　食材：ニセイノシシの肉	Item: Fake Boar Pelt\Ingredient: Fake Boar Meat	r018_description
+r018_003_000	000180	124		アイテム：チカラウシの毛皮　　　　　　　食材：牛肉	Item: Mighty Bull Pelt\Ingredient: Beef	r018_description
+r018_004_000	0001FC	124		アイテム：ニケネコダケ　ニケネコの毛皮　　　　　　光の魔弾	Item: Tuxedo Shroom, Tuxedo Cat Pelt, Holy Missile	r018_description
+r018_005_000	000278	124		リオン	Lion	r018_description
+r018_006_000	0002F4	124		アイテム：ヒブタの毛皮　炎の魔弾　　　　食材：ヒブタバラ肉	Item: Firepig Pelt, Fire Missile\Ingredient: Firepig Belly	r018_description
+r018_007_000	000370	124		食材：水牛のヒレ肉	Ingredient: Buffalo Fillet	r018_description
+r018_008_000	0003EC	124		アイテム：光爆弾　炎爆弾　氷爆弾　夢爆弾食材：バクダンジャガイモ	Item: Holy Bomb, Fire Bomb, Ice Bomb, Dream Bomb\Ingredient: Explosive Spud	r018_description
+r018_009_000	000468	124		武器：連射の弓　　　　　　　　　　　　　防具：レザーブーツ　　　　　　　　　　　食材：ダイコン	Weapon: Rapid-Fire Bow\Armor: Leather Boots\Ingredient: Radish	r018_description
+r018_010_000	0004E4	124		防具：呪いのコーン　嫌われ者のローブ	Armor: Pointy Cursed Hat, Outcast's Robe	r018_description
+r018_011_000	000560	124		武器：バッチダガー　　　　　　　　　　　防具：毛皮のホルター　毛皮の靴　　　　　アイテム：回復薬	Weapon: Feline Dagger\Armor: Fur Halter, Fur Shoes\Item: Potion	r018_description
+r018_012_000	0005DC	124		武器：ポイズンダガー　　　　　　　　　　防具：クロネコの帽子　クロネコのホルター　　　黒猫の指輪　黒猫の靴	Weapon: Poison Dagger\Armor: Black Cat Hat, Black Cat Halter, Black Cat Ring, Black Cat Shoes	r018_description
+r018_013_000	000658	124		武器：女王の守り刀　　　　　　　　　　　防具：女王猫の帽子　女王猫のホルター　　　　　女王猫の指輪　女王猫の靴	Weapon: Queen's Guardblade\Armor: Queen Cat Hat, Queen Cat Halter, Queen Cat Ring, Queen Cat Shoes	r018_description
+r018_014_000	0006D4	124		武器：ブロードソード　　　　　　　　　　防具：レザーアーマー　ブロンズシールド　　　　ブロンズブーツ	Weapon: Broadsword\Armor: Leather Armor, Bronze Shield, Bronze Boots	r018_description
+r018_015_000	000750	124		武器：バスタード　　　　　　　　　　　　防具：プレートメイル　アイアンブーツ	Weapon: Bastard Sword\Armor: Plate Mail, Iron Boots	r018_description
+r018_016_000	0007CC	124		武器：カイザーシミター　　　　　　　　　防具：ロイヤルアーマー　ロイヤルシールド　　　ロイヤルブーツ	Weapon: Kaiser Scimitar\Armor: Royal Armor, Royal Shield, Royal Boots	r018_description
+r018_017_000	000848	124		武器：氷の槍　　　　　　　　　　　　　　防具：氷のバックラー	Weapon: Spear of Ice\Armor: Ice Buckler	r018_description
+r018_018_000	0008C4	124		キングリオン	King Lion	r018_description
+r018_019_000	000940	124		武器：水の剣　　　　　　　　　　　　　　防具：貝殻帽子　シェルアーマー　　　　　アイテム：氷器の水　氷の魔弾	Weapon: Water Sword\Armor: Seashell Hat, Shell Armor\Item: Ice Arms Water, Ice Missile	r018_description
+r018_020_000	0009BC	124		武器：吹雪の杖　　　　　　　　　　　　　防具：水獣のフード　水魔道士のローブ	Weapon: Blizzard Staff\Armor: Water Beast Hood, Water Mage Robe	r018_description
+r018_021_000	000A38	124		武器：ハンドアクス　　　　　　　　　　　防具：盗賊のバンダナ　レザーブーツ	Weapon: Hand Axe\Armor: Thief's Bandana, Leather Boots	r018_description
+r018_022_000	000AB4	124		武器：ミドルボウ　　　　　　　　　　　　防具：ガラスのティアラ　ネコのドレス　　　　　ガラスの指輪　パンプス	Weapon: Medium Bow\Armor: Glass Tiara, Cat Dress, Glass Ring, Pumps	r018_description
+r018_023_000	000B30	124		武器：ロングボウ　　　　　　　　　　　　防具：銀のティアラ　ネコのドレス＋　　　　　　サファイアの指輪　赤い靴	Weapon: Longbow\Armor: Silver Tiara, Cat Dress +, Sapphire Ring, Red Shoes	r018_description
+r018_024_000	000BAC	124		武器：シルフの弓　　　　　　　　　　　　防具：黄金のティアラ　ネコのドレス＋＋　　　　オパールの指輪	Weapon: Sylph Bow\Armor: Golden Tiara, Cat Dress ++, Opal Ring	r018_description
+r018_025_000	000C28	124		武器：ヘビークラブ　　　　　　　　　　　防具：ゴブリキャップＳ	Weapon: Heavy Club\Armor: Goblin Cap S	r018_description
+r018_026_000	000CA4	124		武器：ゴブリクラブ　　　　　　　　　　　防具：ゴブリキャップＬ　怪力の靴	Weapon: Goblin Club\Armor: Goblin Cap L, Mighty Shoes	r018_description
+r018_027_000	000D20	124		デブリン	Chublin	r018_description
+r018_028_000	000D9C	124		武器：ショートボウ　　　　　　　　　　　防具：コーン　ローブ　革の靴　　　　　　アイテム：マジックミサイル	Weapon: Short Bow\Armor: Pointy Hat, Robe, Leather Shoes\Item: Magic Missile	r018_description
+r018_029_000	000E18	124		武器：バトルアクス　　　　　　　　　　　防具：ザウルスアーマー	Weapon: Battle Axe\Armor: Saurus Armor	r018_description
+r018_030_000	000E94	124		武器：メイデンスピア　　　　　　　　　　防具：メイデンヘルム　メイデンホルター　　　　巫女の指輪　メイデンブーツ	Weapon: Maiden Spear\Armor: Maiden Helm, Maiden Halter, Shrine Maiden Ring, Maiden Boots	r018_description
+r018_031_000	000F10	124		くろのウオリアー	Black Warrior	r018_description
+r018_032_000	000F8C	124		炎のウオリアー	Fire Warrior	r018_description
+r018_033_000	001008	124		氷のウオリアー	Ice Warrior	r018_description
+r018_034_000	001084	124		アイテム：炎の魔弾　炎爆弾　炎の貫通弾	Item: Fire Missile, Fire Bomb, Fire Piercer	r018_description
+r018_035_000	001100	124		アイテム：氷の魔弾　氷爆弾　氷の貫通弾	Item: Ice Missile, Ice Bomb, Ice Piercer	r018_description
+r018_036_000	00117C	124		防具：ヒスイの指輪　金の指輪　　　　　　　　　気付けの指輪　　　　　　　　　　　食材：スライムの干物	Armor: Jade Ring, Gold Ring, Smelling Salt Ring\Ingredient: Dried Slime	r018_description
+r018_037_000	0011F8	124		防具：ルビーの指輪　金の指輪　　　　　　　　　火消しの指輪　　　　　　　　　　　食材：火ライムの干物	Armor: Ruby Ring, Gold Ring, Firefighter Ring\Ingredient: Dried Firelime	r018_description
+r018_038_000	001274	124		防具：サファイアの指輪　金の指輪　　　　　　　水切りの指輪　　　　　　　　　　　食材：水ライムの干物	Armor: Sapphire Ring, Gold Ring, Water-Skip Ring\Ingredient: Dried Waterlime	r018_description
+r018_039_000	0012F0	124		防具：黒檀の指輪　黒曜石の指輪　　　　　食材：ドクライムの干物	Armor: Ebony Ring, Obsidian Ring\Ingredient: Dried Venomlime	r018_description
+r018_040_000	00136C	124		防具：ゴーストフード　笑霊のローブ	Armor: Ghost Hood, Grinning Robe	r018_description
+r018_041_000	0013E8	124		防具：アツイ帽子　火霊のローブ	Armor: Hot Hat, Fire Spirit Robe	r018_description
+r018_042_000	001464	124		防具：サムイ帽子　氷霊のローブ	Armor: Cold Hat, Ice Spirit Robe	r018_description
+r018_043_000	0014E0	124		武器：古びた剣　　　　　　　　　　　　　防具：スモールヘルム　スモールプレート　　　　革の靴	Weapon: Ancient Blade\Armor: Small Helm, Small Plate, Leather Shoes	r018_description
+r018_044_000	00155C	124		マダシンデネー	Not Dead Yet	r018_description
+r018_045_000	0015D8	124		武器：シニスタースピア　　　　　　　　　防具：シニスターヘルム　シニスターメイル　　　シニスターブーツ	Weapon: Sinister Spear\Armor: Sinister Helm, Sinister Mail, Sinister Boots	r018_description
+r018_046_000	001654	124		ヘビリンゴ	Snake Apple	r018_description
+r018_047_000	0016D0	124		ホノオザウルス	Flamosaurus	r018_description
+r018_048_000	00174C	124		テツジン	Iron Man	r018_description
+r018_049_000	0017C8	124		アクトパス	Crooktopus	r018_description
+r018_050_000	001844	124		アンクルドラゴン	Uncle Dragon	r018_description
+r018_051_000	0018C0	124		デビルプリンス	Devil Prince	r018_description
+r018_052_000	00193C	124		デビルプリンセス	Devil Princess	r018_description
+r018_053_000	0019B8	124		カゲ	Shadow	r018_description
+r018_054_000	001A34	124		デビルロード	Devil Lord	r018_description
+r018_055_000	001AB0	124		食材：モグラのもも肉	Ingredient: Mole Thigh	r018_description
+r018_056_000	001B2C	124		食材：ペリカンの手羽先	Ingredient: Pelican Wing Tips	r018_description
+r018_057_000	001BA8	124		アイテム：トカゲダケ　トカゲのもも肉	Item: Lizard Shroom, Lizard Thigh	r018_description
+r018_058_000	001C24	124		アイテム：イモムシの肉　　　　　　　　　食材：サツマイモ	Item: Tuberpillar Meat\Ingredient: Sweet Potato	r018_description
+r018_059_000	001CA0	124		食材：ジャンボチェリー	Ingredient: Jumbo Cherry	r018_description
+r018_060_000	001D1C	124		ダルマ	Tumbler Doll	r018_description
+r018_061_000	001D98	124		ヒダルマ	Burning Doll	r018_description
+r018_062_000	001E14	124		ユキダルマ	Snowman	r018_description
+r018_063_000	001E90	124		武器：眠りの杖　　　　　　　　　　　　　防具：メイジローブ　　　　　　　　　　　アイテム：魔法の薬	Weapon: Sleep Staff\Armor: Mage Robe\Item: Magic Potion	r018_description
+r018_064_000	001F0C	124		メイドール	Maidoll	r018_description
+r018_065_000	001F88	124		ワービートル	Warbeetle	r018_description
+r018_066_000	002004	124		武器：ランバーアックス　　　　　　　　　防具：ランバーキャップ　力のジャケット	Weapon: Lumber Axe\Armor: Lumber Cap, Power Jacket	r018_description
+r018_067_000	002080	124		武器：カタナ　　　　　　　　　　　　　　防具：侍の烏帽子　侍の鎧	Weapon: Katana\Armor: Samurai Eboshi, Samurai Armor	r018_description
+r018_068_000	0020FC	124		☆ウエストエンドの迷宮で天下統一を狙っているワーウルフ。	☆ A werewolf in the West End dungeon, out to unify the realm.	r018_description
+r018_069_000	002178	124		アクマノサイコロ	Demon Dice	r018_description
+r018_070_000	0021F4	124		マホウノタテ	Magic Shield	r018_description
+r018_071_000	002270	124		マホウノケン	Magic Sword	r018_description
+r018_072_000	0022EC	124		マホウノユミ	Magic Bow	r018_description
+r018_073_000	002368	124		ジゴクノサケビ	Scream of Hell	r018_description
+r018_074_000	0023E4	124		デタラメ	Nonsense	r018_description
+r018_075_000	002460	124		武器：死の杖　　　　　　　　　　　　　　防具：死後のフード　死霊のローブ　　　　アイテム：鏡の紋章’	Weapon: Staff of Death\Armor: Afterlife Hood, Undead Robe\Item: Mirror Crest’	r018_description
+r018_076_000	0024DC	124		ドロヌマ	Quagmire	r018_description
+r018_077_000	002558	124		ヒトツメオニ	One-Eyed Ogre	r018_description
+r018_078_000	0025D4	124		フレイムフラワー	Flame Flower	r018_description
+r018_079_000	002650	124		ミツメオニ	Three-Eyed Ogre	r018_description
+r018_080_000	0026CC	124		エレファントム	Elephantom	r018_description
+r018_081_000	002748	124		未定	Undecided	r018_description
+r018_082_000	0027C4	124		未定	Undecided	r018_description
+r018_083_000	002840	124		未定	Undecided	r018_description
+r018_084_000	0028BC	124		未定	Undecided	r018_description
+r018_085_000	002938	124		未定	Undecided	r018_description
+r018_086_000	0029B4	124		未定	Undecided	r018_description
+r018_087_000	002A30	124		未定	Undecided	r018_description
+r018_088_000	002AAC	124		未定	Undecided	r018_description
+r018_089_000	002B28	124		未定	Undecided	r018_description
+r018_090_000	002BA4	124		武器：ハルバード　　　　　　　　　　　　防具：ブラックヘルム　ブラックプレート　　　　黒鉄の盾　ブラックブーツ	Weapon: Halberd\Armor: Black Helm, Black Plate, Black Iron Shield, Black Boots	r018_description
+r018_091_000	002C20	124		武器：ファイアーマスター　　　　　　　　防具：炎のヘルム　ファイアープレート　　　　　炎の盾　炎のブーツ	Weapon: Fire Master\Armor: Flame Helm, Fire Plate, Flame Shield, Flame Boots	r018_description
+r018_092_000	002C9C	124		武器：ブリザードマスター　　　　　　　　防具：氷のヘルム　コールドプレート　　　　　　氷の盾　氷のブーツ	Weapon: Blizzard Master\Armor: Ice Helm, Cold Plate, Ice Shield, Ice Boots	r018_description
+r018_093_000	002D18	124		武器：ドレインスタッフ　　　　　　　　　防具：魔女のローブ　耐魔の指輪　　　　　アイテム：魔法の薬	Weapon: Drain Staff\Armor: Witch's Robe, Anti-Magic Ring\Item: Magic Potion	r018_description
+r018_094_000	002D94	124		武器：炎の杖　　　　　　　　　　　　　　防具：炎魔女のローブ　灼熱の指輪　　　　アイテム：魔法の薬　熱血の丸薬	Weapon: Flame Staff\Armor: Fire Witch Robe, Scorching Ring\Item: Magic Potion, Hot Blood Pill	r018_description
+r018_095_000	002E10	124		武器：吹雪の杖　　　　　　　　　　　　　防具：氷魔女のローブ　極寒の指輪　　　　アイテム：魔法の薬	Weapon: Blizzard Staff\Armor: Ice Witch Robe, Frigid Ring\Item: Magic Potion	r018_description
+r018_096_000	002E8C	124		武器：ランス　　　　　　　　　　　　　　防具：パワーカイト	Weapon: Lance\Armor: Power Kite	r018_description
+r018_097_000	002F08	124		アイテム：地獄犬の毛皮　地獄の紋章’　　食材：ジゴクイヌの肝	Item: Hellhound Pelt, Evil Crest’\Ingredient: Hellhound Liver	r018_description
+r018_098_000	002F84	124		防具：マンモスヘルム	Armor: Mammoth Helm	r018_description
+r018_099_000	003000	124		アイテム：緑竜のウロコ	Item: Green Dragon Scale	r018_description
+r018_100_000	00307C	124		アイテム：赤竜のウロコ	Item: Red Dragon Scale	r018_description
+r018_101_000	0030F8	124		アイテム：青竜のウロコ	Item: Blue Dragon Scale	r018_description
+r018_102_000	003174	124		武器：隠しナイフ　　　　　　　　　　　　防具：魔少女のリボン　エプロンドレス　　　　　ルビーの指輪　赤い靴	Weapon: Hidden Knife\Armor: Witch Girl Ribbon, Apron Dress, Ruby Ring, Red Shoes	r018_description
+r018_103_000	0031F0	124		武器：魔女の杖　　　　　　　　　　　　　防具：悪女のレオタード　ルビーの指輪　　　　　レザーブーツ	Weapon: Witch's Staff\Armor: Bad Girl Leotard, Ruby Ring, Leather Boots	r018_description
+r018_104_000	00326C	124		武器：蛇の弓　　　　　　　　　　　　　　防具：蛇の肩当て　蛇の指輪　　　　　　　アイテム：氷の魔弾	Weapon: Snake Bow\Armor: Snake Pauldrons, Snake Ring\Item: Ice Missile	r018_description
+r018_105_000	0032E8	124		☆サキュバスフィールドに住み着いた悪魔の女王。　　　　　　　　　　　　　　　　　防具：魔性のホルター	☆ A demon queen who made herself at home in Succubus Field.\Armor: Bewitching Halter	r018_description
+r018_106_000	003364	124		武器：キクイチモンジ　　　　　　　　　　防具：剣士の着物　切り裂きの指輪	Weapon: Kikuichimonji\Armor: Swordsman Kimono, Slasher Ring	r018_description
+r018_107_000	0033E0	124		防具：忍の頭巾　くノ一装束　必殺の指輪	Armor: Shinobi Hood, Kunoichi Garb, Killer Ring	r018_description
+r018_108_000	00345C	124		防具：雪女の帽子　雪のワンピース　　　　　　　雪の指輪　雪のブーツ　　　　　　　アイテム：氷結爆弾　白い勾玉	Armor: Snow Lady's Hat, Snow Dress, Snow Ring, Snow Boots\Item: Freeze Bomb, White Magatama	r018_description
+r018_109_000	0034D8	124		☆フーガの城に現れたニンジャ軍団の首領。武器：マサムネ	☆ Boss of the ninja army that showed up in Fugue's castle.\Weapon: Masamune	r018_description
+r018_110_000	003554	124		武器：エルフの弓　　　　　　　　　　　　防具：光のバンダナ　エルブンホルター　　　　　妖精の靴　妖精の指輪	Weapon: Elf Bow\Armor: Holy Bandana, Elven Halter, Fairy Shoes, Fairy Ring	r018_description
+r018_111_000	0035D0	124		武器：エルフの弓Ｆｉｒｅ　　　　　　　　防具：炎のバンダナ　ファイアーホルター　　　　妖精の靴　火の精の指輪	Weapon: Elf Bow (Fire)\Armor: Flame Bandana, Fire Halter, Fairy Shoes, Fire Sprite Ring	r018_description
+r018_112_000	00364C	124		武器：エルフの弓Ｉｃｅ　　　　　　　　　防具：氷のバンダナ　コールドホルター　　　　　妖精の靴　水の精の指輪	Weapon: Elf Bow (Ice)\Armor: Ice Bandana, Cold Halter, Fairy Shoes, Water Sprite Ring	r018_description
+r018_113_000	0036C8	124		☆世界の乗っ取りを狙う闇のエルフの女王。闇のエルフのくせに光の魔法を使う。　　　防具：光のドレス	☆ Dark elf queen out to take over the world. Uses holy magic. Some dark elf.\Armor: Holy Dress	r018_description
+r018_114_000	003744	124		武器：回復の杖　　　　　　　　　　　　　防具：光のフード　光のローブ　天使の指輪　　　光のパンプス	Weapon: Healing Staff\Armor: Holy Hood, Holy Robe, Angel Ring, Holy Pumps	r018_description
+r018_115_000	0037C0	124		武器：狼のレイピア　　　　　　　　　　　防具：バラのタキシード　狼の指輪　狼の靴アイテム：万能薬	Weapon: Wolf Rapier\Armor: Rose Tuxedo, Wolf Ring, Wolf Shoes\Item: Panacea	r018_description
+r018_116_000	00383C	124		武器：タイガーフォーク　　　　　　　　　防具：勇虎の戦帽　タイガーワンピース　　　　　タイガーリング	Weapon: Tiger Fork\Armor: Brave Tiger Hat, Tiger Dress, Tiger Ring	r018_description
+r018_117_000	0038B8	124		☆ただ地上にいるだけで人々の心を荒ませ、世界を混沌の破滅へと導く、最強最悪の　　プリンセス。	☆ The strongest, baddest princess ever. Just by walking the earth, she hardens hearts and drags the world to chaotic ruin.	r018_description
+r018_118_000	003934	124		未定	Undecided	r018_description
+r018_119_000	0039B0	124		未定	Undecided	r018_description
+r018_120_000	003A2C	124		防具：パイレーツキャップ　海賊ベスト　　　　　船乗りの靴	Armor: Pirate Cap, Pirate Vest, Sailor's Shoes	r018_description
+r018_121_000	003AA8	124		武器：カギ爪　　　　　　　　　　　　　　防具：パイレーツハット　海賊ベスト　　　　　　船乗りの靴	Weapon: Hook Claw\Armor: Pirate Hat, Pirate Vest, Sailor's Shoes	r018_description
+r018_122_000	003B24	124		武器：炎の弓　　　　　　　　　　　　　　防具：ファイアーコーン　炎のローブ　　　アイテム：炎の貫通弾	Weapon: Flame Bow\Armor: Pointy Fire Hat, Flame Robe\Item: Fire Piercer	r018_description
+r018_123_000	003BA0	124		武器：氷の弓　　　　　　　　　　　　　　防具：ブリザードコーン　氷のローブ　　　アイテム：氷の貫通弾	Weapon: Ice Bow\Armor: Pointy Blizzard Hat, Ice Robe\Item: Ice Piercer	r018_description
+r018_124_000	003C1C	124		防具：ガラスの指輪　銅の指輪　　　　　　食材：スライムの干物	Armor: Glass Ring, Copper Ring\Ingredient: Dried Slime	r018_description
+r018_125_000	003C98	124		防具：ルビーの指輪　蛇の指輪　銀の指輪　食材：火ライムの干物	Armor: Ruby Ring, Snake Ring, Silver Ring\Ingredient: Dried Firelime	r018_description
+r018_126_000	003D14	124		防具：サファイアの指輪　銀の指輪　　　　　　　金の指輪　　　　　　　　　　　　　食材：水ライムの干物	Armor: Sapphire Ring, Silver Ring, Gold Ring\Ingredient: Dried Waterlime	r018_description
+r018_127_000	003D90	124		防具：蛇の指輪　銀の指輪　金の指輪　　　　　　黒檀の指輪　　　　　　　　　　　　食材：ドクライムの干物	Armor: Snake Ring, Silver Ring, Gold Ring, Ebony Ring\Ingredient: Dried Venomlime	r018_description
+r018_128_000	003E0C	124		アイテム：クサムシの羽	Item: Grassbug Wing	r018_description
+r018_129_000	003E88	124		アイテム：ドクムシの羽	Item: Venombug Wing	r018_description
+r018_130_000	003F04	124		アイテム：ヒムシの羽	Item: Firebug Wing	r018_description
+r018_131_000	003F80	124		アイテム：ミズムシの羽	Item: Waterbug Wing	r018_description
+r018_132_000	003FFC	124		☆たかがザコモンスターのくせに世界征服を夢見ている。絶対無理。　　　　　　　　　武器：ショートソード	☆ A total small fry who dreams of world conquest. So not happening.\Weapon: Short Sword	r018_description
+r018_133_000	004078	124		☆何が楽しいのかいつも笑っているオバケ。防具：鈴の帽子	☆ A spook who's always laughing. At what? Beats me.\Armor: Bell Hat	r018_description
+r018_134_000	0040F4	124		☆魔物は経験値を貢ぐために生きているという常識も知らなかったゴブリン。　　　　　武器：クラブ	☆ A goblin who didn't even know that monsters live to hand over their EXP. Duh.\Weapon: Club	r018_description
+r018_135_000	004170	124		☆ほうっておくと「？」で画面を埋め尽くしてしまうスライム。　　　　　　　　　　　防具：ルビーの指輪	☆ Leave this slime alone and it'll fill the whole screen with "?"s.\Armor: Ruby Ring	r018_description
+r018_136_000	0041EC	124		☆強気なようで実は少々弱気なところのある戦士。　　　　　　　　　　　　　　　　　武器：シックル	☆ A warrior who acts tough but is really kind of a wimp.\Weapon: Sickle	r018_description
+r018_137_000	004268	124		☆わがまま娘よりは常識のある魔女。　　　武器：魔女の杖	☆ A witch with more common sense than a certain spoiled brat.\Weapon: Witch's Staff	r018_description
+r018_138_000	0042E4	124		☆熱い心の暴走が止まらない戦士。　　　　武器：ソードオブファイア　　　　　　　　防具：火戦士のヘルム	☆ A warrior whose fiery passion won't quit.\Weapon: Fire Sword\Armor: Fire Warrior Helm	r018_description
+r018_139_000	004360	124		☆世に魔道を広めんとする魔女らしい魔女。武器：炎の杖　　　　　　　　　　　　　　防具：闇のドレス	☆ A witchy witch out to spread sorcery.\Weapon: Flame Staff\Armor: Dark Dress	r018_description
+r018_140_000	0043DC	124		☆無口で照れ屋の戦士。　　　　　　　　　武器：ソードオブブリーズ　　　　　　　　防具：氷戦士のヘルム　霜柱の盾	☆ A bashful warrior of few words.\Weapon: Sword of Freeze\Armor: Ice Warrior Helm, Frost Shield	r018_description
+r018_141_000	004458	124		☆彼女の経験値は勇者への贈り物。　　　　武器：吹雪の杖　　　　　　　　　　　　　防具：耐寒の指輪	☆ Her EXP is a gift to the hero.\Weapon: Blizzard Staff\Armor: Anti-Ice Ring	r018_description
+r018_142_000	0044D4	124		☆苦味と青臭さのせいでみんなに嫌われ、　根性の曲がってしまったピーマン。　　　　アイテム：封印の札	☆ Everyone hated its bitter, grassy taste, so this pepper went rotten to the core.\Item: Seal Card	r018_description
+r018_143_000	004550	124		☆背中に奇妙なシイタケを生やしたトカゲ。アイテム：トカゲダケ　トカゲのもも肉	☆ A lizard with weird shiitake growing on its back.\Item: Lizard Shroom, Lizard Thigh	r018_description
+r018_144_000	0045CC	124		☆炎の魔物と言いながら炎属性を持たない、平凡でありきたりなパワーワン。　　　　　防具：火の粉の盾	☆ A "fire monster" with no fire element. A plain, garden-variety Power Wardog.\Armor: Ember Shield	r018_description
+r018_145_000	004648	124		☆炎のスライムは本当は「火ライム」と言うのでは。　　　　　　　　　　　　　　　　防具：耐炎の指輪	☆ A Fiery Slime? Shouldn't that really be called a "Firelime"?\Armor: Anti-Fire Ring	r018_description
+r018_146_000	0046C4	124		☆戦う熱い気持ちを斧にこめた、恐竜人間の王者（自称）。　　　　　　　　　　　　　武器：ファイアーアックス	☆ King of dinosaur people (self-proclaimed). Swings an axe full of burning spirit.\Weapon: Fire Axe	r018_description
+r018_147_000	004740	124		☆「武器ちょうだい」って言ったのに薬しか出してくれなかった魔道士。　　　　　　　アイテム：万能薬	☆ I said, "Gimme a weapon," and all this wizard coughed up was medicine.\Item: Panacea	r018_description

@@ -1,17 +1,17 @@
 id	offset	bytes	speaker	jp	en	box
-m044_000	000050	36		ロードしてんのよ。少し待ちなさい。		loading
-m044_001	000074	36		読み込み中よ。ちょっと待ちなさい。		loading
-m044_002	000098	34		Ｎｏｗ　Ｌｏａｄｉｎｇだってば。		loading
-m044_003	0000BA	34		読み込み中だって言ってるでしょ。		loading
-m044_004	0000DC	32		読み込む時間ぐらい待てるわね？		loading
-m044_005	0000FC	40		読み込む時間も待てない奴は火あぶりよ。		loading
-m044_006	000124	42		ロードが長いとか言ったらひっぱたくわよ。		loading
-m044_007	00014E	40		ロード中でもあたしを見つめていなさい。		loading
-m044_008	000176	40		ロードを待てないほど短気じゃないわね？		loading
-m044_009	00019E	36		読み込む間ぐらいじっとしてなさい。		loading
-m044_010	0001C2	34		ロードを待つのもあんたの人生よ。		loading
-m044_011	0001E4	36		読み込む時間も待てない男は嫌いよ。		loading
-m044_012	000208	42		ロード中だからってあくびすんじゃないわよ		loading
-m044_013	000232	42		ロード中よ。人生振り返りながら待ちなさい		loading
-m044_014	00025C	42		ロード中よ。あたしを見ながら待ちなさい。		loading
-m044_015	000286	42		ロード中よ。体操でもしながら待ちなさい。		loading
+m044_000	000050	36		ロードしてんのよ。少し待ちなさい。	I'm loading here. Hold on a sec.	loading
+m044_001	000074	36		読み込み中よ。ちょっと待ちなさい。	It's reading data. Just wait a bit, okay?	loading
+m044_002	000098	34		Ｎｏｗ　Ｌｏａｄｉｎｇだってば。	Hel-lo? It's "Now Loading," I said!	loading
+m044_003	0000BA	34		読み込み中だって言ってるでしょ。	I told you, it's loading. Duh.	loading
+m044_004	0000DC	32		読み込む時間ぐらい待てるわね？	You can wait till I'm done loading, right?	loading
+m044_005	0000FC	40		読み込む時間も待てない奴は火あぶりよ。	Can't wait while I load? Burn at the stake!	loading
+m044_006	000124	42		ロードが長いとか言ったらひっぱたくわよ。	Say loading's slow and I'll slap you.	loading
+m044_007	00014E	40		ロード中でもあたしを見つめていなさい。	Keep gazing at me, even while it loads.	loading
+m044_008	000176	40		ロードを待てないほど短気じゃないわね？	You're not too impatient to wait, are you?	loading
+m044_009	00019E	36		読み込む間ぐらいじっとしてなさい。	Sit still while it loads, would you?	loading
+m044_010	0001C2	34		ロードを待つのもあんたの人生よ。	Waiting for loads is part of your life, too.	loading
+m044_011	0001E4	36		読み込む時間も待てない男は嫌いよ。	I hate guys who can't wait while I load.	loading
+m044_012	000208	42		ロード中だからってあくびすんじゃないわよ	Loading is no excuse to yawn, you know!	loading
+m044_013	000232	42		ロード中よ。人生振り返りながら待ちなさい	Loading. Look back on your life and wait.	loading
+m044_014	00025C	42		ロード中よ。あたしを見ながら待ちなさい。	Loading. Gaze at me while you wait.	loading
+m044_015	000286	42		ロード中よ。体操でもしながら待ちなさい。	Loading. Do some exercises while you wait.	loading

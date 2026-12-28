@@ -1,0 +1,246 @@
+"""English text: from the `en` column of script/*.tsv to the strings the game reads, and the English build.
+
+`en` holds paragraphs, not laid-out lines. compose() wraps them for the row's window:
+- event dialogue: `[Name]` starts a speaker (tbl/speakers.tsv maps the Japanese names); text is wrapped to 348 px
+  and paged three lines at a time. `\\` forces a line break.
+- record names become one string token, record descriptions one token per word (tools/strtokens.py), so the game's
+  own per-character wrapping breaks lines between words.
+- message tables and system strings are written as they are.
+"""
+import re
+from functools import cache
+from pathlib import Path
+
+import build
+import dtbl
+import extract
+import fontbin
+import insert
+import layout
+import strtokens
+
+SCRIPT = build.ROOT / "script"
+BOXES = build.ROOT / "docs/boxes.tsv"
+FONT_PATHS = ("FONT/FONT.BIN.GZ", extract.FIRST + "006_FONT.BIN")
+SPEAKER = re.compile(r"%X0004%n(.*?)%X0108\\?")
+TAG = re.compile(r"\[([^\]]*)\]\s*")  # [] is a speech without a name, as the hero's in battle talk
+CONTROL = re.compile(r"%[CTws][0-9]{3}")
+STYLE_GROUP = {1: "dialogue", 3: "dungeon", 7: "narration"}
+PAGE = 3
+TEXT_X = 108
+NARROW, SCALE = 0xA000, 0.68 # condensed letters, for UTF-16 text that is too wide for its window
+WIDE_NAME = 161  # wider names get a line of their own
+NAME_COLOUR = "%C006"  # the quote marks of the original are gone, so the colour separates name and speech
+NO_NAME = f"%X0004%n%X{TEXT_X:04}"
+SIGN, SIGN_WIDTH = re.compile(r"\\?　　"), 240  # signs that the original centres with full-width spaces
+BLANK = "{blank}"  # counter words after a number: nothing in English
+WORDS = ("_description", "_source")
+
+
+@cache
+def speakers():
+    rows = (build.ROOT / "tbl/speakers.tsv").read_text(encoding="utf8").splitlines()[1:]
+    return dict(row.split("\t")[:2] for row in rows)
+
+
+@cache
+def boxes():
+    """{group: (px, lines per page)}"""
+    out = {}
+    for line in BOXES.read_text(encoding="utf8").splitlines()[1:]:
+        group, _, width, _, note = line.split("\t")
+        out[group] = int(width), int(note.split()[0])
+    return out
+
+
+@cache
+def font():
+    return fontbin.Font(fontbin.Font().condensed(NARROW, SCALE))
+
+
+def narrow(text):
+    """The same text in the condensed letters. The backslash stays: it is a line break."""
+    return "".join(chr(NARROW + ord(c) - 0x20) if "!" <= c <= "~" and c != "\\" else c for c in text)
+
+
+def limits(row):
+    """[(group, px, lines)] of every window the row is shown in, tightest first."""
+    return sorted(((g, *boxes()[g]) for g in layout.groups(row["id"], row["box"], row["jp"])), key=lambda x: x[1])
+
+
+def fitted(text, row):
+    """One-line UTF-16 text, condensed when its tightest window needs it."""
+    limit = limits(row)[0][1]
+    return "".join(narrow(t) if width(t) > limit and "%" not in t else t for t in re.split(r"(\{lf\}|\\)", text))
+
+
+def read_rows():
+    """{id: row dict} of every translatable row, in file order."""
+    out = {}
+    for file in sorted(SCRIPT.glob("[emrsx]*.tsv")) + [SCRIPT / "system.tsv"]:
+        lines = file.read_text(encoding="utf8").splitlines()
+        head = lines[0].split("\t")
+        if "jp" not in head or "id" not in head:
+            continue
+        for line in lines[1:]:
+            row = dict(zip(head, line.split("\t"), strict=True))
+            out[row["id"]] = row
+    return out
+
+
+def jp_view(jp):
+    """The Japanese with the same [Name] tags the English uses."""
+    return SPEAKER.sub(lambda m: f"[{speakers()[m[1]]}]", jp)
+
+
+def width(text):
+    """Pixels on one line; control codes draw nothing, a name slot counts as five wide cells."""
+    text = re.sub(r"%s[0-9]{3}", "Ｗ" * 5, text).replace(BLANK, " ")
+    return font().width(CONTROL.sub("", text))
+
+
+def wrap(text, limit):
+    """Lines no wider than limit. `\\` is a hard break, `\\\\` leaves a blank line."""
+    out = []
+    for part in text.split("\\"):
+        line = ""
+        for word in part.split(" "):
+            trial = f"{line} {word}" if line else word
+            if line and width(trial) > limit:
+                out.append(line)
+                line = word
+            else:
+                line = trial
+        out.append(line)
+    return out
+
+
+def segments(en):
+    """[(speaker or None, text)]"""
+    parts = TAG.split(en)
+    out = [(None, parts[0].strip(" "))] if parts[0].strip(" ") else []
+    return out + [(parts[i], parts[i + 1].strip(" ")) for i in range(1, len(parts), 2)]
+
+
+def style(row):
+    return layout.styles()[row["id"]]
+
+
+def column(name):
+    """Where a speech starts: x108, or just right of a name wider than the original's column."""
+    w = width(name)
+    return TEXT_X if w <= boxes()["speaker"][0] or w > WIDE_NAME else 4 + w + 6
+
+
+def pages(row, en):
+    """The lines of a dialogue row: [(speaker or None, line)], blank lines added so that a speech of up to three
+    lines never straddles two pages."""
+    limit, _ = boxes()[STYLE_GROUP[style(row)]]
+    lines = []
+    for name, text in segments(en):
+        body = wrap(text, limit - (column(name) - TEXT_X if name else 0))
+        if name and width(name) > WIDE_NAME:
+            body.insert(0, "")  # as in the original, a very long name has the first line to itself
+        used = len(lines) % PAGE
+        if used and used + len(body) > PAGE and (len(body) <= PAGE or used == PAGE - 1):
+            lines += [(None, "")] * (PAGE - used)
+        lines += [(name if not i else None, line) for i, line in enumerate(body)]
+    if SIGN.match(row["jp"]) or style(row) == 3 and "□□□" in row["jp"]:
+        lines = [(name, line if not line or line.startswith('"') else centred(line.strip(" "), min(limit, SIGN_WIDTH)))
+                 for name, line in lines]
+    return lines
+
+
+def centred(line, across):
+    return " " * max(0, round((across - width(line)) / 2 / width(" "))) + line
+
+
+def compose(row, en=None):
+    """The game string of a row, without tokens."""
+    en = row["en"] if en is None else en
+    if row["box"] != "dialogue":
+        return en
+    tail = re.search(r"\\*$", row["jp"])[0]
+    lines = [(f"{NAME_COLOUR}%X0004%n{name}%C000%X{column(name):04}" if name else NO_NAME if name == "" else "") + line
+             for name, line in pages(row, en)]
+    return "\\".join(lines) + tail
+
+
+def compose_jp(row):
+    """The original's lines, without the line breaks that only end the message."""
+    return row["jp"].strip("\\").split("\\")
+
+
+def capacity(key, box):
+    """Tokens a record field holds."""
+    start = int(key.split("_")[2])
+    size = next(size for at, size, _ in dtbl.FIELDS[int(key[1:4])][1:] if at == start)
+    return size // 2 - 1
+
+
+def overflow(row, en):
+    """The windows a record description does not fit: the game wraps it by words in each one."""
+    return [g for g, px, rows in limits(row) if len(wrap(en, px - 2)) > rows]
+
+
+def tokenise(row, pool):
+    """A record field: whole names as one token, descriptions as one token per word."""
+    en = row["en"]
+    if not row["box"].endswith(WORDS):
+        en = fitted(en, row)
+        return pool.token(en) if len(en) > 1 else en
+    if overflow(row, en):
+        en = narrow(en)
+    lines = [re.findall(r"\S+ ?", line) for line in en.split("\\")]
+    groups = limits(row)
+    if len(groups) == 1:  # one window: break the lines here, as the game's own limit can be wider than the drawn pane
+        broken = [re.findall(r"\S+ ?", line) for line in wrap(en, groups[0][1])]
+        if sum(map(len, broken)) + len(broken) - 1 <= capacity(row["id"], row["box"]):
+            lines = broken
+    return "\\".join("".join(pool.token(w) if len(w) > 1 else w for w in line) for line in lines)
+
+
+def encode(slot, row, pool):
+    row = {**row, "en": row["en"].replace(BLANK, " ")}
+    if slot.key.startswith("r"):
+        return tokenise(row, pool).encode(slot.encoding)
+    if slot.key.startswith("m"):
+        return fitted(row["en"], row).replace("{lf}", "\n").replace("{cr}", "\r").encode(slot.encoding)
+    return extract.codec(slot.encoding).encode(compose(row))
+
+
+def build_english(out, rows=None):
+    rows = rows or read_rows()
+    pool = strtokens.Pool(width)
+    leaves, system = {}, {}
+    for paths, data, slots in extract.sources():
+        for copy, path in enumerate(paths):
+            edits = {s.key: encode(s, rows[s.key], pool) for s in slots
+                     if s.key in rows and rows[s.key]["en"]}
+            if not edits and path != extract.ELF:
+                continue
+            body = insert.rebuild(paths[0], data, slots, edits)
+            if path == extract.ELF:
+                system["/PSP_GAME/SYSDIR/EBOOT.BIN"] = insert.sign(strtokens.patch_elf(body))
+            elif path == extract.SFO:
+                system["/PSP_GAME/PARAM.SFO"] = body
+            else:
+                leaves[path] = body
+    fonts = set(FONT_PATHS)
+    import gfx  # only the build needs it
+    import gfx_movie
+    system["/PSP_GAME/PIC0.PNG"] = gfx.picture()[2]
+    system["/PSP_GAME/USRDIR/MOVIE/ED.PMF"] = gfx_movie.movie()
+    redraw = gfx.Redraw()
+
+    def apply(path, raw):
+        if path in fonts:
+            fonts.remove(path)
+            return pool.write(fontbin.Font(raw).condensed(NARROW, SCALE))
+        return redraw(leaves.pop(path, raw))
+
+    build.build_image(Path(out), apply, system)
+    redraw.finish()
+    if fonts or leaves:
+        raise ValueError(f"unwritten: {fonts} {list(leaves)}")
+    print(f"{len(pool.strings)} string tokens, {pool.left} pool bytes left, signed EBOOT verified")

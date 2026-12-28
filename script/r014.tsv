@@ -1,61 +1,61 @@
 id	offset	bytes	speaker	jp	en	box
-r014_000_000	00000C	28		地形が気に入らない		r014_name
-r014_000_028	000028	84		今いる場所の地形を変えます		r014_description
-r014_001_000	000080	28		魔物やアイテム見つけたい		r014_name
-r014_001_028	00009C	84		○ボタンで辺りを探した時、魔物やアイテムが見つかるようになります		r014_description
-r014_002_000	0000F4	28		魔物レベル変えたーい		r014_name
-r014_002_028	000110	84		魔物のレベルを強くしたり{cr}弱くしたりします		r014_description
-r014_003_000	000168	28		もっとアイテム出してよ		r014_name
-r014_003_028	000184	84		魔物がアイテムを落としやすくなります{cr}　　（時間がたつとだんだん元に戻ります）		r014_description
-r014_004_000	0001DC	28		ビンボーは嫌いよ		r014_name
-r014_004_028	0001F8	84		魔物が落とすお金が増えます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）		r014_description
-r014_005_000	000250	28		経験値少なくない？		r014_name
-r014_005_028	00026C	84		魔物を倒して得られる経験値が増えます{cr}　　（時間がたつとだんだん元に戻ります）		r014_description
-r014_006_000	0002C4	28		クエストめんどくさーい		r014_name
-r014_006_028	0002E0	84		町の人のクエストを一つ解きます{cr}　　　　　（＊最大ＷＰが５下がります）		r014_description
-r014_007_000	000338	28		弱くする　レベル－１０		r014_name
-r014_007_028	000354	84		魔物のレベルを１０下げます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）		r014_description
-r014_008_000	0003AC	28		強くする　レベル＋１０		r014_name
-r014_008_028	0003C8	84		魔物のレベルを１０上げます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）		r014_description
-r014_011_000	000508	28		今日のあたしは熱いわよ		r014_name
-r014_011_028	000524	84		※闇専用：しばらくの間攻撃力が高まります（時間がたつとだんだん元に戻ります）		r014_description
-r014_012_000	00057C	28		あたしって太らない子だし		r014_name
-r014_012_028	000598	84		宿屋で好きなだけ食事ができます		r014_description
-r014_020_000	00091C	28		宝箱を開ける		r014_name
-r014_020_028	000938	84		宝箱をわがままで無理やり開けます		r014_description
-r014_021_000	000990	28		もっと魔物見つけたい		r014_name
-r014_021_028	0009AC	84		しばらくの間魔物が出現しやすくなります		r014_description
-r014_022_000	000A04	28		戦うのめんどくさーい		r014_name
-r014_022_028	000A20	84		しばらくの間敵と出会わなくなります		r014_description
-r014_028_000	000CBC	28		あたしが先よ		r014_name
-r014_028_028	000CD8	84		必ず先手を取れます		r014_description
-r014_029_000	000D30	28		あんたらじゃまよ		r014_name
-r014_029_028	000D4C	84		敵は全員逃げ出します。		r014_description
-r014_030_000	000DA4	28		準備するから待ちなさい		r014_name
-r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります		r014_description
-r014_033_000	000F00	28		あんたは動くな！		r014_name
-r014_033_028	000F1C	84		敵はマヒして動けなくなります		r014_description
-r014_034_000	000F74	28		あんたちょっと黙ってて！		r014_name
-r014_034_028	000F90	84		敵一匹が呪文を唱えられなくなります		r014_description
-r014_035_000	000FE8	28		みんな静かにしなさい！		r014_name
-r014_035_028	001004	84		敵全員が呪文を唱えられなくなります		r014_description
-r014_036_000	00105C	28		あんたは消えなさい！		r014_name
-r014_036_028	001078	84		敵は逃走します。ボスには効きません		r014_description
-r014_037_000	0010D0	28		あたしを一人にして！		r014_name
-r014_037_028	0010EC	84		敵は全員逃走します。ボスには効きません		r014_description
-r014_038_000	001144	28		暑苦しいのはキライよ		r014_name
-r014_038_028	001160	84		※闇専用：炎属性の魔物はみな逃げ出します		r014_description
-r014_039_000	0011B8	28		寒い奴はキライよ		r014_name
-r014_039_028	0011D4	84		※闇専用：氷属性の魔物はみな逃げ出します		r014_description
-r014_040_000	00122C	28		光属性って疲れるのよ		r014_name
-r014_040_028	001248	84		※闇専用：光属性の魔物はみな逃げ出します		r014_description
-r014_041_000	0012A0	28		暗い奴はキライよ		r014_name
-r014_041_028	0012BC	84		※闇専用：闇属性の魔物はみな逃げ出します		r014_description
-r014_042_000	001314	28		あんた、実は弱いでしょ		r014_name
-r014_042_028	001330	84		※闇専用：敵の攻撃力を下げます（ボスも有効）		r014_description
-r014_043_000	001388	28		あんたら半分でいいわよ		r014_name
-r014_043_028	0013A4	84		※闇専用：敵ＨＰ半減（戦闘中一回・ボスも有効）		r014_description
-r014_044_028	001418	84		※闇専用：敵のＨＰを半分にします（ボスも有効）		r014_description
-r014_052_000	00179C	28		今日稼いだ経験値が半分に		r014_name
-r014_053_000	001810	28		今持っているお金が半分に		r014_name
-r014_054_000	001884	28		どっちもヤダ		r014_name
+r014_000_000	00000C	28		地形が気に入らない	I hate this area!	r014_name
+r014_000_028	000028	84		今いる場所の地形を変えます	Changes the terrain of the place you're in	r014_description
+r014_001_000	000080	28		魔物やアイテム見つけたい	I wanna find stuff!	r014_name
+r014_001_028	00009C	84		○ボタンで辺りを探した時、魔物やアイテムが見つかるようになります	Lets you find monsters and items when you search with the ○ button	r014_description
+r014_002_000	0000F4	28		魔物レベル変えたーい	The monsters stink!	r014_name
+r014_002_028	000110	84		魔物のレベルを強くしたり{cr}弱くしたりします	Raises or lowers monster levels	r014_description
+r014_003_000	000168	28		もっとアイテム出してよ	Where're the items!?	r014_name
+r014_003_028	000184	84		魔物がアイテムを落としやすくなります{cr}　　（時間がたつとだんだん元に戻ります）	Monsters drop items more often (wears off over time)	r014_description
+r014_004_000	0001DC	28		ビンボーは嫌いよ	I hate being poor!	r014_name
+r014_004_028	0001F8	84		魔物が落とすお金が増えます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）	Monsters drop more money (wears off over time)	r014_description
+r014_005_000	000250	28		経験値少なくない？	Gimme more EXP!	r014_name
+r014_005_028	00026C	84		魔物を倒して得られる経験値が増えます{cr}　　（時間がたつとだんだん元に戻ります）	Monsters give more EXP when beaten (wears off over time)	r014_description
+r014_006_000	0002C4	28		クエストめんどくさーい	Quests are annoying!	r014_name
+r014_006_028	0002E0	84		町の人のクエストを一つ解きます{cr}　　　　　（＊最大ＷＰが５下がります）	Solves one townsperson's quest (*Max PP drops by 5)	r014_description
+r014_007_000	000338	28		弱くする　レベル－１０	Weaker: Level -10	r014_name
+r014_007_028	000354	84		魔物のレベルを１０下げます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）	Lowers monster levels by 10 (wears off over time)	r014_description
+r014_008_000	0003AC	28		強くする　レベル＋１０	Stronger: Level +10	r014_name
+r014_008_028	0003C8	84		魔物のレベルを１０上げます{cr}　　　　　　　（時間がたつとだんだん元に戻ります）	Raises monster levels by 10 (wears off over time)	r014_description
+r014_011_000	000508	28		今日のあたしは熱いわよ	I'm hot stuff today!	r014_name
+r014_011_028	000524	84		※闇専用：しばらくの間攻撃力が高まります（時間がたつとだんだん元に戻ります）	※Dark only: Raises attack for a while (wears off over time)	r014_description
+r014_012_000	00057C	28		あたしって太らない子だし	I never gain weight!	r014_name
+r014_012_028	000598	84		宿屋で好きなだけ食事ができます	Lets you eat all you want at the inn	r014_description
+r014_020_000	00091C	28		宝箱を開ける	Open the chest!	r014_name
+r014_020_028	000938	84		宝箱をわがままで無理やり開けます	Forces a treasure chest open with a Pout	r014_description
+r014_021_000	000990	28		もっと魔物見つけたい	I want more monsters!	r014_name
+r014_021_028	0009AC	84		しばらくの間魔物が出現しやすくなります	Monsters appear more often for a while	r014_description
+r014_022_000	000A04	28		戦うのめんどくさーい	Fighting's annoying!	r014_name
+r014_022_028	000A20	84		しばらくの間敵と出会わなくなります	You won't run into enemies for a while	r014_description
+r014_028_000	000CBC	28		あたしが先よ	Ladies first!	r014_name
+r014_028_028	000CD8	84		必ず先手を取れます	You always get to go first	r014_description
+r014_029_000	000D30	28		あんたらじゃまよ	Get lost!	r014_name
+r014_029_028	000D4C	84		敵は全員逃げ出します。	All enemies run away.	r014_description
+r014_030_000	000DA4	28		準備するから待ちなさい	Wait till I'm ready!	r014_name
+r014_030_028	000DC0	84		※闇専用：戦闘の最初のターン、わがまま言い放題になります	※Dark only: Pout all you want on the first turn of battle	r014_description
+r014_033_000	000F00	28		あんたは動くな！	Hey, stand still!	r014_name
+r014_033_028	000F1C	84		敵はマヒして動けなくなります	Enemies are paralyzed and can't move	r014_description
+r014_034_000	000F74	28		あんたちょっと黙ってて！	Shut up, would you?	r014_name
+r014_034_028	000F90	84		敵一匹が呪文を唱えられなくなります	One enemy can't cast spells	r014_description
+r014_035_000	000FE8	28		みんな静かにしなさい！	Everybody, hush!	r014_name
+r014_035_028	001004	84		敵全員が呪文を唱えられなくなります	Stops all enemies from casting spells	r014_description
+r014_036_000	00105C	28		あんたは消えなさい！	You there, vanish!	r014_name
+r014_036_028	001078	84		敵は逃走します。ボスには効きません	An enemy runs away. Doesn't work on bosses	r014_description
+r014_037_000	0010D0	28		あたしを一人にして！	Leave me alone!	r014_name
+r014_037_028	0010EC	84		敵は全員逃走します。ボスには効きません	All enemies run away. Doesn't work on bosses	r014_description
+r014_038_000	001144	28		暑苦しいのはキライよ	I hate hotheads!	r014_name
+r014_038_028	001160	84		※闇専用：炎属性の魔物はみな逃げ出します	※Dark only: All fire monsters run away	r014_description
+r014_039_000	0011B8	28		寒い奴はキライよ	I hate cold fish!	r014_name
+r014_039_028	0011D4	84		※闇専用：氷属性の魔物はみな逃げ出します	※Dark only: All ice monsters run away	r014_description
+r014_040_000	00122C	28		光属性って疲れるのよ	Holy stuff tires me!	r014_name
+r014_040_028	001248	84		※闇専用：光属性の魔物はみな逃げ出します	※Dark only: All holy monsters run away	r014_description
+r014_041_000	0012A0	28		暗い奴はキライよ	I hate gloomy types!	r014_name
+r014_041_028	0012BC	84		※闇専用：闇属性の魔物はみな逃げ出します	※Dark only: All dark monsters run away	r014_description
+r014_042_000	001314	28		あんた、実は弱いでしょ	You're really a wimp!	r014_name
+r014_042_028	001330	84		※闇専用：敵の攻撃力を下げます（ボスも有効）	※Dark only: Lowers enemy attack (works on bosses too)	r014_description
+r014_043_000	001388	28		あんたら半分でいいわよ	Half of you will do!	r014_name
+r014_043_028	0013A4	84		※闇専用：敵ＨＰ半減（戦闘中一回・ボスも有効）	※Dark only: Halves enemy HP (once per battle, works on bosses too)	r014_description
+r014_044_028	001418	84		※闇専用：敵のＨＰを半分にします（ボスも有効）	※Dark only: Cuts enemy HP in half (works on bosses too)	r014_description
+r014_052_000	00179C	28		今日稼いだ経験値が半分に	Halve today's EXP	r014_name
+r014_053_000	001810	28		今持っているお金が半分に	Halve my money	r014_name
+r014_054_000	001884	28		どっちもヤダ	No to both!	r014_name

@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STEPS = [
     [sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"],
+    [sys.executable, "-X", "utf8", "tools/batches.py", "lint"],
 ]
 
 if __name__ == "__main__":

@@ -1,0 +1,35 @@
+# String tokens, word wrap and condensed letters
+
+Code: `tools/strtokens.py` (EBOOT hooks and pool), `tools/english.py` (what is tokenised), `tools/fontbin.py`
+(`condensed`). Proof shots: `work/qa/pilot/`, cold boots of a sample build.
+
+## Why
+Record tables (items, monsters, spells ...) have fixed fields of 9 to 121 UTF-16 units, and the game wraps their
+descriptions by character. Both rule out full English. The files keep their size and layout.
+
+## Tokens
+- A private-use character U+E000+n stands for a whole string. Fields hold one token (names) or one token per word
+  (descriptions, the word with its trailing space).
+- The strings are in FONT.BIN's glyph offset table (0x44, 65,536 u32), in the entries of characters the game never
+  draws: U+A060-DFFF and U+3400-4DFF, about 90 KB. An entry is the width in pixels (u32), the UTF-16 text, a zero,
+  padding to 4 bytes. The token's own table entry holds the offset of its pool entry.
+- The font loader (0x08896680) adds the font's address to every nonzero u32 of the table, pool words included. The
+  stub subtracts it again.
+- Three entry points expand tokens into a stack buffer (500 units) before running the original code: blit 0x08896C58,
+  line measure 0x0889723C, text measure 0x0889732C. Their first two instructions become `j stub; nop`.
+- The stubs live at 0x088C0000, inside the JIS to UTF-16 table (0x088A4E0C), at indexes no JIS X 0208 code reaches.
+  `patch_elf` stops if that range isn't zero.
+
+## Word wrap
+0x0881B0CC compares the pen (state+8) with the limit (state+0x38, 16 px short of the pane) before each character. For
+a token the hook adds the word's width, less 14 px (`SLACK`: 16 + the 8 px space - 10 px that keep ink off the border).
+
+## Condensed letters
+U+A000-A05F are the ASCII glyphs at 68 percent width, appended to the font. `english.fitted` and `english.tokenise`
+use them for record names, descriptions and message-table lines that are too wide for the tightest window they are
+shown in. Event text (Shift-JIS) can't use them.
+
+## Event dialogue
+`english.compose` wraps to 348 px and pages by three lines. The speaker's name is colour 6 (`%C006`), the speech colour
+0. Palette of `%C`: 0 white, 1 yellow, 2 white, 3 grey, 4 red, 5 green, 6 orange, 7 pink. The speech starts at x 108,
+or right of a wider name (`%X`); a name over 161 px gets a line of its own.

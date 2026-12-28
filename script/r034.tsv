@@ -1,65 +1,65 @@
 id	offset	bytes	speaker	jp	en	box
-r034_000_000	00000C	24		開始の町		r034_name
-r034_000_024	000024	16		開始の町		r034_short
-r034_001_000	000044	24		グラスタウン		r034_name
-r034_001_024	00005C	16		グラスタウン		r034_short
-r034_002_000	00007C	24		グレイブ村		r034_name
-r034_002_024	000094	16		グレイブ村		r034_short
-r034_003_000	0000B4	24		ファーム村		r034_name
-r034_003_024	0000CC	16		ファーム村		r034_short
-r034_004_000	0000EC	24		フラウ村		r034_name
-r034_004_024	000104	16		フラウ村		r034_short
-r034_005_000	000124	24		サキュバスフィールド		r034_name
-r034_005_024	00013C	16		サキュバスＦ		r034_short
-r034_011_000	000274	24		開始の町		r034_name
-r034_011_024	00028C	16		開始の町		r034_short
-r034_012_000	0002AC	24		ボンファイ村		r034_name
-r034_012_024	0002C4	16		ボンファイ村		r034_short
-r034_013_000	0002E4	24		ポートタウン		r034_name
-r034_013_024	0002FC	16		ポートタウン		r034_short
-r034_014_000	00031C	24		サンディキャンプ		r034_name
-r034_014_024	000334	16		サンディＣ		r034_short
-r034_015_000	000354	24		オアシス村		r034_name
-r034_015_024	00036C	16		オアシス村		r034_short
-r034_016_000	00038C	24		火の山		r034_name
-r034_016_024	0003A4	16		火の山		r034_short
-r034_017_000	0003C4	24		エルブンフィールド		r034_name
-r034_017_024	0003DC	16		エルブンＦ		r034_short
-r034_022_000	0004DC	24		開始の町		r034_name
-r034_022_024	0004F4	16		開始の町		r034_short
-r034_023_000	000514	24		マーシータウン		r034_name
-r034_023_024	00052C	16		マーシータウン		r034_short
-r034_024_000	00054C	24		ウエストエンド		r034_name
-r034_024_024	000564	16		ウエストエンド		r034_short
-r034_025_000	000584	24		スノーブランチ		r034_name
-r034_025_024	00059C	16		スノーブランチ		r034_short
-r034_026_000	0005BC	24		アイスフィールド		r034_name
-r034_026_024	0005D4	16		アイスＦ		r034_short
-r034_027_000	0005F4	24		北の村		r034_name
-r034_027_024	00060C	16		北の村		r034_short
-r034_028_000	00062C	24		幽霊森		r034_name
-r034_028_024	000644	16		幽霊森		r034_short
-r034_029_000	000664	24		雪女		r034_name
-r034_029_024	00067C	16		雪女		r034_short
-r034_030_000	00069C	24		フーガの国		r034_name
-r034_030_024	0006B4	16		フーガの国		r034_short
-r034_033_000	000744	24		開始の町		r034_name
-r034_033_024	00075C	16		開始の町		r034_short
-r034_034_000	00077C	24		アップルタウン		r034_name
-r034_034_024	000794	16		アップルタウン		r034_short
-r034_035_000	0007B4	24		マッシュルーム		r034_name
-r034_035_024	0007CC	16		マッシュルーム		r034_short
-r034_036_000	0007EC	24		ロスト		r034_name
-r034_036_024	000804	16		ロスト		r034_short
-r034_037_000	000824	24		チェリーポイント		r034_name
-r034_037_024	00083C	16		チェリーＰ		r034_short
-r034_038_000	00085C	24		ホーンテッド		r034_name
-r034_038_024	000874	16		ホーンテッド		r034_short
-r034_039_000	000894	24		終わりの村		r034_name
-r034_039_024	0008AC	16		終わりの村		r034_short
-r034_040_000	0008CC	24		賢者の森		r034_name
-r034_040_024	0008E4	16		賢者の森		r034_short
-r034_041_000	000904	24		地獄山		r034_name
-r034_041_024	00091C	16		地獄山		r034_short
-r034_042_000	00093C	24		カオスフィールド		r034_name
-r034_042_024	000954	16		カオスＦ		r034_short
+r034_000_000	00000C	24		開始の町	Starting Town	r034_name
+r034_000_024	000024	16		開始の町	Starting Town	r034_short
+r034_001_000	000044	24		グラスタウン	Grass Town	r034_name
+r034_001_024	00005C	16		グラスタウン	Grass Town	r034_short
+r034_002_000	00007C	24		グレイブ村	Grave Town	r034_name
+r034_002_024	000094	16		グレイブ村	Grave Town	r034_short
+r034_003_000	0000B4	24		ファーム村	Farm Town	r034_name
+r034_003_024	0000CC	16		ファーム村	Farm Town	r034_short
+r034_004_000	0000EC	24		フラウ村	Flower Town	r034_name
+r034_004_024	000104	16		フラウ村	Flower Town	r034_short
+r034_005_000	000124	24		サキュバスフィールド	Succubus Field	r034_name
+r034_005_024	00013C	16		サキュバスＦ	Succubus Field	r034_short
+r034_011_000	000274	24		開始の町	Starting Town	r034_name
+r034_011_024	00028C	16		開始の町	Starting Town	r034_short
+r034_012_000	0002AC	24		ボンファイ村	Bonfire Town	r034_name
+r034_012_024	0002C4	16		ボンファイ村	Bonfire Town	r034_short
+r034_013_000	0002E4	24		ポートタウン	Port Town	r034_name
+r034_013_024	0002FC	16		ポートタウン	Port Town	r034_short
+r034_014_000	00031C	24		サンディキャンプ	Sandy Camp	r034_name
+r034_014_024	000334	16		サンディＣ	Sandy Camp	r034_short
+r034_015_000	000354	24		オアシス村	Oasis Town	r034_name
+r034_015_024	00036C	16		オアシス村	Oasis Town	r034_short
+r034_016_000	00038C	24		火の山	Fire Mountain	r034_name
+r034_016_024	0003A4	16		火の山	Fire Mountain	r034_short
+r034_017_000	0003C4	24		エルブンフィールド	Elven Field	r034_name
+r034_017_024	0003DC	16		エルブンＦ	Elven Field	r034_short
+r034_022_000	0004DC	24		開始の町	Starting Town	r034_name
+r034_022_024	0004F4	16		開始の町	Starting Town	r034_short
+r034_023_000	000514	24		マーシータウン	Marsh Town	r034_name
+r034_023_024	00052C	16		マーシータウン	Marsh Town	r034_short
+r034_024_000	00054C	24		ウエストエンド	West End	r034_name
+r034_024_024	000564	16		ウエストエンド	West End	r034_short
+r034_025_000	000584	24		スノーブランチ	Snow Branch	r034_name
+r034_025_024	00059C	16		スノーブランチ	Snow Branch	r034_short
+r034_026_000	0005BC	24		アイスフィールド	Ice Field	r034_name
+r034_026_024	0005D4	16		アイスＦ	Ice Field	r034_short
+r034_027_000	0005F4	24		北の村	North Town	r034_name
+r034_027_024	00060C	16		北の村	North Town	r034_short
+r034_028_000	00062C	24		幽霊森	Ghost Forest	r034_name
+r034_028_024	000644	16		幽霊森	Ghost Forest	r034_short
+r034_029_000	000664	24		雪女	Snow Lady	r034_name
+r034_029_024	00067C	16		雪女	Snow Lady	r034_short
+r034_030_000	00069C	24		フーガの国	Country Fugue	r034_name
+r034_030_024	0006B4	16		フーガの国	Country Fugue	r034_short
+r034_033_000	000744	24		開始の町	Starting Town	r034_name
+r034_033_024	00075C	16		開始の町	Starting Town	r034_short
+r034_034_000	00077C	24		アップルタウン	Apple Town	r034_name
+r034_034_024	000794	16		アップルタウン	Apple Town	r034_short
+r034_035_000	0007B4	24		マッシュルーム	Mushroom Woods	r034_name
+r034_035_024	0007CC	16		マッシュルーム	Mushroom Woods	r034_short
+r034_036_000	0007EC	24		ロスト	Lost	r034_name
+r034_036_024	000804	16		ロスト	Lost	r034_short
+r034_037_000	000824	24		チェリーポイント	Cherry Point	r034_name
+r034_037_024	00083C	16		チェリーＰ	Cherry Point	r034_short
+r034_038_000	00085C	24		ホーンテッド	Haunted	r034_name
+r034_038_024	000874	16		ホーンテッド	Haunted	r034_short
+r034_039_000	000894	24		終わりの村	Endsville	r034_name
+r034_039_024	0008AC	16		終わりの村	Endsville	r034_short
+r034_040_000	0008CC	24		賢者の森	Sage Forest	r034_name
+r034_040_024	0008E4	16		賢者の森	Sage Forest	r034_short
+r034_041_000	000904	24		地獄山	Evil Mountain	r034_name
+r034_041_024	00091C	16		地獄山	Evil Mountain	r034_short
+r034_042_000	00093C	24		カオスフィールド	Chaos Field	r034_name
+r034_042_024	000954	16		カオスＦ	Chaos Field	r034_short
