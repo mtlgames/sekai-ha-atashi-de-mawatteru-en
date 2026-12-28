@@ -23,8 +23,9 @@ outside AT3, PMF and PRX, preserving those three formats and the rest of the dis
 - `USRDIR/ADD_DATA/FIRST.BIN` holds copies of ALL_TBL, MESS_TBL, ALL_CMP_RLS, dungeon data, FONT.BIN, EVENT.BIN,
   CARD.BIN and several texture packs. **Verified** byte-identical for the table members (235 of its 240 leaf files
   also exist elsewhere on the disc).
-- **Guess** (no path string in the EBOOT names SCR/, TABLE/, TABLE_SUB_JP/ or FONT/): the game reads those from
-  FIRST.BIN only. The build writes every copy anyway. Prove which copy is live with the marker build (phase 5).
+- **Observed in phase 5**: the title and field commands, record names, and events draw the parenthesized
+  IDs from FIRST.BIN. Square brackets mark the loose archive and braces mark PROG_MESS. This doesn't prove
+  that later paths never switch copies. Write all copies including both fonts. See [markers.md](markers.md).
 - Paths the EBOOT does open: FIRST.BIN, TITLE/, TOWN/TOWN_BACK.BIN, WMAP/, EVENT/EVENT2.BIN, FIELD/, BATTLE/,
   BATTLE_EN_PACK/, DUNGEON/ROOM_MDL*, MOVIE/, SOUND/, MODULE/.
 

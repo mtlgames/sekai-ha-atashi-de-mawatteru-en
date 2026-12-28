@@ -30,12 +30,13 @@ def replacements(edit):
     return files
 
 
-def build_image(out, edit):
+def build_image(out, edit, system=None):
     check_rom.check()
     if out.exists() and out.samefile(ROM):
         raise ValueError("output would overwrite the original dump")
     out.parent.mkdir(parents=True, exist_ok=True)
     files = replacements(edit)
+    files.update(system or {})
     iso9660.patch(ROM, out, files)
     print(f"{out}: {len(files)} files rebuilt")
 
@@ -43,8 +44,13 @@ def build_image(out, edit):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--marker", action="store_true", help="diagnostic IDs in every text slot")
     args = ap.parse_args()
-    build_image(args.out, lambda path, data: data)
+    if args.marker:
+        import marker
+        marker.build_markers(args.out)
+    else:
+        build_image(args.out, lambda path, data: data)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,55 @@
+#group	wrap	line_max	shot	note
+speaker	px	100	work/qa/marker/tour/viewer/portrait.png	1 Name starts at 4, body at 108. Leave 4 clear.
+dialogue	px	348	work/qa/marker/tour/viewer/pages.png	3 Style 1 at x110. Last-line arrow at x464. More pages on confirm.
+plain	px	348	work/qa/marker/tour/viewer/plain.png	3 Style 1 without speaker, same wrap even with X0004.
+dungeon	px	208	work/qa/marker/tour/viewer/dungeon.png	3 Style 3 centred yellow, x136 to 344.
+narration	px	432	work/qa/marker/tour/viewer/narration.png	1 Style 7 single row x18 to 450, arrow at 464. Page on confirm.
+choice	px	156	work/qa/marker/tour/viewer/choice.png	1 x162 to 318 inside 152..328, up to three options.
+title	px	96	work/qa/marker/smoke/final.png	1 Centred at 244 with pointer ending at 195.
+location	px	120	work/qa/marker/tour/fresh/map.png	1 Region plaque 0..160, allow 20 inset each side.
+town	px	132	work/qa/marker/tour/fresh/map.png	1 Red ribbon x280..438, also in arrival prompt.
+prompt	px	204	work/qa/marker/tour/fresh/fresh.png	1 Prompt x138 to 342, 2nd row reserved for destination or question.
+yesno	px	48	work/qa/marker/tour/fresh/fresh.png	1 Two button labels start at 224 and 303, ending before 352.
+gate	px	156	work/qa/marker/tour/field_gate/field_gate.png	1 Entry list x162..318, two rows.
+shoulder	px	64	work/qa/marker/tour/field_gate/field.png	1 L/R tabs 96 wide less icon and end caps.
+vital	px	34	work/qa/marker/tour/field_gate/field.png	1 HP/MP/WP at 386, reserve room before right-aligned value.
+buttons	px	80	work/qa/marker/tour/field_gate/field.png	1 Bottom strip x16..464 shared by up to four actions plus icons. Check sum.
+menu	px	80	work/qa/marker/tour/menu/menu.png	1 x50..130 in the six-command panel.
+system	px	52	work/qa/marker/tour/menu/system.png	1 x209..261 in the second panel.
+stat	px	84	work/qa/marker/tour/menu/equip.png	1 Equipment detail x298 to 382 before numbers, shared with shop.
+owner	px	64	work/qa/marker/tour/menu/equip.png	1 Following 80px player name in 168px header.
+gear_slot	px	40	work/qa/marker/tour/menu/equip.png	1 x42..82 before divider at 88.
+unit	px	16	work/qa/marker/tour/menu/status.png	1 One glyph between numbers or following money.
+list_label	px	48	work/qa/marker/tour/menu/items.png	1 Page heading x90..138 before index, includes count labels.
+help	px	432	work/qa/marker/tour/menu/menu.png	1 x18 to 450 at y240. Keep the button strip below clear.
+inventory	px	152	work/qa/marker/tour/menu/items.png	1 x50..202 in list, also x266..418 in detail heading.
+equipment	px	152	work/qa/marker/tour/menu/equip.png	1 Gear name x98..250, comparison heading x298..450.
+item_detail	px	152	work/qa/marker/tour/menu/items.png	4 10-cell pane x266..426, pitch 24. Pre-wrap.
+ability	px	196	work/qa/marker/tour/field_gate/square.png	1 x38..234 before WP.
+ability_detail	px	152	work/qa/marker/tour/field_gate/square.png	6 10-cell pane x304..464, pitch 24.
+spell	px	152	work/qa/marker/tour/spells/spells.png	1 Name x38..190, reserve 3 digits for cost ending at x242.
+quest	px	188	work/qa/marker/tour/quest_board/quest_board.png	1 x38..226 before progress.
+quest_header	px	192	work/qa/marker/tour/quest_board/quest_board.png	1 Header x38..230 before count.
+quest_source	px	152	work/qa/marker/tour/personal/source.png	2 Upper right x304..464 y16..64.
+quest_detail	px	152	work/qa/marker/tour/quest_board/quest_board.png	6 Lower right x304..464, y70..214.
+dish	px	152	work/qa/marker/tour/inn_food/inn_food.png	1 Meal name before price, also appears in order confirmation.
+food_detail	px	152	work/qa/marker/tour/inn_food/inn_food.png	3 Right column x308..468 from y154.
+shop_command	px	108	work/qa/marker/tour/bestiary/bestiary.png	1 Shorter secondary menu x50..158.
+shop_prompt	px	192	work/qa/marker/tour/buy/confirm.png	1 Speech balloon x50..242 above buttons, separate item heading.
+battle_help	px	352	work/qa/marker/tour/battle/right.png	1 Command hint x98..450 above button strip.
+battle_log	px	256	work/qa/marker/tour/battle/battle.png	3 Centre box x104..376, R17, allow right inset.
+battle_suffix	px	128	work/qa/marker/tour/battle/battle.png	1 After up to 128px monster name.
+battle_label	px	80	work/qa/marker/tour/battle/right.png	1 Short battle HUD field inside 96px panel.
+action	px	320	work/qa/marker/tour/battle/fight.png	1 Centred banner x64..416, 16 inset.
+monster	px	128	work/qa/marker/tour/battle/battle.png	1 Combat log x104, allow 128px suffix.
+bestiary	px	128	work/qa/marker/tour/known/known.png	1 Monster index x176..320, also x32..160 on model page.
+monster_detail	px	304	work/qa/marker/tour/known/detail.png	3 Triangle on model view. x80..400 with 16px margin on the right.
+catalog	px	144	work/qa/marker/tour/catalog/list.png	1 Type picker x176..320.
+catalog_item	px	144	work/qa/marker/tour/catalog/page.png	1 Book left column x34..178.
+catalog_detail	px	240	work/qa/marker/tour/goods/info.png	3 Right page x216..456 below divider at 160.
+default_name	px	80	work/qa/marker/tour/fresh/status.png	1 Status plaque x80..176 less caps. Five wide input cells.
+fragment	px	24	work/qa/marker/tour/menu/status.png	1 Short joining text between values. Retest composed strings.
+save_info	px	288	work/qa/marker/tour/fresh/reopen.png	1 PPSSPP save metadata x180..468.
+save_error	px	368	work/qa/marker/tour/error/error.png	3 System message utility between x40..440, reserve 16 on each side.
+loading	px	312	work/qa/marker/tour/loading/loading.png	1 Speech bubble x24..344 at y214, before the portrait.
+xmb	px	288	work/qa/marker/tour/fresh/reopen.png	1 Disc metadata. Use the same title budget as the firmware save entry.

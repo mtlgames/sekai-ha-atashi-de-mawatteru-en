@@ -4,6 +4,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/sekai-atashi_en.iso (checks the dump against `rom.sha1` first)
+- Markers:  `python -X utf8 tools/build.py --marker` then `docs/re/markers.md` for cold-boot shots and the width gate.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/sekai-atashi_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Scenes:   `python -X utf8 tools/debug/regen.py` (debug tool: every scene from a cold boot; `docs/re/debug.md`); any string: `tools/debug/viewer.py`

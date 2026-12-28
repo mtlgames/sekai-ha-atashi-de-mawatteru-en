@@ -50,7 +50,7 @@ W = number of operand words. Meanings marked ? are guesses.
 | 1E 1F 20 | 2 | thread flag bits |
 | 21 / 22 | 1 / 0 | set / clear speaker (voice or portrait?) |
 | 23 / 24 | 1 / 0 | set / restore a second speaker setting |
-| **25** | 1 + string | show message (word = window style: 1, 4, 5, 6) |
+| **25** | 1 + string | show message (observed window styles: 1, 3, 7) |
 | **26** | 3 x (string, word) | choice menu: text and branch offset of each |
 | 27 28 2A | 2 | give item / take item / pay money, with a failure branch |
 | 29 2B | 1 | item or screen commands? |
@@ -120,6 +120,6 @@ A message has the form `%X0004%n<name>%X0108「<text>」\`; the name column is 1
 English name must fit (widening it = changing `%X0108` in every message, which the rebuild allows).
 Original body lines are at most 34 full-width characters, almost all 22 or fewer.
 
-## Open
-- Font actually used by the message window (PGF via sceLibFont, or FONT/FONT.BIN bitmap): not determined.
-- On-screen line width and visible line count: measure in the emulator.
+## Measured
+See [markers.md](markers.md) for the FONT.BIN test and [boxes.tsv](../boxes.tsv) for widths. A plain
+style-1 line still wraps near 360 px with the cursor explicitly reset to x4. Keep the narrower budget.

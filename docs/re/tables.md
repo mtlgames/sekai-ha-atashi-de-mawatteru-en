@@ -16,9 +16,9 @@ The runtime may copy fewer bytes. Test before using the full span. Member 012 co
 at +44 after a nonzero word. Member 014 contains seven descriptions with CR. Member 003 is a five-byte
 binary record, despite a false hit from the old text heuristic.
 
-**Open for phase 5:** English does not fit 9-character names. Options: find each table's record stride in the
-EBOOT and widen it, or move the names to a new offset-indexed table read through a hook. D4 says engine work
-before abbreviating.
+**Phase 5:** the inventory draws 12 Latin characters in nine UTF-16 slots using paired glyphs in FONT.BIN
+([markers.md](markers.md)). Keep the stride. Test the actual pair inventory and other readers before
+relying on it across the translation. D4 says engine work before abbreviating.
 
 ## EBOOT strings (verified: scan of the decrypted ELF)
 - Shift-JIS default names アンジェラ and ピンク appear in three pairs at 0xE1064/0xE1070,

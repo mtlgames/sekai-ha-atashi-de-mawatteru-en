@@ -34,7 +34,37 @@ class Font:
         return w, h, x, y, adv, rows
 
     def width(self, text):
-        return sum(self.glyph(c)[4] for c in text if self.glyph(c))
+        return sum(self.data[self.table[ord(c)] + 4] for c in text if self.table[ord(c)])
+
+    def pairs(self, pairs):
+        """Build 16px or narrower UTF-16 ligatures in vacant private-use slots.
+
+        Scale each component separately to keep the join clear. Palette indices
+        are ordered transparent -> black outline -> white foreground.
+        """
+        if len(set(pairs.values())) != len(pairs):
+            raise ValueError("duplicate glyph destination")
+        out = bytearray(self.data)
+        for pair, char in pairs.items():
+            if (len(pair) != 2 or not all("!" <= c <= "~" for c in pair)
+                    or not 0xE000 <= ord(char) <= 0xF8FF or self.table[ord(char)]):
+                raise ValueError((pair, char))
+            advances = [self.width(c) for c in pair]
+            advance = min(16, sum(advances))
+            cut = round(advance * advances[0] / sum(advances))
+            pixels = bytearray(advance * 20 // 2)
+            for ch, start, stop in ((pair[0], 0, cut), (pair[1], cut, advance)):
+                width, height, _, y, _, rows = self.glyph(ch)
+                for r, row in enumerate(rows):
+                    for x in range(stop - start):
+                        # Average the source interval, with fractional edge coverage.
+                        span = stop - start
+                        value = round(sum(row[s // span] for s in range(x * width, (x+1) * width)) / width)
+                        p = (y + r) * advance + start + x
+                        pixels[p // 2] |= value << (4 * (p % 2))
+            struct.pack_into("<I", out, 0x44 + 4 * ord(char), len(out))
+            out.extend(bytes((advance, 20, 0, 0, advance, 0, 0, 0)) + pixels)
+        return bytes(out)
 
     def render(self, text):
         img = Image.new("RGBA", (self.width(text) + 16, 24), (90, 90, 90, 255))

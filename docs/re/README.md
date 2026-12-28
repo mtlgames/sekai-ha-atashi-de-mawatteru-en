@@ -12,10 +12,11 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| containers.md | archives, gzip, FIRST.BIN copies, free space, EBOOT | verified; live copy guessed |
+| containers.md | archives, gzip, FIRST.BIN copies, free space, EBOOT | verified on disc and sampled in game |
+| markers.md | phase 5 build, field limits, stress shots, font pairs | signed marker ISO in PPSSPP |
 | script.md | event script bytecode (Shift-JIS), offsets, control codes, box limits | verified from disassembly and roundtrip; messages and choices seen in the emulator (debug.md) |
 | tables.md | message and record tables, EBOOT strings | verified on disc, runtime limits pending |
 | extraction.md | TSVs, codecs, duplicate paths and coverage | verified by tests/test_extract.py |
 | font.md | FONT.BIN proportional font | verified |
-| graphics.md | every image and movie with text | verified by eye; marker tour still to come |
+| graphics.md | every image and movie with text | verified by eye, sampled on marker tour |
 | debug.md | debug tool: warp, string viewer, scene list, emulator facts | verified in the emulator |

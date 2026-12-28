@@ -3,7 +3,8 @@
 Method (**verified** by looking at every sheet): `gim.py scan work/unpacked` (4058 GIMs, 1122 unique),
 `tools/gimsheets.py` contact sheets, DXT5 town backgrounds decoded separately, `ffmpeg` frames of both movies,
 the disc PNGs and CARD.BIN's two PNGs. IDs are `work/gim/<ID>.gim`; `index.tsv` there lists every copy, and the
-build must write all copies. A marker-build tour (phase 5) still has to catch anything missed.
+build must write all copies. The phase-5 marker tour confirmed the title art, dinner header, shop sign
+and save icon remain independent of the text. Existing saves also retain the old player and metadata strings.
 
 ## Japanese to redraw (D5)
 | Where | ID | Text |

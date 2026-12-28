@@ -7,7 +7,11 @@
 - Glyph: 8-byte header (w, h, x offset, y offset, advance, 3 more), then w x h 4bpp pixels, no row padding.
 - 7601 glyphs, all 95 ASCII. Advances: `i` 5, `.` 5, space 8, `e` 11, `a` 12, `m` 14, `W` 15.
 
-So Latin text is already drawn proportionally and no VWF hack is needed. The ASCII glyphs are wide (about 11 px
-a letter, roughly 40 per 448 px line); narrowing them in FONT.BIN is the cheap way to gain room (phase 5).
+Keep the existing proportional alphabet. The glyph advance in the fifth byte matches the in-game stress
+lines. Use fullwidth ％ and ＼ for literal percent and backslash in messages. Their ASCII bytes are controls
+and the U+005C bitmap shows a yen sign. The torture shots include double spaces and both literal substitutes.
+
+The marker ISO appends three paired glyphs to both fonts and assigns them to previously empty U+E000..E002.
+This proves the UTF-16 inventory path uses FONT.BIN. See [markers.md](markers.md) for the limits.
 
 The PGF fonts (`FONT/*.PGF`, `MODULE/LIBFONT.PRX`) are for something else or unused (**guess**).
