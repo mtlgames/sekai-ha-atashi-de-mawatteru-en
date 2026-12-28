@@ -1,0 +1,4 @@
+# Cold boot to the title menu (logo skipped with Start)
+300 -
+6 start
+294 -
