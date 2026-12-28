@@ -1,0 +1,6 @@
+# after load.txt with the field save: enter Grass Town, past the mayor, to the town map
+300 -
+20 circle
+200 -
+20 circle
+200 -

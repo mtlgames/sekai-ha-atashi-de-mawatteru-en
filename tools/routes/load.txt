@@ -1,0 +1,19 @@
+# Cold boot -> Continue -> load the save in the memstick (--sav work/saves/<id>) -> world map, standing still
+300 -
+6 start
+294 -
+300 -
+6 start
+300 -
+30 down
+60 -
+30 circle
+120 -
+20 circle
+60 -
+20 left
+20 -
+20 circle
+240 -
+20 circle
+300 -
