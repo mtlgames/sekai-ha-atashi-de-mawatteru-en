@@ -2,12 +2,13 @@
 
     python -X utf8 tools/build.py [--out build/other.iso]
 
-Checks the dump against rom.sha1 first. replacements() returns {path in the ISO: new bytes}."""
+Checks the dump against rom.sha1 first. Leaf paths match arc.py x, relative to USRDIR."""
 import argparse
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import arc
 import check_rom
 import iso9660
 
@@ -16,19 +17,34 @@ ROM = ROOT / "rom" / "Sekai ha Atashi de Mawatteru.iso"
 OUT = ROOT / "build" / "sekai-atashi_en.iso"
 
 
-def replacements():
-    return {}
+def replacements(edit):
+    """Rebuild the same files arc.disc_leaves extracts, directly from the dump."""
+    files = {}
+    prefix = "/PSP_GAME/USRDIR/"
+    with ROM.open("rb") as disc:
+        for path, lba, size, _ in iso9660.listing(disc):
+            if not path.startswith(prefix) or path.upper().endswith(arc.MEDIA_SUFFIXES):
+                continue
+            disc.seek(lba * 2048)
+            files[path] = arc.repack(disc.read(size), path[len(prefix):], edit)
+    return files
+
+
+def build_image(out, edit):
+    check_rom.check()
+    if out.exists() and out.samefile(ROM):
+        raise ValueError("output would overwrite the original dump")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    files = replacements(edit)
+    iso9660.patch(ROM, out, files)
+    print(f"{out}: {len(files)} files rebuilt")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args()
-    check_rom.check()
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    files = replacements()
-    iso9660.patch(str(ROM), str(args.out), files)
-    print(f"{args.out}: {len(files)} files replaced")
+    build_image(args.out, lambda path, data: data)
 
 
 if __name__ == "__main__":

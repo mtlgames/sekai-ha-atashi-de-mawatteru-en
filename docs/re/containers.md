@@ -1,9 +1,23 @@
 # Containers, compression, free space
 
-## Archive format (verified: `tools/arc.py` walks every disc file; `tools/recon_check.py`)
-u32-LE member offsets padded to 16 bytes, then the members. Offset 0 ends the table. Members are often gzip
-(with the original file name in the gzip header) and may be archives again. Top-level `.BIN.GZ` files are one
-gzip stream holding an archive. `python -X utf8 tools/arc.py x work/unpacked` extracts everything.
+## Archive format (verified by `tests/test_identity.py` on the supported dump)
+Each of the 410 archives starts with u32-LE member offsets and a final offset equal to the archive length.
+Zeroes pad the table to the first member, sometimes with no padding at all. Repeated offsets are empty slots.
+Members and table use the same alignment. The largest common power of two dividing the offsets is 32 for
+404 archives, 16 for EVENT.BIN (both copies), EVENT2.BIN and VL.BIN, and 64 for TOWN_BACK.BIN and member 1
+of TITLE/ICON_TEX.BIN.GZ. These alignments reproduce every offset, including nested archives.
+
+The 1265 gzip streams have a filename of the form `<decimal inflated size>_<name>`. Top-level streams end
+at EOF. Nested streams have zero padding to the container alignment. The payload may itself be an archive.
+`arc.repack` inflates each stream, rebuilds the payload, writes the filename size, CRC and trailer size, and
+regenerates padding in the parent. It retains the original DEFLATE bytes when the rebuilt payload matches.
+For changed data it uses raw zlib level 9. Tests cover nested growth, alignment, empty slots and sibling data.
+Running changed assets in the game remains for phase 5.
+
+`python -X utf8 tools/arc.py x work/unpacked` extracts the 2675 leaves. The build reads the dump directly
+and calls `edit(path, data)` with the same USRDIR-relative paths. Each copy has its own path. Return bytes
+for each leaf. Raw members include their original padding. The ISO writer replaces all 492 USRDIR files
+outside AT3, PMF and PRX, preserving those three formats and the rest of the disc in place.
 
 ## Where the game reads from
 - `USRDIR/ADD_DATA/FIRST.BIN` holds copies of ALL_TBL, MESS_TBL, ALL_CMP_RLS, dungeon data, FONT.BIN, EVENT.BIN,

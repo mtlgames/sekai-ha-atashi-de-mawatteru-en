@@ -2,3 +2,4 @@ platform-psp.md: gim.py has no DXT decoder (GIM formats 8-10): to_rgba fails wit
 platform-psp.md: a title menu ignored 6-frame circle presses in PPSSPPHeadless (emu.py --mash); 30-frame holds in a route worked.
 platform-psp.md: after game.state.load in PPSSPPHeadless this game ignored every button press; boot cold and continue from an in-game save instead.
 emulator-qa.md: scene_states.py has no PSP path; a project regen.py with 16x9 grey thumbnails as scene proofs worked (sekai-ha-atashi tools/debug/regen.py).
+pipeline.md: zlib level 9 reproduced only 3 of 1265 original DEFLATE streams here. Keep the compressed bytes for unchanged payloads and rebuild size-prefixed gzip names, trailers and parent alignment.
