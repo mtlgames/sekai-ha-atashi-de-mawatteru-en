@@ -1,0 +1,420 @@
+id	offset	bytes	value	reason
+e09F984	09F984	66	%A%W255%X0308%Y0154%L04%R10%C002	layout controls
+e09FAA8	09FAA8	66	%A%W255%X0048%Y0046%L04%R11%C002	layout controls
+e09FAEC	09FAEC	66	%A%W255%X0048%Y0046%L04%R13%C002	layout controls
+e09FB30	09FB30	36	%X0004%s000%X0108	layout controls
+e09FB5C	09FB5C	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FBA0	09FBA0	12	%C004	layout controls
+e09FBAC	09FBAC	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FBF0	09FBF0	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FC34	09FC34	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FCA8	09FCA8	66	%A%W255%X0296%Y0142%L04%R10%C002	layout controls
+e09FCEC	09FCEC	66	%A%W255%X0296%Y0026%L04%R10%C002	layout controls
+e09FD30	09FD30	66	%A%W255%X0296%Y0142%L04%R10%C002	layout controls
+e09FDF8	09FDF8	66	%A%W255%X0016%Y0230%L04%R28%C002	layout controls
+e09FE5C	09FE5C	66	%A%W255%X0264%Y0142%L04%R10%C002	layout controls
+e09FEA0	09FEA0	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FEE4	09FEE4	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FF48	09FF48	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e09FFCC	09FFCC	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0A0010	0A0010	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0A0054	0A0054	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0A00B4	0A00B4	66	%A%W255%X0304%Y0070%L04%R10%C002	layout controls
+e0A00F8	0A00F8	76	%A%W255%X0304%Y0018%L04%R10%P020%C002	layout controls
+e0A0144	0A0144	76	%A%W255%X0304%Y0070%L04%R10%P060%C002	layout controls
+e0A0224	0A0224	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0A02A4	0A02A4	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0A02E8	0A02E8	66	%A%W255%X0304%Y0070%L04%R10%C002	layout controls
+e0A032C	0A032C	14	\%C004	layout controls
+e0A033C	0A033C	66	%A%W255%X0304%Y0070%L04%R10%C002	layout controls
+e0A0380	0A0380	66	%A%W255%X0304%Y0070%L04%R10%C002	layout controls
+e0A0B98	0A0B98	66	%A%W255%X0136%Y0110%L12%R13%C002	layout controls
+e0A0BF4	0A0BF4	66	%A%W255%X0016%Y0230%L00%R28%C002	layout controls
+e0E1000	0E1000	72	%A%F2%W255%X0224%Y0166%L04%R14%C002	layout controls
+e0E32D0	0E32D0	66	%A%W255%X0016%Y0230%L04%R28%C001	layout controls
+e0E3314	0E3314	66	%A%W255%X0304%Y0070%L04%R10%C001	layout controls
+e0E5790	0E5790	66	%A%W255%X0104%Y0096%L00%R17%C001	layout controls
+e0E57E4	0E57E4	66	%A%W255%X0096%Y0220%L02%R23%C001	layout controls
+e0E58A0	0E58A0	66	%A%W255%X0054%Y0146%L00%R16%C001	layout controls
+e0E77B4	0E77B4	66	%A%W255%X0080%Y0174%L00%R20%C002	layout controls
+s002_128EC	0128EC	4		empty
+s002_12A28	012A28	4		empty
+s002_12B5C	012B5C	4		empty
+s002_17C74	017C74	4		empty
+s002_17D18	017D18	4		empty
+s002_17DB0	017DB0	4		empty
+s002_25268	025268	4		empty
+s002_252FC	0252FC	4		empty
+s002_253F4	0253F4	4		empty
+s002_28D10	028D10	4		empty
+s002_28DA4	028DA4	4		empty
+s002_28E9C	028E9C	4		empty
+s002_2A94C	02A94C	4		empty
+s002_2A9E0	02A9E0	4		empty
+s002_2AAD8	02AAD8	4		empty
+s003_0D738	00D738	4		empty
+s003_1237C	01237C	4		empty
+s003_1B510	01B510	4		empty
+s003_23B78	023B78	4		empty
+s004_03C6C	003C6C	4		empty
+s004_03D24	003D24	4		empty
+s004_05BC4	005BC4	4		empty
+s004_05C7C	005C7C	4		empty
+s004_060F8	0060F8	4		empty
+s004_07C08	007C08	4		empty
+s004_0907C	00907C	4		empty
+s004_09134	009134	4		empty
+s004_0A7D8	00A7D8	4		empty
+s004_0BC30	00BC30	4		empty
+s004_0ECB8	00ECB8	4		empty
+s004_10848	010848	4		empty
+m036_000	0001F4	4		empty
+m036_110	000944	4		empty
+m036_111	000948	4		empty
+m036_112	00094C	4		empty
+m036_113	000950	4		empty
+m036_114	000954	4		empty
+m036_115	000958	4		empty
+m036_116	00095C	4		empty
+m036_117	000960	4		empty
+m036_118	000964	4		empty
+m036_119	000968	4		empty
+m036_120	00096C	4		empty
+m037_002	0001F0	4		empty
+m037_003	0001F4	4		empty
+m037_004	0001F8	4		empty
+m037_007	00021C	4		empty
+m037_008	000220	4		empty
+m037_009	000224	4		empty
+m037_014	000284	4		empty
+m037_019	0002E6	4		empty
+m037_022	00033E	4		empty
+m037_023	000342	4		empty
+m037_024	000346	4		empty
+m037_027	00039A	4		empty
+m037_028	00039E	4		empty
+m037_029	0003A2	4		empty
+m037_032	0003C2	4		empty
+m037_033	0003C6	4		empty
+m037_034	0003CA	4		empty
+m040_002	0000F8	4		empty
+m040_003	0000FC	4		empty
+m040_004	000100	4		empty
+m040_005	000104	4		empty
+m040_006	000108	4		empty
+m040_007	00010C	4		empty
+m040_011	000154	4		empty
+m040_013	000178	4		empty
+m040_017	0001D8	4		empty
+m040_019	000200	4		empty
+m040_020	000204	4		empty
+m040_021	000208	4		empty
+m040_025	000250	4		empty
+m040_026	000254	4		empty
+m040_035	0002EA	4		empty
+m040_037	00030A	4		empty
+m041_034	0004AC	4		empty
+m041_035	0004B0	4		empty
+m042_016	000128	142	ABCDEFGHIJKLNMOPQRSTUVWXYZ!?#&abcdefghijklnmopqrstuvwxyz+-/_0123456789	name-entry grid
+m042_017	0001B6	142	ÀÁÂÄÈÉÊËÌÍÎÏÒÓÔÖŒÙÚÛÜÇÑßàáâäèéêëìíîïòóôöœùúûüçñ¡¿€¢£                  	name-entry grid
+m042_018	000244	130	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわ　を　んぁぃぅぇぉっゃゅょ　゛゜ー＿	name-entry grid
+m042_019	0002C6	130	アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤ　ユ　ヨラリルレロワ　ヲ　ンァィゥェォッャュョ　゛゜ー＿	name-entry grid
+m042_020	000348	142	ＡＢＣＤＥＦＧＨＩＪＫＬＮＭＯＰＱＲＳＴＵＶＷＸＹＺ！？＃＆ａｂｃｄｅｆｇｈｉｊｋｌｎｍｏｐｑｒｓｔｕｖｗｘｙｚ＋－／＿０１２３４５６７８９	name-entry grid
+m043_004	0000E2	4		empty
+m043_005	0000E6	4		empty
+m043_006	0000EA	4		empty
+m043_007	0000EE	4		empty
+m043_008	0000F2	4		empty
+m043_009	0000F6	4		empty
+m043_010	0000FA	4		empty
+m043_011	0000FE	4		empty
+m043_012	000102	4		empty
+m043_013	000106	4		empty
+m043_014	00010A	4		empty
+m043_015	00010E	4		empty
+m043_016	000112	4		empty
+m043_017	000116	4		empty
+r000_044_036	001630	84	0	zero placeholder
+r000_045_036	0016B0	84	0	zero placeholder
+r005_012_004	0004F0	20	0	zero placeholder
+r005_012_024	000504	44	0	zero placeholder
+r005_013_004	000558	20	0	zero placeholder
+r005_013_024	00056C	44	0	zero placeholder
+r005_014_004	0005C0	20	0	zero placeholder
+r005_014_024	0005D4	44	0	zero placeholder
+r005_015_004	000628	20	0	zero placeholder
+r005_015_024	00063C	44	0	zero placeholder
+r005_016_004	000690	20	0	zero placeholder
+r005_016_024	0006A4	44	0	zero placeholder
+r005_017_004	0006F8	20	0	zero placeholder
+r005_017_024	00070C	44	0	zero placeholder
+r005_018_004	000760	20	0	zero placeholder
+r005_018_024	000774	44	0	zero placeholder
+r005_019_004	0007C8	20	0	zero placeholder
+r005_019_024	0007DC	44	0	zero placeholder
+r005_020_004	000830	20	0	zero placeholder
+r005_020_024	000844	44	0	zero placeholder
+r005_021_004	000898	20	0	zero placeholder
+r005_021_024	0008AC	44	0	zero placeholder
+r005_022_004	000900	20	0	zero placeholder
+r005_022_024	000914	44	0	zero placeholder
+r005_023_004	000968	20	0	zero placeholder
+r005_023_024	00097C	44	0	zero placeholder
+r005_024_004	0009D0	20	0	zero placeholder
+r005_024_024	0009E4	44	0	zero placeholder
+r005_025_004	000A38	20	0	zero placeholder
+r005_025_024	000A4C	44	0	zero placeholder
+r005_026_004	000AA0	20	0	zero placeholder
+r005_026_024	000AB4	44	0	zero placeholder
+r005_027_004	000B08	20	0	zero placeholder
+r005_027_024	000B1C	44	0	zero placeholder
+r005_028_004	000B70	20	0	zero placeholder
+r005_028_024	000B84	44	0	zero placeholder
+r005_029_004	000BD8	20	0	zero placeholder
+r005_029_024	000BEC	44	0	zero placeholder
+r005_058_004	0017A0	20	0	zero placeholder
+r005_058_024	0017B4	44	0	zero placeholder
+r005_059_004	001808	20	0	zero placeholder
+r005_059_024	00181C	44	0	zero placeholder
+r005_074_004	001E20	20	0	zero placeholder
+r005_074_024	001E34	44	0	zero placeholder
+r005_075_004	001E88	20	0	zero placeholder
+r005_075_024	001E9C	44	0	zero placeholder
+r005_076_004	001EF0	20	0	zero placeholder
+r005_076_024	001F04	44	0	zero placeholder
+r005_077_004	001F58	20	0	zero placeholder
+r005_077_024	001F6C	44	0	zero placeholder
+r005_078_004	001FC0	20	0	zero placeholder
+r005_078_024	001FD4	44	0	zero placeholder
+r005_079_004	002028	20	0	zero placeholder
+r005_079_024	00203C	44	0	zero placeholder
+r005_080_004	002090	20	0	zero placeholder
+r005_080_024	0020A4	44	0	zero placeholder
+r005_081_004	0020F8	20	0	zero placeholder
+r005_081_024	00210C	44	0	zero placeholder
+r005_082_004	002160	20	0	zero placeholder
+r005_082_024	002174	44	0	zero placeholder
+r005_083_004	0021C8	20	0	zero placeholder
+r005_083_024	0021DC	44	0	zero placeholder
+r005_084_004	002230	20	0	zero placeholder
+r005_084_024	002244	44	0	zero placeholder
+r005_085_004	002298	20	0	zero placeholder
+r005_085_024	0022AC	44	0	zero placeholder
+r005_086_004	002300	20	0	zero placeholder
+r005_086_024	002314	44	0	zero placeholder
+r005_087_004	002368	20	0	zero placeholder
+r005_087_024	00237C	44	0	zero placeholder
+r005_088_004	0023D0	20	0	zero placeholder
+r005_088_024	0023E4	44	0	zero placeholder
+r005_089_004	002438	20	0	zero placeholder
+r005_089_024	00244C	44	0	zero placeholder
+r005_116_004	002F30	20	0	zero placeholder
+r005_116_024	002F44	44	0	zero placeholder
+r005_117_004	002F98	20	0	zero placeholder
+r005_117_024	002FAC	44	0	zero placeholder
+r005_118_004	003000	20	0	zero placeholder
+r005_118_024	003014	44	0	zero placeholder
+r005_119_004	003068	20	0	zero placeholder
+r005_119_024	00307C	44	0	zero placeholder
+r005_148_004	003C30	20	0	zero placeholder
+r005_148_024	003C44	44	0	zero placeholder
+r005_149_004	003C98	20	0	zero placeholder
+r005_149_024	003CAC	44	0	zero placeholder
+r005_164_004	0042B0	20	0	zero placeholder
+r005_164_024	0042C4	44	0	zero placeholder
+r005_165_004	004318	20	0	zero placeholder
+r005_165_024	00432C	44	0	zero placeholder
+r005_166_004	004380	20	0	zero placeholder
+r005_166_024	004394	44	0	zero placeholder
+r005_167_004	0043E8	20	0	zero placeholder
+r005_167_024	0043FC	44	0	zero placeholder
+r005_168_004	004450	20	0	zero placeholder
+r005_168_024	004464	44	0	zero placeholder
+r005_169_004	0044B8	20	0	zero placeholder
+r005_169_024	0044CC	44	0	zero placeholder
+r005_170_004	004520	20	0	zero placeholder
+r005_170_024	004534	44	0	zero placeholder
+r005_171_004	004588	20	0	zero placeholder
+r005_171_024	00459C	44	0	zero placeholder
+r005_172_004	0045F0	20	0	zero placeholder
+r005_172_024	004604	44	0	zero placeholder
+r005_173_004	004658	20	0	zero placeholder
+r005_173_024	00466C	44	0	zero placeholder
+r005_174_004	0046C0	20	0	zero placeholder
+r005_174_024	0046D4	44	0	zero placeholder
+r005_175_004	004728	20	0	zero placeholder
+r005_175_024	00473C	44	0	zero placeholder
+r005_176_004	004790	20	0	zero placeholder
+r005_176_024	0047A4	44	0	zero placeholder
+r005_177_004	0047F8	20	0	zero placeholder
+r005_177_024	00480C	44	0	zero placeholder
+r005_178_004	004860	20	0	zero placeholder
+r005_178_024	004874	44	0	zero placeholder
+r005_179_004	0048C8	20	0	zero placeholder
+r005_179_024	0048DC	44	0	zero placeholder
+r005_208_004	005490	20	0	zero placeholder
+r005_208_024	0054A4	44	0	zero placeholder
+r005_209_004	0054F8	20	0	zero placeholder
+r005_209_024	00550C	44	0	zero placeholder
+r005_252_004	006670	20	0	zero placeholder
+r005_252_024	006684	44	0	zero placeholder
+r005_253_004	0066D8	20	0	zero placeholder
+r005_253_024	0066EC	44	0	zero placeholder
+r005_254_004	006740	20	0	zero placeholder
+r005_254_024	006754	44	0	zero placeholder
+r005_255_004	0067A8	20	0	zero placeholder
+r005_255_024	0067BC	44	0	zero placeholder
+r005_256_004	006810	20	0	zero placeholder
+r005_256_024	006824	44	0	zero placeholder
+r005_257_004	006878	20	0	zero placeholder
+r005_257_024	00688C	44	0	zero placeholder
+r005_258_004	0068E0	20	0	zero placeholder
+r005_258_024	0068F4	44	0	zero placeholder
+r005_259_004	006948	20	0	zero placeholder
+r005_259_024	00695C	44	0	zero placeholder
+r005_260_004	0069B0	20	0	zero placeholder
+r005_260_024	0069C4	44	0	zero placeholder
+r005_261_004	006A18	20	0	zero placeholder
+r005_261_024	006A2C	44	0	zero placeholder
+r005_262_004	006A80	20	0	zero placeholder
+r005_262_024	006A94	44	0	zero placeholder
+r005_263_004	006AE8	20	0	zero placeholder
+r005_263_024	006AFC	44	0	zero placeholder
+r005_264_004	006B50	20	0	zero placeholder
+r005_264_024	006B64	44	0	zero placeholder
+r005_265_004	006BB8	20	0	zero placeholder
+r005_265_024	006BCC	44	0	zero placeholder
+r005_266_004	006C20	20	0	zero placeholder
+r005_266_024	006C34	44	0	zero placeholder
+r005_267_004	006C88	20	0	zero placeholder
+r005_267_024	006C9C	44	0	zero placeholder
+r005_268_004	006CF0	20	0	zero placeholder
+r005_268_024	006D04	44	0	zero placeholder
+r005_269_004	006D58	20	0	zero placeholder
+r005_269_024	006D6C	44	0	zero placeholder
+r005_299_004	007988	20	0	zero placeholder
+r005_299_024	00799C	44	0	zero placeholder
+r014_009_000	000420	28	0	zero placeholder
+r014_009_028	00043C	84	0	zero placeholder
+r014_010_000	000494	28	0	zero placeholder
+r014_010_028	0004B0	84	0	zero placeholder
+r014_013_000	0005F0	28	0	zero placeholder
+r014_013_028	00060C	84	0	zero placeholder
+r014_014_000	000664	28	0	zero placeholder
+r014_014_028	000680	84	0	zero placeholder
+r014_015_000	0006D8	28	0	zero placeholder
+r014_015_028	0006F4	84	0	zero placeholder
+r014_016_000	00074C	28	0	zero placeholder
+r014_016_028	000768	84	0	zero placeholder
+r014_017_000	0007C0	28	0	zero placeholder
+r014_017_028	0007DC	84	0	zero placeholder
+r014_018_000	000834	28	0	zero placeholder
+r014_018_028	000850	84	0	zero placeholder
+r014_019_000	0008A8	28	0	zero placeholder
+r014_019_028	0008C4	84	0	zero placeholder
+r014_023_000	000A78	28	0	zero placeholder
+r014_023_028	000A94	84	0	zero placeholder
+r014_024_000	000AEC	28	0	zero placeholder
+r014_024_028	000B08	84	0	zero placeholder
+r014_025_000	000B60	28	0	zero placeholder
+r014_025_028	000B7C	84	0	zero placeholder
+r014_026_000	000BD4	28	0	zero placeholder
+r014_026_028	000BF0	84	0	zero placeholder
+r014_027_000	000C48	28	0	zero placeholder
+r014_027_028	000C64	84	0	zero placeholder
+r014_031_000	000E18	28	0	zero placeholder
+r014_031_028	000E34	84	0	zero placeholder
+r014_032_000	000E8C	28	0	zero placeholder
+r014_032_028	000EA8	84	0	zero placeholder
+r014_044_000	0013FC	28	0	zero placeholder
+r014_045_000	001470	28	0	zero placeholder
+r014_045_028	00148C	84	0	zero placeholder
+r014_046_000	0014E4	28	0	zero placeholder
+r014_046_028	001500	84	0	zero placeholder
+r014_047_000	001558	28	0	zero placeholder
+r014_047_028	001574	84	0	zero placeholder
+r014_048_000	0015CC	28	0	zero placeholder
+r014_048_028	0015E8	84	0	zero placeholder
+r014_049_000	001640	28	0	zero placeholder
+r014_049_028	00165C	84	0	zero placeholder
+r014_050_000	0016B4	28	0	zero placeholder
+r014_050_028	0016D0	84	0	zero placeholder
+r014_051_000	001728	28	0	zero placeholder
+r014_051_028	001744	84	0	zero placeholder
+r014_052_028	0017B8	84	0	zero placeholder
+r014_053_028	00182C	84	0	zero placeholder
+r014_054_028	0018A0	84	0	zero placeholder
+r014_055_000	0018F8	28	0	zero placeholder
+r014_055_028	001914	84	0	zero placeholder
+r014_056_000	00196C	28	0	zero placeholder
+r014_056_028	001988	84	0	zero placeholder
+r015_028_020	000BF0	84		empty
+r016_001_004	00004C	44		empty
+r016_002_004	000088	44		empty
+r016_003_004	0000C4	44		empty
+r016_104_004	001870	44		empty
+r016_118_004	001BB8	44		empty
+r016_160_004	002590	44		empty
+r016_166_004	0026F8	44		empty
+r016_167_004	002734	44		empty
+r016_168_004	002770	44		empty
+r016_169_004	0027AC	44		empty
+r016_170_004	0027E8	44		empty
+r016_171_004	002824	44		empty
+r016_172_004	002860	44		empty
+r016_173_004	00289C	44		empty
+r023_000_004	000010	44		empty
+r023_001_004	00004C	44		empty
+r023_002_004	000088	44		empty
+r023_003_004	0000C4	44		empty
+r023_004_004	000100	44		empty
+r023_005_004	00013C	44		empty
+r023_006_004	000178	44		empty
+r023_007_004	0001B4	44		empty
+r023_008_004	0001F0	44		empty
+r023_043_004	000A24	44		empty
+r023_044_004	000A60	44		empty
+r023_073_004	00112C	44		empty
+r023_074_004	001168	44		empty
+r023_075_004	0011A4	44		empty
+r023_076_004	0011E0	44		empty
+r023_077_004	00121C	44		empty
+r023_078_004	001258	44		empty
+r023_079_004	001294	44		empty
+r023_080_004	0012D0	44		empty
+r023_081_004	00130C	44		empty
+r023_082_004	001348	44		empty
+r023_083_004	001384	44		empty
+r023_084_004	0013C0	44		empty
+r023_085_004	0013FC	44		empty
+r023_086_004	001438	44		empty
+r023_087_004	001474	44		empty
+r023_088_004	0014B0	44		empty
+r023_089_004	0014EC	44		empty
+r023_107_004	001924	44		empty
+r023_109_004	00199C	44		empty
+r023_186_004	002BA8	44		empty
+r034_006_000	00015C	24	0	zero placeholder
+r034_006_024	000174	16	0	zero placeholder
+r034_007_000	000194	24	0	zero placeholder
+r034_007_024	0001AC	16	0	zero placeholder
+r034_008_000	0001CC	24	0	zero placeholder
+r034_008_024	0001E4	16	0	zero placeholder
+r034_009_000	000204	24	0	zero placeholder
+r034_009_024	00021C	16	0	zero placeholder
+r034_010_000	00023C	24	0	zero placeholder
+r034_010_024	000254	16	0	zero placeholder
+r034_018_000	0003FC	24	0	zero placeholder
+r034_018_024	000414	16	0	zero placeholder
+r034_019_000	000434	24	0	zero placeholder
+r034_019_024	00044C	16	0	zero placeholder
+r034_020_000	00046C	24	0	zero placeholder
+r034_020_024	000484	16	0	zero placeholder
+r034_021_000	0004A4	24	0	zero placeholder
+r034_021_024	0004BC	16	0	zero placeholder
+r034_031_000	0006D4	24	0	zero placeholder
+r034_031_024	0006EC	16	0	zero placeholder
+r034_032_000	00070C	24	0	zero placeholder
+r034_032_024	000724	16	0	zero placeholder
+r034_043_000	000974	24	0	zero placeholder
+r034_043_024	00098C	16	0	zero placeholder

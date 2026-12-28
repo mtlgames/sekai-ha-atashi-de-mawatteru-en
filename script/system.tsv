@@ -1,0 +1,19 @@
+id	offset	bytes	speaker	jp	en	box
+xmb_title	000158	128		世界はあたしでまわってる　光と闇のプリンセス		xmb
+e0E1064	0E1064	12		アンジェラ		default_name
+e0E1070	0E1070	8		ピンク		default_name
+e0E2E10	0E2E10	12		アンジェラ		default_name
+e0E2E1C	0E2E1C	8		ピンク		default_name
+e0E2FEC	0E2FEC	12		アンジェラ		default_name
+e0E2FF8	0E2FF8	8		ピンク		default_name
+e0E57D8	0E57D8	4		の		fragment
+e0E57DC	0E57DC	4		／		fragment
+e0E5884	0E5884	16		（　　　　）		fragment
+e0E5894	0E5894	12		（＋　　）		fragment
+e0E77B0	0E77B0	4		／		fragment
+e0E7530	0E7530	28		プレイ時間　%d:%02d:%02d		save
+e0E754C	0E754C	16		プレイデータ		save
+e0E755C	0E755C	48		世界はあたしでまわってる　光と闇のプリンセス		save
+e0E759C	0E759C	44		データが壊れています{lf}ロードに失敗しました		save
+e0E75C8	0E75C8	172		メモリースティック[FE]が見つかりません。{lf}このゲームのデータをセーブするには %s 以上の空き容量があるメモリースティック[FE]を差して下さい。{lf}{lf}セーブをせずにゲームを開始しますか？		save
+e0E7674	0E7674	136		メモリースティック[FE]の空き容量が不足しています。{lf}このゲームのデータをセーブするには空き容量が %s 以上必要です。{lf}{lf}データを削除しますか？		save

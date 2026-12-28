@@ -14,7 +14,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | containers.md | archives, gzip, FIRST.BIN copies, free space, EBOOT | verified; live copy guessed |
 | script.md | event script bytecode (Shift-JIS), offsets, control codes, box limits | verified from disassembly and roundtrip; messages and choices seen in the emulator (debug.md) |
-| tables.md | message and record tables, EBOOT strings | verified; record field list guessed |
+| tables.md | message and record tables, EBOOT strings | verified on disc, runtime limits pending |
+| extraction.md | TSVs, codecs, duplicate paths and coverage | verified by tests/test_extract.py |
 | font.md | FONT.BIN proportional font | verified |
 | graphics.md | every image and movie with text | verified by eye; marker tour still to come |
 | debug.md | debug tool: warp, string viewer, scene list, emulator facts | verified in the emulator |

@@ -14,6 +14,29 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 UNPACKED = ROOT / "work/unpacked"
 JP = re.compile("[\u3041-\u30ff\u4e00-\u9fff]")
 
+# ALL_TBL member -> (stride, (byte offset, slot bytes including NUL, field)...).
+# Binary columns are excluded even when they happen to decode as printable words.
+FIELDS = {
+    0: (128, (0, 28, "name"), (28, 8, "counter"), (36, 84, "description")),
+    2: (136, (0, 24, "name"), (24, 84, "description")),
+    5: (104, (4, 20, "name"), (24, 44, "description")),
+    6: (72, (0, 20, "name"), (28, 44, "description")),
+    7: (60, (0, 32, "name")),
+    12: (212, (0, 40, "name"), (44, 168, "description")),
+    14: (116, (0, 28, "name"), (28, 84, "description")),
+    15: (108, (0, 20, "name"), (20, 84, "description")),
+    16: (60, (4, 44, "name")),
+    17: (72, (0, 24, "name")),
+    18: (124, (0, 124, "description")),
+    23: (60, (4, 44, "name")),
+    24: (324, (0, 28, "name"), (28, 44, "source"), (72, 244, "description")),
+    25: (24, (0, 20, "name")),
+    33: (140, (0, 20, "name"), (20, 84, "description")),
+    34: (56, (0, 24, "name"), (24, 16, "short")),
+    35: (108, (0, 20, "name"), (20, 84, "description")),
+}
+BINARY = {3, 4, 8, 9, 10, 11, 13, 19, 20, 21, 22, 28, 29, 30, 31, 32}
+
 
 def records(data):
     """[record bytes] of a DTBL record table."""
@@ -33,7 +56,7 @@ def text_at(rec, start):
         s = rec[start:end].decode("utf-16le")
     except UnicodeDecodeError:
         return None
-    ok = all(c == "\n" or " " <= c <= "~" or "\u2000" <= c <= "\u30ff" or "\u4e00" <= c <= "\u9fff"
+    ok = all(c in "\r\n" or " " <= c <= "~" or "\u2000" <= c <= "\u30ff" or "\u4e00" <= c <= "\u9fff"
              or "\uff00" <= c <= "\uffef" for c in s)
     return s if ok else None
 
@@ -64,21 +87,26 @@ def text_fields(recs):
     return fields
 
 
+def message_offsets(data):
+    """Every message start followed by the logical end, excluding archive alignment."""
+    first, = struct.unpack_from("<I", data)
+    header = first - 12
+    magic, size, count = struct.unpack_from("<4sII", data, header)
+    end = header + size
+    if (magic != b"DTBL" or header != 4 * (count + 1) or data[header-4:header] != bytes(4)
+            or end > len(data) or any(data[end:])):
+        raise ValueError("invalid message table header or padding")
+    bounds = struct.unpack_from(f"<{count}I", data) + (end,)
+    for start, stop in zip(bounds, bounds[1:]):
+        if start % 2 or stop % 2 or stop <= start or data[stop-2:stop] != bytes(2):
+            raise ValueError(f"invalid message range {start}:{stop}")
+    return bounds
+
+
 def messages(data):
-    """[str] of a message table, one per offset."""
-    n = struct.unpack_from("<I", data)[0] // 4
-    offs = struct.unpack_from(f"<{n}I", data)
-    d = data.find(b"DTBL")
-    count = struct.unpack_from("<I", data, d + 8)[0]
-    out = []
-    for o in offs:
-        if not o:
-            break
-        end = o
-        while data[end:end + 2] != b"\0\0":
-            end += 2
-        out.append(data[o:end].decode("utf-16le"))
-    return out, count
+    bounds = message_offsets(data)
+    out = [data[start:stop].decode("utf-16le").rstrip("\0") for start, stop in zip(bounds, bounds[1:])]
+    return out, len(bounds) - 1
 
 
 def main():
@@ -88,8 +116,8 @@ def main():
             print(f.name, "not DTBL", len(data))
             continue
         recs = records(data)
-        fields = text_fields(recs)
-        sample = [text_at(recs[min(1, len(recs) - 1)], o) for o, _ in fields]
+        fields = FIELDS.get(int(f.name), ())[1:]
+        sample = [text_at(recs[min(1, len(recs) - 1)], o) for o, _, _ in fields]
         print(f.name, "records", len(recs), "size", len(recs[0]), "fields", fields, sample[:3])
     for f in sorted((UNPACKED / "TABLE_SUB_JP").rglob("*")):
         if f.is_file():
