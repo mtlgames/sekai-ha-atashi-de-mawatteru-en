@@ -9,3 +9,8 @@ pipeline.md: a dialogue cursor moved left with %X0004 did not widen the wrap lim
 platform-psp.md: loading an old save on a marker ISO still shows Japanese player names and save metadata. Write a fresh save to test the signed EBOOT defaults.
 platform-psp.md: PPSSPPHeadless reported "debugger port never opened" on a busy host. Its log said "Memory init failed". Retrying a smaller batch succeeded.
 pipeline.md: boxes.py reads a bare header as a data row. Prefix both headers with #.
+pipeline.md: fixed-width record fields can hold one private-use character per string: a small EBOOT hook expands it from a pool stored in the font file (docs/re/tokens.md). No abbreviations and no relocated tables were needed.
+pipeline.md: Python's \d matches full-width digits. Write [0-9] in regexes for ASCII control codes when the text is Japanese.
+pipeline.md: a game's own wrap limit can be wider than the drawn pane. Break the lines in the build when a text is shown in only one window.
+translation.md: keep name lists and speaker tables out of script/ when a test globs script/*.tsv; tbl/ is a better home.
+translation.md: a review report whose last field is the complete new line can be turned into a fix TSV by script; keep the backticks around the line, or leading spaces are lost.

@@ -21,6 +21,10 @@ and save icon remain independent of the text. Existing saves also retain the old
 | ending movie | MOVIE/ED.PMF | burned-in staff and cast credits, last line 今夜、あんたの夢にでるわよ☆ (D3: English; needs a video re-encode) |
 | XMB description | PSP_GAME/PIC0.PNG | title and 5 lines of blurb |
 
+All rows are redrawn (phase 6): `tools/gfx_ui.py`, `tools/gfx_credits.py` and `tools/gfx_movie.py`, with the texts in
+`gfx/`. `tools/gfx.py` finds each image by md5 in every disc file, so all copies change; `gfx.py check` fails on a pixel
+changed outside the declared rects, `gfx.py preview <group>` writes before and after PNGs to `work/gfx/out/`.
+
 ## Kept Japanese (D5: logo with no official English version)
 - Title logo: GIM 2626_0, PSP_GAME/ICON0.PNG, CARD.BIN PNGs (memory-stick icons), first frame of ED.PMF.
 

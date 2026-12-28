@@ -13,7 +13,7 @@ e0E5894	0E5894	12		（＋　　）		fragment
 e0E77B0	0E77B0	4		／		fragment
 e0E7530	0E7530	28		プレイ時間　%d:%02d:%02d	Play Time %d:%02d:%02d	save
 e0E754C	0E754C	16		プレイデータ	Play Data	save
-e0E755C	0E755C	48		世界はあたしでまわってる　光と闇のプリンセス	My World, My Way{lf}Princess of Light and Dark	save
+e0E755C	0E755C	48		世界はあたしでまわってる　光と闇のプリンセス	My World, My Way	save
 e0E759C	0E759C	44		データが壊れています{lf}ロードに失敗しました	The data is corrupted.{lf}Loading failed.	save
 e0E75C8	0E75C8	172		メモリースティック[FE]が見つかりません。{lf}このゲームのデータをセーブするには %s 以上の空き容量があるメモリースティック[FE]を差して下さい。{lf}{lf}セーブをせずにゲームを開始しますか？	No Memory Stick[FE] found. To save this{lf}game's data, insert a Memory Stick[FE]{lf}with at least %s free.{lf}{lf}Start the game without saving?	save
 e0E7674	0E7674	136		メモリースティック[FE]の空き容量が不足しています。{lf}このゲームのデータをセーブするには空き容量が %s 以上必要です。{lf}{lf}データを削除しますか？	Not enough Memory Stick[FE] space.{lf}Saving needs at least %s free.{lf}{lf}Delete some data?	save

@@ -14,7 +14,7 @@ s004_023C8	0023C8	40		%T006そんなあなたの目に入ったのは・・・	%
 s004_0240C	00240C	20		%T006一人の若者。	%T006A young man.	dialogue
 s004_02434	002434	60		%T006そんじょそこらのお坊ちゃまとは%w005レベルが違います。	%T006He is on a whole other level%w005 from your average rich boy.	dialogue
 s004_02484	002484	44		%T006その美形ぶり、%w040%T012レベル９９。	%T006His good looks:%w040 %T012Level 99.	dialogue
-s004_024CC	0024CC	40		%T001あなた%T006「なんてりりしいお顔♪	%T001You: %T006"What a gallant face♪	dialogue
+s004_024CC	0024CC	40		%T001あなた%T006「なんてりりしいお顔♪	%T001You: %T006"What a dashing face♪	dialogue
 s004_02508	002508	36		%T006　どこかの国の%w005王子様？	%T006Is he a prince%w005 from some faraway land?	dialogue
 s004_02540	002540	72		%T006　神様、%w030あたしのために%w020こんなステキな出会いをありがとう。	%T006Thank you, God,%w030 for setting up such a wonderful encounter%w020 just for me.	dialogue
 s004_0259C	00259C	60		%T008　やっぱり神様って、%w030あたしのためにいるのね♪」	%T008I knew it.%w030 God really does exist just for me♪"	dialogue
@@ -29,15 +29,15 @@ s004_02834	002834	60		%T008話をすればするほど、%w030あなたの胸は
 s004_02884	002884	28		%T008あなたは確信しました。	%T008Now you are certain.	dialogue
 s004_028B4	0028B4	76		%T008この出会いは神様が用意してくれたもの、%w030\うまくいかないはずがない。	%T008God arranged this encounter for you,%w030 so it cannot possibly go wrong.	dialogue
 s004_02914	002914	36		%T008となれば、%w030遠回りは無用。	%T008In that case,%w030 why beat around the bush?	dialogue
-s004_0294C	00294C	104		%T001あなた「%T006一緒に連れて行っていただきたいわ、%w045\%T008　あなたの人生に、%w040あたしを一緒に」	%T001You: "%T006Oh, do take me along with you.%w045 %T008In your life,%w040 let me be at your side."	dialogue
+s004_0294C	00294C	104		%T001あなた「%T006一緒に連れて行っていただきたいわ、%w045\%T008　あなたの人生に、%w040あたしを一緒に」	%T001You: "%T006Oh, do take me along with you.%w045 %T008Wherever life takes you,%w040 take me with you."	dialogue
 s004_029D0	0029D0	84		%T001冒険者「%T006もちろんです。%w045\　私も今すぐ、%w030お嬢様をさらっていきたい。	%T001Adventurer: "%T006But of course.%w045 I, too, long to whisk you away,%w030 my lady, this very instant.	dialogue
 s004_02A38	002A38	108		%T006　冒険の旅には%w030危険なこともあるでしょうが、%w060\%T008　私が命にかえて%w030あなたをお守りします。	%T006A journey of adventure %w030has its dangers, %w060%T008but I shall protect you %w030with my very life.	dialogue
 s004_02AB8	002AB8	40		%T006　さあ、%w030一緒に参りましょう」	%T006Come, %w030let us be on our way together."	dialogue
 s004_02AF4	002AF4	48		%T008と%w015言ってくれるものと思っていたら。	%T008That's what %w015you thought he would say, but...	dialogue
 s004_02B48	002B48	24		%T001冒険者「%T008は？	%T001Adventurer: "%T008Excuse me?	dialogue
 s004_02B74	002B74	24		%T008　あなたが一緒に？	%T008You, come with me?	dialogue
-s004_02BA0	002BA0	60		%T008　%w030やれやれ、%w030うわさどおりの困ったお姫様だ。	%T008%w030Good grief. %w030You're the same troublesome princess the rumors talk about.	dialogue
-s004_02BF0	002BF0	56		%T008　冗談は自分の人生だけになさい、%w060お嬢さん」	%T008Let your life be the only joke you make, %w060young lady."	dialogue
+s004_02BA0	002BA0	60		%T008　%w030やれやれ、%w030うわさどおりの困ったお姫様だ。	%T008%w030Good grief. %w030You're every bit as troublesome a princess as the rumors say.	dialogue
+s004_02BF0	002BF0	56		%T008　冗談は自分の人生だけになさい、%w060お嬢さん」	%T008Your life is quite enough of a joke, %w060young lady."	dialogue
 s004_02C44	002C44	28		%T001あなた「%T008冗談？	%T001You: "%T008A joke?	dialogue
 s004_02C74	002C74	28		%T008　あたしの人生が？」	%T008My life is?"	dialogue
 s004_02CAC	002CAC	92		%T001冒険者「%T008美しい髪の毛、%w030\　きらびやかなドレス、%w030尽きることのないわがまま。	%T001Adventurer: "%T008Beautiful hair, %w030glittering gowns, %w030and an endless supply of selfish whims.	dialogue
@@ -48,7 +48,7 @@ s004_02DD8	002DD8	92		%T008　あなたにできることといったら、%w015
 s004_02E48	002E48	64		%T008　冒険の旅なんてできっこない、%w030ひどい足手まといです。	%T008You could never manage a real adventure. %w030You would be nothing but dead weight.	dialogue
 s004_02E9C	002E9C	84		%T008　私についてきたいとおっしゃるなら、%w060\　まずはその長い髪をどうにかなさい。	%T008If you insist on coming with me, %w060then first, do something about that long hair.	dialogue
 s004_02F04	002F04	68		%T008　上品なだけのドレスも脱ぎすてて、%w030防具に着替えるんだ。	%T008Throw off that dress, which is elegant and nothing more, %w030and change into armor.	dialogue
-s004_02F5C	002F5C	100		%T008　戦いの経験をつみ、%w030\　一人前と言われるようになったら、%w060%T006またお会いしましょう。	%T008Gain some battle experience, %w030and once you are called full-fledged, %w060%T006let us meet again.	dialogue
+s004_02F5C	002F5C	100		%T008　戦いの経験をつみ、%w030\　一人前と言われるようになったら、%w060%T006またお会いしましょう。	%T008Go and fight, %w030and once you're a full-fledged adventurer, %w060%T006let us meet again.	dialogue
 s004_02FD4	002FD4	64		%T008　ま、%w030無理はなさらない方が%w010いいと思いますがね。	%T008Well, %w030personally, I think %w010you'd be better off not pushing yourself.	dialogue
 s004_03028	003028	36		%T008　では%w015失礼します―――」	%T008Now, %w015if you'll excuse me--"	dialogue
 s004_03068	003068	28		%T001あなた「%T008何で？	%T001You: "%T008Why?	dialogue
@@ -110,7 +110,7 @@ s004_04038	004038	96	戦士ネロ	%X0004%n戦士ネロ%X0108「足の遅い姫�
 s004_040A4	0040A4	80		　冒険者になりたいってんなら、冒険者の\仕事ってもんを知ってもらわないとな。\\	If she wants to be an adventurer, she's gotta learn what an adventurer's job is.	dialogue
 s004_04100	004100	84		　ただ魔物と戦うだけが冒険者じゃないぜ。\　か弱い町人の依頼、聞いてもらうからな」\	Adventurers don't just fight monsters. You're gonna listen to what the poor, helpless townsfolk need, too.	dialogue
 s004_04194	004194	92	アンジェラ	%X0004%nアンジェラ%X0108「あら。\　分かれ道ね？　右と左と・・・\　どっち行けばいいんだ？\	[Elise] Oh, a fork in the road? Right, left... Which way do I go?	dialogue
-s004_04204	004204	68		　うーんと・・・\　こんなとこで悩んでるのはあたしらしくない\わね。\	Ummm... Agonizing over a spot like this just isn't me.	dialogue
+s004_04204	004204	68		　うーんと・・・\　こんなとこで悩んでるのはあたしらしくない\わね。\	Ummm... Since when do I stand around trying to make up my mind?	dialogue
 s004_0425C	00425C	108		　やっぱりあたしって、勝手にどこに行くか\わからないからあたしなのよね。\　自分で言ってりゃ世話無いけど☆」\	I mean, I'm me because nobody ever knows where I'll go next, right? Not that I should be the one saying so☆	dialogue
 s004_042E4	0042E4	108	戦士ネロ	%X0004%n戦士ネロ%X0108「ちっとは考えろよ。\　右が農村で、左が墓守の村だ。\　どっちに行くといいかは・・・\	[Nero] Use your head for once, would you? Farmers live to the right, gravekeepers to the left. As for which way you oughta go...	dialogue
 s004_04364	004364	184		　姫さまに決めさせる訳に行かないんでね。\　すまんがこの冒険、俺の脚本通りに進ませて\もらうよ。\　まずは墓守の村、グレイブ村だ。\　ファーム村への道は通行禁止にさせてもらった\よ！」\	Well, I can't let the Princess decide that. Sorry, but this adventure's gonna follow my script. First up is the gravekeepers' village, Grave Town. And the road to Farm Town? I went and closed it!	dialogue
@@ -118,7 +118,7 @@ s004_0447C	00447C	104	アンジェラ	%X0004%nアンジェラ%X0108「戦闘っ�
 s004_04500	004500	104	アンジェラ	%X0004%nアンジェラ%X0108「戦闘は楽しいけど、けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] Fighting's fun, but it's kind of a lot of work. It'd be so much easier if they'd just hold still.	dialogue
 s004_04584	004584	96		　うん、それがいいわ。\　強そうなのが出てきたら、あんたは動くな！\　って言ってやりましょ♪」\	Yeah, that's it! When something strong shows up, I'll just tell it, "Hey, stand still!"♪	dialogue
 s004_04604	004604	68		%C001☆　わがまま「あんたは動くな！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Hey, stand still!"	dialogue
-s004_04684	004684	204	アンジェラ	%X0004%nアンジェラ%X0108「せっかくオバケに会えたのに、魔法を使われる\んじゃないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] I finally get to meet a ghost, and I have to fight it all jumpy because it might use magic on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
+s004_04684	004684	204	アンジェラ	%X0004%nアンジェラ%X0108「せっかくオバケに会えたのに、魔法を使われる\んじゃないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] I finally get to meet a ghost, and I spend the whole fight worrying it'll cast a spell on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
 s004_04778	004778	76		%C001☆　わがまま「あんたちょっと黙ってて！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Shut up, would you?"	dialogue
 s004_04834	004834	160	アンジェラ	%X0004%nアンジェラ%X0108「あら。\　立ち入り禁止ぃ？」\\%X0004%n立て札%X0108　　　□　　　この先　面白い村　　　□　　　\　　　　でも　立　ち　入　り　禁　止\\	[Elise] Oh? Keep out? [Signpost] □ Fun Village Ahead □\But KEEP OUT	dialogue
 s004_048E8	0048E8	124	戦士ネロ	%X0004%n戦士ネロ%X0108「知ってるぜ、姫さま。\　禁止と言われるとやらずにいられない性格。\　さあ、先へ進んだ、進んだ―――」\	[Nero] I know you, Princess. Tell you something's forbidden and you just can't help doing it. Go on, in you go--	dialogue
@@ -133,7 +133,7 @@ s004_04DB4	004DB4	236	戦士ネロ	%X0004%n戦士ネロ%X0108「人の言葉を�
 s004_04F30	004F30	108	アンジェラ	%X0004%nアンジェラ%X0108「愉快な敵だったけど、けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] That was one funny enemy, but it's kind of a lot of work. It'd be so much easier if they'd just hold still.	dialogue
 s004_04FB8	004FB8	96		　うん、それがいいわ。\　強そうなのが出てきたら、あんたは動くな！\　って言ってやりましょ♪」\	Yeah, that's it! When something strong shows up, I'll just tell it, "Hey, stand still!"♪	dialogue
 s004_05038	005038	68		%C001☆　わがまま「あんたは動くな！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Hey, stand still!"	dialogue
-s004_050B8	0050B8	204	アンジェラ	%X0004%nアンジェラ%X0108「せっかくオバケに会えたのに、魔法を使われる\んじゃないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] I finally get to meet a ghost, and I have to fight it all jumpy because it might use magic on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
+s004_050B8	0050B8	204	アンジェラ	%X0004%nアンジェラ%X0108「せっかくオバケに会えたのに、魔法を使われる\んじゃないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] I finally get to meet a ghost, and I spend the whole fight worrying it'll cast a spell on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
 s004_051AC	0051AC	76		%C001☆　わがまま「あんたちょっと黙ってて！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Shut up, would you?"	dialogue
 s004_05260	005260	12		光のあたし	Light Me	choice
 s004_05270	005270	12		闇のあたし	Dark Me	choice
@@ -160,7 +160,7 @@ s004_05ED8	005ED8	480	戦士ネロ	%X0004%n戦士ネロ%X0108「モノマネを�
 s004_060C8	0060C8	20		本当にわかったか？	Really got it?	choice
 s004_060E0	0060E0	20		もうわかっただろう	Got it by now	choice
 s004_06108	006108	108	戦士ネロ	%X0004%n戦士ネロ%X0108「何を俺は一人でぶつぶつ言ってんだろうな。\　ま、やってみりゃすぐわかるさ―――」\	[Nero] What am I doing, muttering away all by myself? Ah well, she'll get it as soon as she tries it--	dialogue
-s004_06180	006180	84	戦士ネロ	%X0004%n戦士ネロ%X0108「ま、やってみりゃいいのさ。\　習うより慣れろ、だ―――」\	[Nero] Ah well, she can just give it a try. Doing beats studying--	dialogue
+s004_06180	006180	84	戦士ネロ	%X0004%n戦士ネロ%X0108「ま、やってみりゃいいのさ。\　習うより慣れろ、だ―――」\	[Nero] Ah well, she can just give it a try. Best way to learn is by doing--	dialogue
 s004_06230	006230	296	アンジェラ	%X0004%nアンジェラ%X0108「ん・・・\　立て札ね」\\%X0004%n立て札%X0108　　　□　　この先　面白くない村　　□　　　\　　　　　　　でもお客様歓迎！\　　どうぞお入りください、どうぞ、どうぞ☆　\%X0004%nアンジェラ%X0108「面白くもないくせに客を歓迎するんじゃ\ないわよ。\　やめた、あっちに行ってみよ」\	[Elise] Hm... A signpost. [Signpost] □ Boring Village Ahead □\But visitors welcome!\Please come in. Please, please do☆\[Elise] Don't go welcoming visitors when you're not even fun. Forget it, I'm going that way instead.	dialogue
 s004_0636C	00636C	216	戦士ネロ	%X0004%n戦士ネロ%X0108「姫さまの操縦法、聞いておいてよかったぜ。\　どうぞどうぞと勧められると、絶対言う通りに\はしないってな。\　逆に墓守の村は立ち入り禁止にしてあるぜ。\　そうなると入らずにはいられなくなるだろ？」\	[Nero] Good thing I asked how to steer the Princess. Tell her "please, please do," and she'll never, ever do what you say. So I marked the gravekeepers' village "keep out." Now she can't help but go in, right?	dialogue
 s004_064A8	0064A8	104	アンジェラ	%X0004%nアンジェラ%X0108「戦闘は楽しいけど、けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] Fighting's fun, but it's kind of a lot of work. It'd be so much easier if they'd just hold still.	dialogue
@@ -193,7 +193,7 @@ s004_07138	007138	100		　面白くない村とか書いてあったけど、\�
 s004_071F4	0071F4	88	アンジェラ	%X0004%nアンジェラ%X0108「けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] This is kind of a lot of work. It'd be so much easier if they'd just hold still.	dialogue
 s004_07268	007268	96		　うん、それがいいわ。\　強そうなのが出てきたら、あんたは動くな！\　って言ってやりましょ♪」\	Yeah, that's it! When something strong shows up, I'll just tell it, "Hey, stand still!"♪	dialogue
 s004_072E8	0072E8	68		%C001☆　わがまま「あんたは動くな！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Hey, stand still!"	dialogue
-s004_07368	007368	196	アンジェラ	%X0004%nアンジェラ%X0108「戦闘は楽しいけど、魔法を使われるんじゃ\ないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] Fighting's fun, but not when I have to do it all jumpy because they might use magic on me. Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
+s004_07368	007368	196	アンジェラ	%X0004%nアンジェラ%X0108「戦闘は楽しいけど、魔法を使われるんじゃ\ないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] Fighting's fun, but spending the whole battle worrying they'll cast a spell on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
 s004_07454	007454	76		%C001☆　わがまま「あんたちょっと黙ってて！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Shut up, would you?"	dialogue
 s004_0750C	00750C	100	アンジェラ	%X0004%nアンジェラ%X0108「一人前の冒険者になる日はもう目の前ね♪\　さー、行ってみましょうか☆」\	[Elise] The day I become a full-fledged adventurer is right around the corner♪ Okay, let's get going☆	dialogue
 s004_0758C	00758C	176	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・まずいな。\　サキュバスの迷宮、作り直しを頼んで\おいたが・・・間に合わん」\%X0004%n少女の声%X0108「毎度どうも♪」\%X0004%n戦士ネロ%X0108「ん？」\	[Nero] ...This is bad. I put in an order to get the Succubus dungeon rebuilt, but... it ain't gonna be ready in time. [Girl's Voice] Thank you for your business♪ [Nero] Hm?	dialogue
@@ -206,7 +206,7 @@ s004_07824	007824	60	戦士ネロ	%X0004%n戦士ネロ%X0108「ほう・・・\�
 s004_0786C	00786C	156	メイミ	%X0004%nメイミ%X0108「ただね、サキュバスの女王も\警戒しているわよ。\\　あなたに先代が倒されたもんだから、\あなたにはもう入れない結界を張って\しまったわ」\	[Kate] There's just one thing. The Succubus Queen is on her guard, too. You beat the last one, so she's put up a barrier that you can't get through anymore.	dialogue
 s004_07914	007914	136	戦士ネロ	%X0004%n戦士ネロ%X0108「俺が入れない結界？」\%X0004%nメイミ%X0108「女性しか入れない結界」\%X0004%n戦士ネロ%X0108「ああ、それは構わん」\	[Nero] A barrier I can't get through? [Kate] A barrier that only lets women in. [Nero] Oh, that's no problem.	dialogue
 s004_079A8	0079A8	88	メイミ	%X0004%nメイミ%X0108「いいの？\　新しいサキュバスクイン、もう退治できない\じゃない」\	[Kate] It isn't? But now you can't slay the new Succubus Queen.	dialogue
-s004_07A0C	007A0C	112	戦士ネロ	%X0004%n戦士ネロ%X0108「退治するのは俺の弟子さ。\　未来の女勇者様だよ。\　まだ半人前のわがまま娘だが・・・」\	[Nero] It's my apprentice who's gonna slay her. The great lady hero of the future. She's still just a half-fledged brat, but...	dialogue
+s004_07A0C	007A0C	112	戦士ネロ	%X0004%n戦士ネロ%X0108「退治するのは俺の弟子さ。\　未来の女勇者様だよ。\　まだ半人前のわがまま娘だが・・・」\	[Nero] My apprentice is gonna slay her. A future hero, that girl. Still just a fledgling adventurer and a spoiled brat, but...	dialogue
 s004_07AB4	007AB4	96	アンジェラ	%X0004%nアンジェラ%X0108「さあて。\　このままサキュバスフィールドに\入っちゃって平気かしら。\	[Elise] Okay then. Is it really all right to just march into Succubus Field like this?	dialogue
 s004_07B28	007B28	172		　どっかで少し経験値稼いで来る？\　サキュバスフィールドに入っちゃったら\しばらく出て来れないでしょうしねー。\　武具屋もなくて、宿屋が一軒だけ！\　なんて場合もあるわよね。\	Should I go earn a little EXP somewhere first? Once I'm in Succubus Field, I probably won't get out again for a while. I mean, what if there's no arms shop, and only one single inn!	dialogue
 s004_07BDC	007BDC	16		整えてくるべき	Get ready first	choice
@@ -241,7 +241,7 @@ s004_087A8	0087A8	48		%T008と%w015言ってくれるものと思っていたら
 s004_087FC	0087FC	28		%T001冒険者「%T008はあ？\	%T001Adventurer: "%T008I beg your pardon?	dialogue
 s004_0882C	00882C	28		%T008　サキュバスクイン？\	%T008The Succubus Queen?	dialogue
 s004_0885C	00885C	68		%T007　あんなザコ同然の魔物を倒したから%w015どうだと言うのです。\	%T007You beat a monster who is no better than small fry. %w015And what of it?	dialogue
-s004_088B4	0088B4	112		%T007　小さな迷宮にこっそり住み着いては%w045\%T008　半人前に倒されてばかりいるだけの、%w030弱小魔女ですよ？\	%T007She sneaks into little dungeons %w045%T008and is forever being beaten by the half-fledged. %w030A feeble witch, no?	dialogue
+s004_088B4	0088B4	112		%T007　小さな迷宮にこっそり住み着いては%w045\%T008　半人前に倒されてばかりいるだけの、%w030弱小魔女ですよ？\	%T007She sneaks into little dungeons %w045%T008only to lose to fledgling adventurers time and again. %w030A rather feeble witch, wouldn't you say?	dialogue
 s004_08938	008938	80		%T004　いえもちろん、%w030\%T008　よく頑張りましたね%w030とは申し上げます。\	%T004Oh, of course, %w030%T008I will say %w030that you did try hard.	dialogue
 s004_0899C	00899C	84		%T007　これでお嬢様も%w030冒険者への第一歩を\　踏み出したというところでしょう。\	%T007With this, my lady, %w030you have taken your first step toward becoming an adventurer.	dialogue
 s004_08A04	008A04	40		%T007　これからも頑張ってくださいね。\	%T007Please do keep up the good work.	dialogue
@@ -250,12 +250,12 @@ s004_08A9C	008A9C	36		%T006　これで失礼します―――」\	%T006So, if 
 s004_08ADC	008ADC	32		%T001アンジェラ「%T010・・・\	%T001Elise: "%T010...	dialogue
 s004_08B10	008B10	24		%T008　他の舞踏会に？\	%T008Another ball?	dialogue
 s004_08B3C	008B3C	24		%T008　行っちゃった？\	%T008He's gone?	dialogue
-s004_08B68	008B68	88		%T008　サキュバスクイン・・・%w060\%T010　半人前に倒されるだけの%w030%T016弱小魔女？\	%T008The Succubus Queen... %w060%T010is forever beaten by the half-fledged? %w030%T016A feeble witch?	dialogue
-s004_08BD4	008BD4	28		%T016　・・・半人前？」\	%T016...Half-fledged?"	dialogue
+s004_08B68	008B68	88		%T008　サキュバスクイン・・・%w060\%T010　半人前に倒されるだけの%w030%T016弱小魔女？\	%T008The Succubus Queen... %w060%T010keeps losing to fledgling adventurers? %w030%T016A feeble witch?	dialogue
+s004_08BD4	008BD4	28		%T016　・・・半人前？」\	%T016...Fledgling?"	dialogue
 s004_08C0C	008C0C	36		%T001アンジェラ「%T006なによそれ！\	%T001Elise: "%T006What's THAT supposed to mean!?	dialogue
 s004_08C44	008C44	48		%T006　あれって%w015悪魔の女王なんでしょ？！\	%T006Isn't she %w015the queen of demons!?	dialogue
-s004_08C88	008C88	44		%T006　あたし、%w015一人前じゃないの？！\	%T006Aren't I %w015full-fledged!?	dialogue
-s004_08CC8	008CC8	28		%T008　まだ半人前！？」\	%T008I'm still half-fledged!?"	dialogue
+s004_08C88	008C88	44		%T006　あたし、%w015一人前じゃないの？！\	%T006Aren't I %w015a full-fledged adventurer!?	dialogue
+s004_08CC8	008CC8	28		%T008　まだ半人前！？」\	%T008I'm still a fledgling!?"	dialogue
 s004_08D08	008D08	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
 s004_08D4C	008D4C	44		%T008きれいなドレスをまた脱ぎ捨てて―――\	%T008You threw off your pretty dress once again--	dialogue
 s004_08D94	008D94	84		%T008代わりに武骨な防具を身に着けて、%w045\%T010新たな冒険の準備を整えたのです。\	%T008You strapped on rugged armor in its place %w045%T010and got ready for a brand-new adventure.	dialogue
@@ -287,7 +287,7 @@ s004_0949C	00949C	108	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・？\　
 s004_0951C	00951C	52	アンジェラ	%X0004%nアンジェラ%X0108「一番はあたしだけどね☆」\	[Elise] I'm first, obviously☆	dialogue
 s004_09564	009564	52	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・\　言うのか・・・」\	[Nero] ...She said it...	dialogue
 s004_095D4	0095D4	168	アンジェラ	%X0004%nアンジェラ%X0108「目標が見つかったのはいいけど、\グラスランドでやり残してることはないかしら。\\　ってゆーか、グラスランドにもどって\みたい時はどーすんの？」\	[Elise] It's great that I've got a goal now, but did I leave anything undone in Grass Land? I mean, what do I even do if I wanna go back to Grass Land?	dialogue
-s004_09690	009690	128	戦士ネロ	%X0004%n戦士ネロ%X0108「『開始の町』ノーブルキャピタルから\行くんだよ。この国の州は全部、\開始の町でつながっているんだ―――」\	[Nero] You go from Noble Capital, the "starting town." All the lands in this country are connected through their starting towns--	dialogue
+s004_09690	009690	128	戦士ネロ	%X0004%n戦士ネロ%X0108「『開始の町』ノーブルキャピタルから\行くんだよ。この国の州は全部、\開始の町でつながっているんだ―――」\	[Nero] You go from Noble Capital, the "Starting Town." All the lands in this country are connected through the Starting Town--	dialogue
 s004_09748	009748	124	戦士ネロ	%X0004%n戦士ネロ%X0108「ポートタウンにご到着・・・\　やっかいな時に来たものだな、姫さま。\　海賊騒ぎの真っ最中だぜ・・・」\	[Nero] And she's made it to Port Town... You picked a lousy time to show up, Princess. They're right in the middle of a pirate panic...	dialogue
 s004_09824	009824	336	アンジェラ	%X0004%nアンジェラ%X0108「砂漠って、本で読んだことしかないな。\\\　ひたすら砂、砂、砂、\いつまで続くんだろうって歩き続けると、\大きな丘が見えてきて・・・\　やっと砂漠も終わりかって思って、\大きな丘を一生懸命越えてみると、\その先はやっぱり砂漠なのよね。\　そこでがっかりした奴から順に倒れていくのが\砂漠の掟って、本に書いてあったけど。\	[Elise] I've only ever read about deserts in books. It's just sand, sand, sand, and when you've walked and walked, wondering how long it'll go on, you see a big hill... You think, finally, the desert's over, and you climb that big hill with all your might, and on the other side, it's still desert. And whoever gets disappointed there is the first to drop. That's the law of the desert, or so the book said.	dialogue
 s004_09988	009988	72		　ようするに、がっかりしなきゃいいだけね。\　カンタン、カンタン☆」\	So basically, I just can't get disappointed. Easy, easy☆	dialogue
@@ -304,7 +304,7 @@ s004_09F64	009F64	60		　あ、そっか☆\　みんなまとめて黙らせれ
 s004_09FC0	009FC0	72		%C001☆　わがまま「みんな静かにしなさい！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Everybody, hush!"	dialogue
 s004_0A06C	00A06C	152	アンジェラ	%X0004%nアンジェラ%X0108「クイーンエルフの城はもう目の前って訳ね。\　その前に火の山って寄ってみようかしら。\　経験値稼げるってのが本当なら嬉しいし♪\	[Elise] So the Queen Elf's castle is right in front of me. Maybe I should stop by this Fire Mountain first. If it's true I can earn lots of EXP there, I'm all for it♪	dialogue
 s004_0A118	00A118	228		　問題は、火の山に行こうというあたしたちに\炎の防具は足りてるかってことよね。\　少し戻って炎の装備品集めでもする？\　どっかの門に行くとさ、炎を名乗る熱い魔物が\いて、倒すと炎の防具が手に入っちゃったり。\　うん、ありそーね。\	The question is, do we have enough fire armor to be heading for Fire Mountain? Should I go back a little and collect some fire gear? Like, I go to some gate, and there's a hot monster with "fire" in its name, and when I beat it, I just happen to get fire armor. Yep, sounds about right.	dialogue
-s004_0A210	00A210	108		　絶対そうだと勝手に決めるあたしだわ☆\　炎と言えばボンファイ村かな。\　あそこの門に行ってみましょうか？」\	I've decided that's definitely how it is, all by myself☆ Speaking of fire, there's Bonfire Town. Should I go try the gate over there?	dialogue
+s004_0A210	00A210	108		　絶対そうだと勝手に決めるあたしだわ☆\　炎と言えばボンファイ村かな。\　あそこの門に行ってみましょうか？」\	Well, I've decided that's how it works, so it must be true☆ Speaking of fire, there's Bonfire Town. Should I go try the gate over there?	dialogue
 s004_0A30C	00A30C	228	アンジェラ	%X0004%nアンジェラ%X0108「へー。\　遠くに見えるあの山。\　あれが火山なんだ。へー・・・\　火山って、山の中で火が燃えているのよね。\　何を燃やしているんだろ？\\　薪？　それじゃたき火か。\　油？　それじゃランタンよね。\　うーん」\	[Elise] Whoa. That mountain way over there... So that's a volcano. Whoa... A volcano has a fire burning inside the mountain, right? I wonder what it's burning? Firewood? No, that'd be a campfire. Oil? No, that'd be a lantern. Hmm...	dialogue
 s004_0A404	00A404	92	アンジェラ	%X0004%nアンジェラ%X0108「さては、熱い情熱を燃やしている？\　うん、それが一番ありそーね」\	[Elise] Wait, is it burning with passion? Yep, that's gotta be it.	dialogue
 s004_0A4B4	00A4B4	168	アンジェラ	%X0004%nアンジェラ%X0108「魔法を使う敵ってキツイわ。\　あんなのが集団で襲ってきたらどうしよう。\　一匹一匹黙らせていくのも大変だし・・・\　・・・\　・・・\　・・・\	[Elise] Enemies who use magic are rough. What if a whole pack of them attacked me at once? Shutting them up one by one would be such a pain, too... ... ... ...	dialogue
@@ -320,8 +320,8 @@ s004_0A978	00A978	120	アンジェラ	%X0004%nアンジェラ%X0108「って、�
 s004_0AA18	00AA18	140	戦士ネロ	%X0004%n戦士ネロ%X0108「来ちまった・・・\　あと少しで城が出来上がるってのに。\\　・・・最悪、城の手前の森で\最後の足止めをするしかないか」\	[Nero] She's here... And the castle's this close to done, too. ...Worst case, I'll have to stall her one last time in the forest in front of it.	dialogue
 s004_0AADC	00AADC	180	アンジェラ	%X0004%nアンジェラ%X0108「・・・ふふん。\　今度は文句言わせないわよ。\\　サキュバスクインなんてザコじゃなく、\正真正銘の大物、クイーンエルフを\倒したんだからね。\　今度こそ・・・\	[Elise] ...Heh heh. Nobody's gonna complain this time. We're not talking small fry like the Succubus Queen. I beat a genuine, honest-to-goodness big shot, the Queen Elf. This time, for sure...	dialogue
 s004_0ABA4	00ABA4	96		　今度こそ、あの方に認めてもらえるわ！\　世界一の冒険少女と、世界一の美青年、\カップル誕生よ！\	This time, for sure, he'll have to accept me! The world's number one adventure girl and the world's number one gorgeous guy: a couple is born!	dialogue
-s004_0AC18	00AC18	112		　交際一年ぐらいで婚約に進むとしてえ、\二年目に結婚？　いや、こんな若いうちから\奥様呼ばわりされたくないわ。\	Let's see, we date for about a year, then we get engaged, and in year two we get married? No way, I don't wanna be called "ma'am" when I'm still this young.	dialogue
-s004_0AC9C	00AC9C	96		『彼氏のいる少女時代』ってもんを\もっと楽しまないとね。\　結婚は５年先でも１０年先でもいいや。\	I've gotta enjoy my "girlhood with a boyfriend" some more first. The wedding can wait five years, or even ten.	dialogue
+s004_0AC18	00AC18	112		　交際一年ぐらいで婚約に進むとしてえ、\二年目に結婚？　いや、こんな若いうちから\奥様呼ばわりされたくないわ。\	Let's see, we date for about a year, then we get engaged, and in year two we get married? No way, I'm way too young to be called "Mrs." anything!	dialogue
+s004_0AC9C	00AC9C	96		『彼氏のいる少女時代』ってもんを\もっと楽しまないとね。\　結婚は５年先でも１０年先でもいいや。\	I've gotta spend more time enjoying the whole "teenage girl with a boyfriend" thing first. The wedding can wait five years, or even ten.	dialogue
 s004_0AD10	00AD10	48		　さあっ、帰ろうか、\　パロちゃん！\　ピンク！\	All right, let's go home, Paro-chan! Pinky!	dialogue
 s004_0AD54	00AD54	160	戦士ネロ	%X0004%n戦士ネロ%X0108「へっ。\　ちょいとヒヤヒヤしたが、任務完了―――\\　これで姫さまとヤサ男がくっついて、\めでたし、めでたしか。\　おつかれさん・・・」\	[Nero] Heh. Had me sweating a little there, but mission accomplished-- Now the Princess and her pretty boy get together, and they all live happily ever after, huh? Good work, everybody...	dialogue
 s004_0AE34	00AE34	72		%T007こうしてアンジェラは%w010\ノーブル・キャピタルの都に帰り・・・\	%T007And so Elise %w010returned to the city of Noble Capital...	dialogue
@@ -349,7 +349,7 @@ s004_0B534	00B534	32		%T001アンジェラ「%T010・・・\	%T001Elise: "%T010.
 s004_0B568	00B568	20		%T010　そうね。\	%T010You're right.	dialogue
 s004_0B590	00B590	44		%T010　鏡を見ているみたいだった・・・」\	%T010It was like looking in a mirror..."	dialogue
 s004_0B5D8	00B5D8	80		%T001冒険者「%T008お嬢様が%w015冒険者として\　腕を上げているのは認めますよ。\	%T001Adventurer: "%T008I do admit, my lady, %w015that your skills as an adventurer are improving.	dialogue
-s004_0B63C	00B63C	48		%T008　もうすぐ%w015一流の仲間入りでしょう。\	%T008Soon %w015you will join the ranks of the first-class.	dialogue
+s004_0B63C	00B63C	48		%T008　もうすぐ%w015一流の仲間入りでしょう。\	%T008Soon %w015you will join the ranks of first-class adventurers.	dialogue
 s004_0B680	00B680	24		%T006　でもまだ・・・\	%T006But for now...	dialogue
 s004_0B6AC	00B6AC	32		%T010　一流半、%w030ってとこ？\	%T010Shall we say, %w030class one-and-a-half?	dialogue
 s004_0B6E0	00B6E0	48		%T008　もう少し頑張りなさい、%w030もう少しね。\	%T008Try a little harder, %w030just a little.	dialogue
@@ -359,7 +359,7 @@ s004_0B794	00B794	52		%T008　もう少し頑張りましょう、%w015っての
 s004_0B7E4	00B7E4	88		%T010　まだダメですねってのを、%w045\%T006　子供向けに言い直しているだけじゃないの！\	%T010It's just 'still not good enough' %w045%T006reworded for little kids!	dialogue
 s004_0B850	00B850	52		%T006　なによ、%w015あたしって、%w015まだ子供！？\	%T006What, %w015so I'm %w015still a kid!?	dialogue
 s004_0B898	00B898	20		%T006　一流半！？\	%T006Class one-and-a-half!?	dialogue
-s004_0B8C0	00B8C0	80		%T006　あれだけ苦労して、\　『二流からやっと抜け出した』ってぐらいのもん！？」\	%T006After all I went through, I've only just 'finally made it out of second class'!?"	dialogue
+s004_0B8C0	00B8C0	80		%T006　あれだけ苦労して、\　『二流からやっと抜け出した』ってぐらいのもん！？」\	%T006After all that trouble, all I've done is barely claw my way out of second class!?"	dialogue
 s004_0B934	00B934	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
 s004_0B970	00B970	32		%T001アンジェラ「%T006ふん。\	%T001Elise: "%T006Hmph.	dialogue
 s004_0B9A4	00B9A4	40		%T006　もう少し頑張ってあげるわよ。\	%T006Fine, I'll try a little harder for you.	dialogue
@@ -390,8 +390,8 @@ s004_0C12C	00C12C	196	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・\　俺
 s004_0C278	00C278	220	アンジェラ	%X0004%nアンジェラ%X0108「さあ、思い切り修行しなくちゃ！\　と分かったとたんに、ちゃあんと修行場が見つかる。よく出来た脚本ね♪\　西の果て、ウエストエンドか。\　さっそく行ってみましょ。\　迷宮もあるって言うし、楽しみ☆」\	[Elise] Okay, time to train to the fullest! And the second I figure that out, whaddaya know, I find a training ground. What a well-written script♪ The far end of the west, West End, huh? Let's go check it out right away. I hear there's a dungeon, too. I can't wait☆	dialogue
 s004_0C370	00C370	932	戦士ネロ	%X0004%n戦士ネロ%X0108「何が良く出来た脚本だ、出来すぎって言うんだ\よ、こんなのは。\　大体だなあ・・・\　姫さまが修行したいなんて言うから、\大慌てで迷宮を用意して修行場ってことに\したんじゃないか」\%X0004%nメイミ%X0108「うふふ・・・本当に、あの子の思った通りに\世界は動いているわね」\%X0004%n戦士ネロ%X0108「なに？」\%X0004%nメイミ%X0108「だってそうでしょ。\　あの子の言ったこと、ちゃあんと実現してる」\\%X0004%n戦士ネロ%X0108「俺たちがわざわざ実現してやってるんだ」\%X0004%nメイミ%X0108「何のために？」\\%X0004%n戦士ネロ%X0108「金のためだよ！\　金持ちの親父さんがたんまりギャラをくれる\からさ！」\%X0004%nメイミ%X0108「何を怒ってるんだか。\　その辺の本音を探られるの、イヤ？」\%X0004%n戦士ネロ%X0108「やかましい」\%X0004%n戦士ネロ%X0108「余計なおしゃべりはやめて、次の迷宮を\作りに行けよ。砂漠のときみたいに、\間に合うかどうかでハラハラさせるな」\%X0004%nメイミ%X0108「はいはい。\　あたしも迷宮建設料、いっぱいもらえる\しね♪」\	[Nero] Well-written script, my foot. It's TOO well-written, that's what it is. I mean, c'mon... The Princess said she wanted to train, so we scrambled to get a dungeon ready and passed it off as a training ground. [Kate] Hee hee... The world really does move exactly the way that girl thinks it will. [Nero] Huh? [Kate] Well, doesn't it? Everything she says comes true, just like that. [Nero] That's us going out of our way to MAKE it come true. [Kate] And what for? [Nero] For the money! Her rich old man pays me a whopping fee! [Kate] What are you getting so mad about? You don't like people poking at your real feelings? [Nero] Shut up. [Nero] Quit yapping and go build the next dungeon. Don't leave me sweating over whether you'll make it in time, like you did in the desert. [Kate] Okay, okay. I get a nice fat dungeon-building fee, too, after all♪	dialogue
 s004_0C74C	00C74C	116	アンジェラ	%X0004%nアンジェラ%X0108「ウエストエンド、ここね。\　修行場とか道場とかに入るときって、\何て言って入るんだっけ？\	[Elise] West End, this is it. When you walk into a training ground or a dojo or whatever, what are you supposed to say again?	dialogue
-s004_0C7D4	00C7D4	48		　たのもー！\　とか言って入るのよね、確か」\	"Halloo! I seek a challenge!" You say something like that, I'm pretty sure.	dialogue
-s004_0C888	00C888	80	アンジェラ	%X0004%nアンジェラ%X0108「最初の修行は完璧☆\　次の修行場はどんなのかしら？」\	[Elise] My first training was perfect☆ I wonder what the next training ground is like?	dialogue
+s004_0C7D4	00C7D4	48		　たのもー！\　とか言って入るのよね、確か」\	"A challenger has arrived!" I'm pretty sure that's what you're supposed to say.	dialogue
+s004_0C888	00C888	80	アンジェラ	%X0004%nアンジェラ%X0108「最初の修行は完璧☆\　次の修行場はどんなのかしら？」\	[Elise] I totally nailed my first training session☆ I wonder what the next training ground is like?	dialogue
 s004_0C95C	00C95C	156	アンジェラ	%X0004%nアンジェラ%X0108「うーん。\　やり残したクエストがあるけど、\次行っちゃっていいかな・・・\　とりあえずいいか。\　やる気になったらまた来ればいいわ」\	[Elise] Hmm. There's a quest I haven't finished, but is it okay to just move on...? Eh, it's fine for now. If I ever feel like it, I can come back.	dialogue
 s004_0CA44	00CA44	100	アンジェラ	%X0004%nアンジェラ%X0108「んー・・・？\　ここじゃないわよ、ウエストエンドって\修行場に行くのよ」\	[Elise] Hmm...? This isn't it. I'm going to a training ground called West End.	dialogue
 s004_0CAC0	00CAC0	104	アンジェラ	%X0004%nアンジェラ%X0108「スノーブランチか。\　・・・何か、寒くなってきたわね。\　雪国なんて初めて」\	[Elise] Snow Branch, huh? ...It's getting kinda chilly. I've never been to snow country before.	dialogue
@@ -405,7 +405,7 @@ s004_0CF0C	00CF0C	108	アンジェラ	%X0004%nアンジェラ%X0108「勾玉の�
 s004_0CFC4	00CFC4	100	アンジェラ	%X0004%nアンジェラ%X0108「北の村・・・\　ここじゃないわよ、あたしは\アイスフィールドに行くのよ」\	[Elise] North Town... This isn't it. I'm going to Ice Field.	dialogue
 s004_0D048	00D048	76	アンジェラ	%X0004%nアンジェラ%X0108「北の村、か。\　なーんの工夫もない名前ね・・・」\	[Elise] North Town, huh? Wow, they put zero effort into that name...	dialogue
 s004_0D12C	00D12C	88	アンジェラ	%X0004%nアンジェラ%X0108「赤い勾玉のクエスト、まだ済んでないけど。\　いいかしら？」\	[Elise] I haven't finished the Red Magatama quest yet. Is that okay?	dialogue
-s004_0D1B4	00D1B4	88	アンジェラ	%X0004%nアンジェラ%X0108「幽霊屋敷は南の森にあるのよね。\　どんなとこかな、楽しみ♪」\	[Elise] The haunted mansion's in the forest to the south, right? I wonder what it's like. Can't wait♪	dialogue
+s004_0D1B4	00D1B4	88	アンジェラ	%X0004%nアンジェラ%X0108「幽霊屋敷は南の森にあるのよね。\　どんなとこかな、楽しみ♪」\	[Elise] The Haunted Mansion's in the forest to the south, right? I wonder what it's like. Can't wait♪	dialogue
 s004_0D244	00D244	100	アンジェラ	%X0004%nアンジェラ%X0108「おお。\　空も晴れて雪もなくなって、暖かい。\　この辺は雪国じゃないんだ？\	[Elise] Ooh. The sky's cleared up, the snow's gone, and it's warm. So it's not snow country around here?	dialogue
 s004_0D2BC	00D2BC	92		　んー、なんか逆よねー。\　幽霊屋敷のある場所こそ、ゾクゾクッと\寒気が走って欲しいのに」\	Hmm, isn't that kinda backward? A place with a haunted mansion is exactly where I want icy chills running down my spine.	dialogue
 s004_0D39C	00D39C	124	アンジェラ	%X0004%nアンジェラ%X0108「さあ、次行ってみましょ。\　・・・って、どこ行けばいいんだ？\　ま、入れそうなとこ探せばいいか」\	[Elise] Okay, on to the next place. ...Wait, where am I supposed to go? Eh, I'll just look for someplace that'll let me in.	dialogue
@@ -485,7 +485,7 @@ s004_0ED14	00ED14	16		スノーランド	Snow Land	choice
 s004_0ED30	00ED30	32		＊　どの州に移動しましょう？\	* Which land will you travel to?	dialogue
 s004_0ED6C	00ED6C	212	アンジェラ	%X0004%nアンジェラ%X0108「この国で制覇してないのはここ、\カオスランドだけね。\　最強最悪の魔物、いるに違いないわ！\　何となくそう思うだけだけど。\　あたしが思ったことは全部実現するんだ\から、間違いないわよ♪」\	[Elise] The only place in this country I haven't conquered is here, Chaos Land. The strongest, baddest monster ever has just gotta be here! I mean, it's only a feeling, but still. Everything I think comes true, so there's no mistake♪	dialogue
 s004_0EE84	00EE84	164	戦士ネロ	%X0004%n戦士ネロ%X0108「こりない姫さまだな。\　あんなお面だけのヤサ男、ほっときゃいい\のに。\　カオスランドにまで付き合わされる我が身が\みじめだぜ、全く・・・」\	[Nero] The Princess never learns. She oughta forget that pretty boy, he's nothing but a face. And here I am, getting dragged all the way to Chaos Land. It's just pathetic, I tell ya...	dialogue
-s004_0EFAC	00EFAC	160	アンジェラ	%X0004%nアンジェラ%X0108「お？\　いきなり分かれ道になってるわね。\\　北の村に行って、失われた迷宮の場所を\聞かなくちゃ。\　北って、マッシュルームって村？」\	[Elise] Huh? There's a fork in the road right off the bat. I've gotta go to the north town and ask where the lost dungeon is. North... is that the village called Mushroom Woods?	dialogue
+s004_0EFAC	00EFAC	160	アンジェラ	%X0004%nアンジェラ%X0108「お？\　いきなり分かれ道になってるわね。\\　北の村に行って、失われた迷宮の場所を\聞かなくちゃ。\　北って、マッシュルームって村？」\	[Elise] Huh? There's a fork in the road right off the bat. I've gotta go to the village to the north and ask where the lost dungeon is. North... is that the village called Mushroom Woods?	dialogue
 s004_0F07C	00F07C	84	アンジェラ	%X0004%nアンジェラ%X0108「ここじゃないわよ。\　あたしはマッシュルームに行くのよ」\	[Elise] This isn't it. I'm going to Mushroom Woods.	dialogue
 s004_0F0F0	00F0F0	76	アンジェラ	%X0004%nアンジェラ%X0108「ここじゃないわよ。\　あたしはロストに行くのよ」\	[Elise] This isn't it. I'm going to Lost.	dialogue
 s004_0F15C	00F15C	88	アンジェラ	%X0004%nアンジェラ%X0108「ここじゃないわよ。\　あたしはチェリーポイントに行くのよ」\	[Elise] This isn't it. I'm going to Cherry Point.	dialogue
@@ -499,7 +499,7 @@ s004_0F5C0	00F5C0	88	アンジェラ	%X0004%nアンジェラ%X0108「さー、�
 s004_0F6DC	00F6DC	168	アンジェラ	%X0004%nアンジェラ%X0108「ロスト、ここね。\　失われた古代遺跡があるってのは。\\　そこに天使の紋章があるのよね。\　なにしろ、あたしがそう思ったんだから\間違いないわ」\	[Elise] Lost, this is it. The place with the lost ancient ruins. And the Angel Crest is in there. I mean, I thought so, so it's gotta be true.	dialogue
 s004_0F798	00F798	104	アンジェラ	%X0004%nアンジェラ%X0108「んで、なんか、他にも探さなきゃいけないのが\あったような・・・\　なんだっけ？\	[Elise] Wait, wasn't there something else I was supposed to look for, too...? What was it again?	dialogue
 s004_0F814	00F814	68		　まあいいわ、見つければ思い出すでしょ。\　あーこれこれ！　って」\	Whatever, I'll remember once I find it. Like, "Oh yeah, this thing!"	dialogue
-s004_0F8EC	00F8EC	196	アンジェラ	%X0004%nアンジェラ%X0108「さあ、次行ってみましょ。\　終わりの村ね、その先のホーンテッドって\ところに、幽霊屋敷があるのよね。\　そこであたしは鏡の紋章を見つけて大喜び！\　これが予言だもんね♪」\	[Elise] Okay, on to the next place. That's Endsville, and past that is Haunted, where the haunted mansion is. And there I find the Mirror Crest and jump for joy! That's what the prophecy says, after all♪	dialogue
+s004_0F8EC	00F8EC	196	アンジェラ	%X0004%nアンジェラ%X0108「さあ、次行ってみましょ。\　終わりの村ね、その先のホーンテッドって\ところに、幽霊屋敷があるのよね。\　そこであたしは鏡の紋章を見つけて大喜び！\　これが予言だもんね♪」\	[Elise] Okay, on to the next place. That's Endsville, and past that is Haunted, where the Haunted Mansion is. And there I find the Mirror Crest and jump for joy! That's what the prophecy says, after all♪	dialogue
 s004_0FA74	00FA74	320	アンジェラ	%X0004%nアンジェラ%X0108「きゃー☆　何、ここの森？\　ピンク色ですごいきれい！」\%X0004%nパロ%X0108「サクラ！　サクラ！」\%X0004%nアンジェラ%X0108「サクラって言うの？\　あっ、サクランボの木！？\　チェリーか、チェリーポイントだもんね！\　よしっ、パロちゃん、ピンク、\この町に入りましょ！\　サクラ見物していきましょ♪」\	[Elise] Eeee☆ What is this forest!? It's all pink and super pretty! [Paro] CHERRY BLOSSOMS! CHERRY BLOSSOMS! [Elise] They're called cherry blossoms? Oh, so these are cherry trees!? Cherry, as in Cherry Point, duh! Okay, Paro-chan, Pinky, we're going into this town! Let's go see the cherry blossoms♪	dialogue
 s004_0FC24	00FC24	56	アンジェラ	%X0004%nアンジェラ%X0108「さあ、次行ってみましょ☆」\	[Elise] Okay, on to the next place☆	dialogue
 s004_0FC70	00FC70	96	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・\　チェリーポイントも抜けたか。\　地獄山がすぐそこだな・・・」\	[Nero] ...So she's through Cherry Point, too. Evil Mountain's right up ahead...	dialogue
@@ -513,7 +513,7 @@ s004_10364	010364	72	アンジェラ	%X0004%nアンジェラ%X0108「えーっ�
 s004_10470	010470	96	アンジェラ	%X0004%nアンジェラ%X0108「ここね。\　チェリーポイントの町長さんが言っていた\地獄山ってのは。\	[Elise] This is it. The Evil Mountain that the mayor of Cherry Point was talking about.	dialogue
 s004_104E4	0104E4	76		　町長さんはニセの紋章をつかまされた\のよね、あたしも気をつけなくちゃね」\	The mayor got stuck with a fake crest, so I've gotta watch out, too.	dialogue
 s004_105A8	0105A8	108	戦士ネロ	%X0004%n戦士ネロ%X0108「地獄山も抜けたか。\　これでカオスフィールドまで道はつながって\しまったな―――」\	[Nero] So she's past Evil Mountain, too. Now the road's open all the way to Chaos Field--	dialogue
-s004_10660	010660	80	アンジェラ	%X0004%nアンジェラ%X0108「カオスフィールドか。\　占いでは今大凶の地なのよね。\	[Elise] Chaos Field, huh? According to my fortune, this place is the worst possible luck right now.	dialogue
+s004_10660	010660	80	アンジェラ	%X0004%nアンジェラ%X0108「カオスフィールドか。\　占いでは今大凶の地なのよね。\	[Elise] Chaos Field, huh? My fortune says I'll have the worst luck ever if I go in there right now.	dialogue
 s004_106F8	0106F8	172	アンジェラ	%X0004%nアンジェラ%X0108「カオスフィールド、今こそ入る時だわ。\　今のあたしにとって、最高の幸運の地☆\\　さあ、最後の戦いに行くわよ。\　待ってなさい、プリンセスカオス！\	[Elise] Chaos Field, now's the time to go in. For me, right now, it's the luckiest place there is☆ Okay, off to the final battle. Just you wait, Princess Chaos!	dialogue
 s004_107B8	0107B8	88		　・・・最後の戦いってことは、ここに\入ったが最後、ハッピーエンドまで\まっしぐらね。\	...If it's the final battle, that means once I go in, there's no stopping till the happy ending.	dialogue
 s004_10818	010818	20		ちょっと引き返す	Go back a bit	choice
@@ -527,7 +527,7 @@ s004_10A9C	010A9C	136		　幸運の地はホーンテッドだっけ。\　で�
 s004_10B80	010B80	72	フリオ	%X0004%nフリオ%X0108「お姉さん！」\%X0004%nアンジェラ%X0108「あら。\	[Julio] Miss! [Elise] Oh.	dialogue
 s004_10BDC	010BDC	88		　帰れって言ったのにこやつは・・・\　明るいのね、まさかルードヴィッヒに\会えたとか？」\	I told you to go home, and here you are, you little... You're awfully cheerful. Don't tell me you found Ludwig?	dialogue
 s004_10C48	010C48	216	フリオ	%X0004%nフリオ%X0108「うん、賢者の森で見つけたんだ！」\%X0004%nアンジェラ%X0108「あんなとこで何をしていたの」\\%X0004%nフリオ%X0108「木の上から声がしたからすぐわかった。\　ほら、ルードヴィッヒだよ、紹介するよ♪」\	[Julio] Uh-huh, I found him in Sage Forest! [Elise] What was he doing in a place like that? [Julio] I heard his voice from up in a tree, so I knew right away. Look, this is Ludwig. Let me introduce you♪	dialogue
-s004_10D34	010D34	148	アンジェラ	%X0004%nアンジェラ%X0108「木の上で何をやってたってのよ。\　紹介するったって、ルードヴィッヒはどこよ」\%X0004%nフリオ%X0108「だからほら、木の上」\	[Elise] What the heck was he doing up in a tree? And you say "introduce," but where IS this Ludwig? [Julio] I told you, look, up in the tree.	dialogue
+s004_10D34	010D34	148	アンジェラ	%X0004%nアンジェラ%X0108「木の上で何をやってたってのよ。\　紹介するったって、ルードヴィッヒはどこよ」\%X0004%nフリオ%X0108「だからほら、木の上」\	[Elise] What the heck was he doing up in a tree? And how are you gonna introduce me to Ludwig if I can't even see him? [Julio] I told you, look, up in the tree.	dialogue
 s004_10DDC	010DDC	40	アンジェラ	%X0004%nアンジェラ%X0108「え・・・？」\	[Elise] Huh...?	dialogue
 s004_10E18	010E18	168	ルードヴィッヒ	%X0004%nルードヴィッヒ%X0108\「ホー」\%X0004%nアンジェラ%X0108「・・・」\%X0004%nルードヴィッヒ%X0108\「ホー、ホー」\%X0004%nアンジェラ%X0108「オウルちゃん・・・？」\	[Ludwig] Hoo. [Elise] ... [Ludwig] Hoo, hoo. [Elise] Owly-chan...?	dialogue
 s004_10ED4	010ED4	228	フリオ	%X0004%nフリオ%X0108「ルードヴィッヒもお姉さんに会えて\喜んでるよ。\　あはは、ホーホーしか言わないけど。\　小さい時は色々お話してくれたって思ってた。\　きっと、小さかった僕には、フクロウの声が\お話している声に聞こえたんだね」\	[Julio] Ludwig's happy to see you, too, Miss. Aha ha, all he says is "hoo, hoo," though. I used to think he told me all sorts of things when I was little. I guess because I was so small, an owl's hooting sounded like talking to me.	dialogue

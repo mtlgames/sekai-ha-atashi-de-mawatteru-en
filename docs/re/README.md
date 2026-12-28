@@ -18,5 +18,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | tables.md | message and record tables, EBOOT strings | verified on disc, runtime limits pending |
 | extraction.md | TSVs, codecs, duplicate paths and coverage | verified by tests/test_extract.py |
 | font.md | FONT.BIN proportional font | verified |
+| tokens.md | EBOOT patch: string tokens, word wrap, condensed letters | verified in cold-boot shots |
 | graphics.md | every image and movie with text | verified by eye, sampled on marker tour |
 | debug.md | debug tool: warp, string viewer, scene list, emulator facts | verified in the emulator |

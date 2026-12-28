@@ -48,6 +48,7 @@ Names of monsters, items, gear, spells, attacks, dishes, quests, places and Pout
 | 冒険者様 | adventurer | | a common noun, so no -sama | |
 | アップルタウンの北の村 | village north of Apple Town | | the mushroom village, not North Town | |
 | 北の村で失われた迷宮 | village to the north | | the same village | |
+| 北の村に行って | village to the north | | the same village | |
 | カオスロード | Chaos Lord | | | |
 | 失われた迷宮 | lost dungeon | | | |
 | 聖水 | holy water | | | |
@@ -97,7 +98,7 @@ Names of monsters, items, gear, spells, attacks, dishes, quests, places and Pout
 | 紋章 | crest / Crest | | the fakes end in ’ on screen: `Evil Crest’` | |
 | 勾玉 | magatama / Magatama | | | |
 | 道具屋 | Item Shop / item shop | | | |
-| 武具屋 / 武器屋 | Arms Shop / arms shop | | | |
+| 武具屋 / 武器屋 | Arms Shop / arms shop / arms dealer | | the person is the arms dealer | |
 | 宿屋 | inn / Inn | | | |
 | 広場 | plaza / Plaza | | | |
 | クエスト | quest / Quest | | | |
