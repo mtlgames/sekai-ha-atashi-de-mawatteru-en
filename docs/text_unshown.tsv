@@ -1,0 +1,115 @@
+id	reason
+e0E7530	written into the save file for the PSP's own save list (scene save_menu shows that list)
+e0E754C	written into the save file for the PSP's own save list (scene save_menu shows that list)
+e0E755C	written into the save file for the PSP's own save list (scene save_menu shows that list)
+e0E759C	error in the PSP's own message dialog: needs a damaged save
+e0E75C8	error in the PSP's own message dialog: needs a missing or full Memory Stick
+e0E7674	error in the PSP's own message dialog: needs a missing or full Memory Stick
+m036_104	damage pop-up, 55 px, same place and size as Miss, Critical and Poison, which are shown
+m037_011	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_012	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_013	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_016	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_017	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_018	drawn glued to its neighbours (Check your items. (Not in town)): scenes menu_town, stress
+m037_054	no code reads this slot (tools/debug/fetched.py)
+m037_057	no code reads this slot (tools/debug/fetched.py); the titles in use (Elise's Gear, Elise's Magic) come from other rows
+m037_072	no code reads this slot (tools/debug/fetched.py)
+m037_073	no code reads this slot (tools/debug/fetched.py)
+m037_075	no code reads this slot (tools/debug/fetched.py)
+m037_076	no code reads this slot (tools/debug/fetched.py)
+m037_080	loaded with the quest page's labels, but finished quests show a star (scene quests_done)
+m037_083	no code reads this slot (tools/debug/fetched.py)
+m037_084	no code reads this slot (tools/debug/fetched.py); the titles in use (Elise's Gear, Elise's Magic) come from other rows
+m037_097	no code reads this slot (tools/debug/fetched.py); the titles in use (Elise's Gear, Elise's Magic) come from other rows
+m038_003	one short line in the field's pop-up, 208 px wide; its neighbours m038_005 to 029 are shown
+m038_004	no code reads this slot (tools/debug/fetched.py)
+m038_010	one word (Ended) in the place of the count on the dungeon quest page; the count is shown there
+m038_013	no code reads this slot (tools/debug/fetched.py)
+m038_014	no code reads this slot (tools/debug/fetched.py)
+m038_016	drawn glued to the name (Elise's Pouts): scenes field_pout*
+m038_017	no code reads this slot (tools/debug/fetched.py)
+m038_018	no code reads this slot (tools/debug/fetched.py)
+m040_000	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_001	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_008	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_009	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_010	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_012	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_014	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_015	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_016	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_018	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_022	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_023	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_027	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_028	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_029	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_030	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_031	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_034	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_036	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_038	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m040_039	no code reads bank 40: the PSP's own save dialogs replaced it (tools/debug/fetched.py)
+m041_056	no code reads this slot (tools/debug/fetched.py)
+m041_078	no code reads this slot (tools/debug/fetched.py)
+m041_079	no code reads this slot (tools/debug/fetched.py)
+m042_010	name entry, cut from the game: its screen is never opened (docs/re/tables.md)
+m042_011	name entry, cut from the game: its screen is never opened (docs/re/tables.md)
+m042_012	name entry, cut from the game: its screen is never opened (docs/re/tables.md)
+m042_013	name entry, cut from the game: its screen is never opened (docs/re/tables.md)
+m042_014	name entry, cut from the game: its screen is never opened (docs/re/tables.md)
+m043_003	one word (Event) for the button bar of the bestiary; Look and Description are shown there
+m043_027	no code reads this slot (tools/debug/fetched.py)
+m043_038	no code reads this slot (tools/debug/fetched.py)
+r000_000_028	counter word after a number, empty in English: nothing to draw
+r000_001_028	counter word after a number, empty in English: nothing to draw
+r000_002_028	counter word after a number, empty in English: nothing to draw
+r000_003_028	counter word after a number, empty in English: nothing to draw
+r000_004_028	counter word after a number, empty in English: nothing to draw
+r000_005_028	counter word after a number, empty in English: nothing to draw
+r000_006_028	counter word after a number, empty in English: nothing to draw
+r000_007_028	counter word after a number, empty in English: nothing to draw
+r000_008_028	counter word after a number, empty in English: nothing to draw
+r000_009_028	counter word after a number, empty in English: nothing to draw
+r000_010_028	counter word after a number, empty in English: nothing to draw
+r000_011_028	counter word after a number, empty in English: nothing to draw
+r000_012_028	counter word after a number, empty in English: nothing to draw
+r000_013_028	counter word after a number, empty in English: nothing to draw
+r000_014_028	counter word after a number, empty in English: nothing to draw
+r000_015_028	counter word after a number, empty in English: nothing to draw
+r000_016_028	counter word after a number, empty in English: nothing to draw
+r000_017_028	counter word after a number, empty in English: nothing to draw
+r000_018_028	counter word after a number, empty in English: nothing to draw
+r000_019_028	counter word after a number, empty in English: nothing to draw
+r000_020_028	counter word after a number, empty in English: nothing to draw
+r000_021_028	counter word after a number, empty in English: nothing to draw
+r000_022_028	counter word after a number, empty in English: nothing to draw
+r000_023_028	counter word after a number, empty in English: nothing to draw
+r000_024_028	counter word after a number, empty in English: nothing to draw
+r000_025_028	counter word after a number, empty in English: nothing to draw
+r000_026_028	counter word after a number, empty in English: nothing to draw
+r000_027_028	counter word after a number, empty in English: nothing to draw
+r000_028_028	counter word after a number, empty in English: nothing to draw
+r000_029_028	counter word after a number, empty in English: nothing to draw
+r000_030_028	counter word after a number, empty in English: nothing to draw
+r000_031_028	counter word after a number, empty in English: nothing to draw
+r000_032_028	counter word after a number, empty in English: nothing to draw
+r000_033_028	counter word after a number, empty in English: nothing to draw
+r000_034_028	counter word after a number, empty in English: nothing to draw
+r000_035_028	counter word after a number, empty in English: nothing to draw
+r000_036_028	counter word after a number, empty in English: nothing to draw
+r000_037_028	counter word after a number, empty in English: nothing to draw
+r000_038_028	counter word after a number, empty in English: nothing to draw
+r000_039_028	counter word after a number, empty in English: nothing to draw
+r000_040_028	counter word after a number, empty in English: nothing to draw
+r000_041_028	counter word after a number, empty in English: nothing to draw
+r000_042_028	counter word after a number, empty in English: nothing to draw
+r000_043_028	counter word after a number, empty in English: nothing to draw
+r000_044_028	counter word after a number, empty in English: nothing to draw
+r000_045_028	counter word after a number, empty in English: nothing to draw
+r005_155_024	drawn (scene bag*, Cold Halter); the log leaves out words equal to the item before
+r015_029_020	the spell list ends before Return: the field's own Return button replaces it (scene spells)
+r033_095_020	dummy record of the disc (Weapon 95)
+r035_012_020	drawn (scene bag*, Dried Venomlime); the log leaves out words equal to the item before
+xmb_title	title in the PSP's own menu, not drawn by the game

@@ -155,10 +155,17 @@ def mimic(t):
         names.put(128, n)
         again(f"name{n}")
     names.put(128, 128)
+    battle = t.game.u32(0x088E936C)
+    t.poke(0x08879528, "I", 0)  # else: no part left to learn, the battle ends
     for n in range(42, 80):
-        for slot in (42, 58):
+        for slot in (42, 44, 46, 54, 56, 58, 61, 66, 76, 79):  # "can't equip", one per part
             t.message(36, slot, n)
-        again(f"line{n}")
+        t.poke(battle + 0x1C, "I", 0x2F)  # the state that looks for a part to learn and draws the page
+        t.poke(battle, "I", 0)
+        t.do("90 -")
+        t.shot(f"line{n}")
+        if f"m036_{n:03d}" not in t.shown:
+            raise ValueError(f"line {n} not drawn")
     t.do("tap circle", "30 -", "tap circle", "60 -")
     t.shot("mimicked")
     t.do("tap circle", "60 -")
@@ -206,6 +213,49 @@ def battle_empty(t):
         t.shot(f"no_{name}")
         t.do("tap cross", "30 -")
         t.shot(f"no_{name}_closed")
+
+
+def battle_starts(t):
+    """The three ways to begin a battle, and the first page with no Pout known."""
+    t.do(*LOAD, "300 -")
+    for name, moves, known in (("first", 1, b"\xff"), ("lost", 2, b"\xff"), ("no_pout", 0, b"\0")):
+        strong(t)
+        t.game.write(t.vm + POUTS, known * 8)
+        if name == "first":
+            t.do("tap down", "tap circle", "200 -")
+        for _ in range(12):
+            t.do("20 down" if _ % 2 else "20 left", "100 -", "tap circle", "160 -")
+            t.shot(f"{name}_way{_}")
+            if "m036_009" in t.drawn():
+                break
+        else:
+            raise ValueError("no battle")
+        t.do(*[f"tap down {STEP}"] * moves, "tap circle 20 10")
+        film(t, f"{name}_", 240, 20)
+        if name == "first":
+            t.do(*[f"tap right {STEP}"] * 5, "tap circle", "300 -", "tap circle", "200 -")  # run away
+        elif name == "lost":
+            t.do("300 -", "tap circle", "200 -")
+
+
+def battle_rare(t):
+    """Pouts paid for by the story ("Pout Frenzy"), and the one that calls the monster weak."""
+    fight(t)
+    t.poke(t.game.u32(0x088E936C) + 0xA48, "B", 1)
+    t.do(*[f"tap right {STEP}"] * 2, "tap circle 20 60")
+    t.shot("frenzy")
+    t.do("tap cross 20 40")
+    t.game.write(t.vm + POUTS, struct.pack("<Q", 1 << 42))
+    t.poke(t.vm + 0x306AB, "B", 1)  # Elise's dark side: Pouts 38 to 43 are hers alone
+    t.do("tap circle 20 60")
+    t.shot("wimp_list")
+    t.do("tap circle 20 40", "tap circle 10 10")
+    for n in range(20):
+        t.game.step(20)
+        t.shot(f"wimp{n:02d}")
+        if "m036_092" in t.shown:
+            return
+    raise ValueError("the monster is no wimp")
 
 
 def ending(t, n, taps):
@@ -532,11 +582,18 @@ STATUS = [1, 5, 7, *range(12, 38)]  # m036 rows drawn after a fighter's name
 def battle_status(t):
     """Every "Name: condition" line: the Pout "Hush" silences the enemy, and its message slots show row n instead."""
     fight(t)
-    for n in STATUS:
+    todo = list(STATUS)
+    for _ in range(3 * len(STATUS)):  # a turn in which the enemy is still silenced shows no line: try again
+        if not todo:
+            return
+        n = todo.pop(0)
         for slot in (4, 18, 22):
             t.message(36, slot, n)
         refill(t)
         act(t, 2, f"status{n:03d}", pick=1)
+        if f"m036_{n:03d}" not in t.shown:
+            todo.append(n)
+    raise ValueError(f"never shown: {todo}")
 
 
 def banner_names(iso):
@@ -644,21 +701,9 @@ def floors(t):
 
 
 def tips(t):
-    """Every loading line: all of them read as line n on the way into the town and out again (circle all the way)."""
-    t.do(*LOAD, "300 -")
-    for n in range(16):
-        for slot in range(16):
-            t.message(44, slot, n)
-        t.log.take()
-        for k in range(600):
-            t.game.step(4, ["circle"] if k % 20 < 5 else [])
-            if any(r.x == r.y == 0 for r in t.log.rows):  # drawn into a texture, then moved
-                break
-        else:
-            raise ValueError(f"no loading screen for line {n}")
-        t.game.step(4)
-        t.shot(f"tip{n:02d}")
-        t.do("60 -")
+    """The loading screen behind the title, with one of its lines (the other scenes draw all 16, seldom in a shot)."""
+    t.do(*LOAD)
+    film(t, "load", 300)
 
 
 def travel(t, land):
@@ -832,6 +877,43 @@ def food(t):
             t.do(f"tap down {STEP}")
 
 
+def shops_party(t):
+    """What towns show only with every Pout known and a friend along: seconds at the inn, whose gear a purchase is."""
+    t.do(*INN)
+    t.game.write(t.vm + POUTS, b"\xff" * 8)
+    t.do("tap circle", "90 -", "tap circle", "60 -", "tap circle")
+    for n in range(24):
+        t.do("40 -")
+        t.shot(f"meal{n:02d}")
+        if "m041_092" in t.shown:
+            break
+        t.do("tap circle")
+    t.do(*["tap cross", "90 -"] * 4)
+    t.shot("map")
+    companions(t)
+    t.poke(t.vm + tour.MONEY, "I", 99999)
+    t.do("20 right", "90 -", "20 down", "90 -", "tap circle", "200 -")
+    until(t, "m041_000")
+    t.do("tap circle", "60 -")
+    t.shot("weapons")
+    t.do("tap rtrigger", "40 -")
+    t.shot("weapons_r")
+
+
+def gate(t):
+    """The town gate's "Go Outside" (a third choice where the road goes on) in the place of "Stay Here"."""
+    t.do(*LOAD, "300 -")
+    t.message(38, 2, 1)
+    t.do("tap down", "tap circle", "200 -", "20 down", "100 -")
+    t.log.take()
+    until(t, "m038_044")  # her talk, then the button hints
+    t.do("100 -")
+    t.do("20 up", "200 -", "tap circle", "100 -")
+    t.shot("gate")
+    if "m038_001" not in t.shown:
+        raise ValueError("no gate")
+
+
 def quests(t):
     """The quest board and the personal quests (give them status 2: giver and text are shown)."""
     t.do(*LOAD)
@@ -842,6 +924,24 @@ def quests(t):
     t.shot("board2")
     t.do(f"tap up {STEP}", f"tap right {STEP}")
     entries(t, "personal", 20, per_page=99)
+
+
+def quests_done(t):
+    """Both quest lists with nothing left to do: town quests with count 0, personal quests with status 3 and 4."""
+    t.do(*FIELD)
+    t.poke(t.vm + 0x301B0, "4h", 0, 0, 1, 0)
+    t.poke(t.vm + 0x301CC, "h", 2)
+    t.poke(t.vm + QUESTS, "20h", *[3, 4] * 10)
+    t.do("tap rtrigger", "90 -")
+    t.shot("town")
+    t.do(f"tap right {STEP}")
+    t.shot("personal")
+    t.do(*["tap cross", "60 -"], "tap triangle", "60 -", *[f"tap down {STEP}"] * 4, "tap circle", "90 -")
+    t.shot("menu_town")
+    t.do(f"tap right {STEP}")
+    t.shot("menu_personal")
+    t.do(f"tap down {STEP}")
+    t.shot("menu_personal1")
 
 
 def catalog(t):
@@ -965,6 +1065,11 @@ SCENES = {
     "menu_items": ("field", menu_items),
     "menu_items_kept": ("field", menu_items_kept),
     "mimicry_page": ("field", mimicry_page),
+    "battle_starts": ("field", battle_starts),
+    "battle_rare": ("field", battle_rare),
+    "quests_done": ("field", quests_done),
+    "shops_party": ("field", shops_party),
+    "gate": ("field", gate),
     "vixen": ("field", vixen),
     "hush": ("field", hush),
     "paro_learns": ("field", paro_learns),

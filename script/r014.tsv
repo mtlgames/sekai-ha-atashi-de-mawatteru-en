@@ -20,7 +20,7 @@ r014_008_028	0003C8	84		魔物のレベルを１０上げます{cr}　　　　�
 r014_011_000	000508	28		今日のあたしは熱いわよ	I'm hot stuff today!	r014_name
 r014_011_028	000524	84		※闇専用：しばらくの間攻撃力が高まります（時間がたつとだんだん元に戻ります）	※Dark only: Raises attack for a while (wears off over time)	r014_description
 r014_012_000	00057C	28		あたしって太らない子だし	I never gain weight!	r014_name
-r014_012_028	000598	84		宿屋で好きなだけ食事ができます	Lets you eat all you want at the inn	r014_description
+r014_012_028	000598	84		宿屋で好きなだけ食事ができます	Eat your fill at inns	r014_description
 r014_020_000	00091C	28		宝箱を開ける	Open the chest!	r014_name
 r014_020_028	000938	84		宝箱をわがままで無理やり開けます	Forces a treasure chest open with a Pout	r014_description
 r014_021_000	000990	28		もっと魔物見つけたい	I want more monsters!	r014_name
