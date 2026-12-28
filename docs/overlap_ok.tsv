@@ -1,0 +1,14 @@
+scene	text a	text b	reason
+*quests*	*	Status	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	*	Equipment	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	*	Items	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	*	Magic	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	*	Quests	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	*	System	two screens: the quest list closes and the menu opens within 20 frames
+*quests*	HP	?	two screens: the field's HP label and a count of the quest list
+quests	Move Cursor	Move Cursor	two screens: the button bars of the quest board and of the quest list
+quests	Confirm	Turn Page	two screens: the button bars of the quest board and of the quest list
+mimic	Pinky	Elise	two screens: the battle's status and the mimicry page
+mimic	Mimic	Done	two screens: the mimicry page before and after the choice
+banners*	*Headbutt	３	the scene gives the spell Heal each action's name; in the game no spell list holds this one
+banners*	Lightsword of Death	３	the scene gives the spell Heal each action's name; in the game no spell list holds this one

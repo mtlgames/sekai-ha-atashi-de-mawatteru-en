@@ -29,7 +29,7 @@ m036_027	00034E	14		：光属性上昇	: Holy Power Up	battle
 m036_028	00035C	14		：炎属性上昇	: Fire Power Up	battle
 m036_029	00036A	14		：氷属性上昇	: Ice Power Up	battle
 m036_030	000378	14		：マヒ　回復	: Paralysis Cured	battle
-m036_031	000386	18		：マヒ　行動不能	: Still Paralyzed	battle
+m036_031	000386	18		：マヒ　行動不能	: Paralyzed, No Turn	battle
 m036_032	000398	12		：酔っ払い	: Drunk	battle
 m036_033	0003A4	14		：睡眠　回復	: Woke Up	battle
 m036_034	0003B2	18		：睡眠　行動不能	: Asleep, No Turn	battle

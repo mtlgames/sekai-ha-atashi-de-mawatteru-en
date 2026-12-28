@@ -128,7 +128,7 @@ s002_0E968	00E968	16		武器を持つ魔物	Armed monster	choice
 s002_0E97C	00E97C	16		孤独のマジョ	Lonely Witch	choice
 s002_0E990	00E990	12		なくていい	No need for one	choice
 s002_0E9A8	00E9A8	84		　孤独のマジョは前にけしかけたことが\あったな。\　じゃあ、武器を使う奴がいいか？」\	I already sicced the Lonely Witch on her once. So maybe something that uses a weapon?	dialogue
-s002_0EA08	00EA08	92	戦士ネロ	%X0004%n戦士ネロ%X0108「この俺でも苦労した相手だ、\姫さまには手ごたえ充分だろうぜ・・・」\	[Nero] Even I had a hard time with this one. Oughta give the princess a run for her money...	dialogue
+s002_0EA08	00EA08	92	戦士ネロ	%X0004%n戦士ネロ%X0108「この俺でも苦労した相手だ、\姫さまには手ごたえ充分だろうぜ・・・」\	[Nero] Even I had a hard time with this one. Oughta give the Princess a run for her money...	dialogue
 s002_0EAAC	00EAAC	100	戦士ネロ	%X0004%n戦士ネロ%X0108「魔女との戦い、予行演習をして\もらうか。\　少し厳しいけど許しなよ・・・」\	[Nero] Let's have her do a dress rehearsal for fighting witches. It'll be a little rough, but don't hold it against me...	dialogue
 s002_0EB58	00EB58	64	戦士ネロ	%X0004%n戦士ネロ%X0108「まあ、無理はさせなくて\いいか・・・」\	[Nero] Eh, no need to push her too hard...	dialogue
 s002_0EBD0	00EBD0	104	アンジェラ	%X0004%nアンジェラ%X0108「この門の先がサキュバスフィールドね。\　そこって、町とか村とかあるのかしら？\	[Elise] So Succubus Field's on the other side of this gate. I wonder if there's a town or a village or anything there?	dialogue
@@ -183,7 +183,7 @@ s002_11060	011060	108		%C001☆　わがまま「クエストめんどくさー�
 s002_110F0	0110F0	220	アンジェラ	%X0004%nアンジェラ%X0108「んで、えーっと・・・\　南の島を作ればいいなんて言ったけど、\そもそも南の島ってどういうもん？\　海だって見たことないのよね、内陸の都育ち\だし。うーん・・・\　海に浮かぶ島、ってよく聞くなあ。\	[Elise] So, ummm... I said I'd just make a southern island, but what is a southern island, anyway? I've never even seen the ocean. I'm an inland city girl. Hmmm... People always talk about islands "floating in the sea," right?	dialogue
 s002_111E0	0111E0	48		　ということは、島ってのは船の一種\なのね☆」\	Which means an island is a kind of ship☆	dialogue
 s002_11224	011224	176	戦士ネロ	%X0004%n戦士ネロ%X0108「ぜんっぜん違う！\　南の島も作れなくて、海賊退治ができる\わきゃない。\　海辺から遠くの島を見てもらうしか\ないな。\　海は南西の方だ、左下だぞ・・・！」\	[Nero] Not even close! If she can't make a southern island, no way she can take out those pirates. Guess she'll have to go to the shore and look at an island way out there. The sea's to the southwest. That's down and to the left, got it...!?	dialogue
-s002_1130C	01130C	92	アンジェラ	%X0004%nアンジェラ%X0108「門・・・閉まってるわね。\　カギもらわないと進めないか・・・」\	[Elise] The gate's... closed. I can't get through until I'm given the key, huh...?	dialogue
+s002_1130C	01130C	92	アンジェラ	%X0004%nアンジェラ%X0108「門・・・閉まってるわね。\　カギもらわないと進めないか・・・」\	[Elise] The gate's... closed. Guess I can't get through till I get that key, huh...?	dialogue
 s002_11390	011390	176	アンジェラ	%X0004%nアンジェラ%X0108「なんか、海鮮料理みたいな匂いが\するわね・・・\　南の方から？\　海鮮料理・・・と同じ匂い？\　あっ、これって、サカナの匂いじゃなくて\海の香りなんだ？\	[Elise] Something smells kinda like a seafood dinner... Is it coming from the south? The same smell... as a seafood dinner? Oh! So this isn't the smell of fish, it's the smell of the sea?	dialogue
 s002_11454	011454	64		　へー、一つ知っちゃった☆\　南の方ね、下か。\　行ってみよ♪」\	Huh, I learned something new☆ South, so that's down. Let's go see♪	dialogue
 s002_114CC	0114CC	176	アンジェラ	%X0004%nアンジェラ%X0108「なんか、海鮮料理みたいな匂いが\するわね・・・\　西の方から？\　海鮮料理・・・と同じ匂い？\　あっ、これって、サカナの匂いじゃなくて\海の香りなんだ？\	[Elise] Something smells kinda like a seafood dinner... Is it coming from the west? The same smell... as a seafood dinner? Oh! So this isn't the smell of fish, it's the smell of the sea?	dialogue
@@ -215,11 +215,11 @@ s002_11F1C	011F1C	80	戦士ネロ	%X0004%n戦士ネロ%X0108「安心しな、�
 s002_11FA4	011FA4	96	アンジェラ	%X0004%nアンジェラ%X0108「面白くないけど、さっさと次へ行くことに\しましょうか。\　・・・あら？\	[Elise] This is no fun, but I guess I'll hurry up and move on. ...Huh?	dialogue
 s002_12018	012018	76		　何よ、門、開かないじゃない。\　カギ、かかってないんじゃなかったの？」\	What the heck, the gate won't open. I thought it wasn't locked!	dialogue
 s002_1209C	01209C	100	アンジェラ	%X0004%nアンジェラ%X0108「うーむ。\　押しても、引いても、蹴っ飛ばしても、\門、開かないわね・・・」\	[Elise] Hmmm. I've pushed it, I've pulled it, I've kicked it, and the gate still won't open...	dialogue
-s002_12128	012128	168	戦士ネロ	%X0004%n戦士ネロ%X0108「へへ。\ 俺って奴は、門を開かなくするわ、魔物を\呼んでおくわ、なかなかの悪党だねえ。\　こんな俺が姫さまの前に顔を出したら\火あぶりにされるな。\	[Nero] Heh heh. Jamming the gate shut, calling in monsters... I'm turning into quite the villain. If I showed my face to the princess now, she'd burn me at the stake.	dialogue
+s002_12128	012128	168	戦士ネロ	%X0004%n戦士ネロ%X0108「へへ。\ 俺って奴は、門を開かなくするわ、魔物を\呼んでおくわ、なかなかの悪党だねえ。\　こんな俺が姫さまの前に顔を出したら\火あぶりにされるな。\	[Nero] Heh heh. Jamming the gate shut, calling in monsters... I'm turning into quite the villain. If I showed my face to the Princess now, she'd burn me at the stake.	dialogue
 s002_121D8	0121D8	8		炎の犬	Fiery dog	choice
 s002_121E4	0121E4	16		炎のスライム	Fiery Slime	choice
 s002_121F8	0121F8	12		なくていい	No need for one	choice
-s002_12210	012210	92		　俺が火あぶりにされる前に、姫さまを少し\火あぶりにしてみるか。\　炎の魔物を召喚して、な」\	So before she gets to roast me, how about I roast the princess a little? With a summoned fire monster, that is.	dialogue
+s002_12210	012210	92		　俺が火あぶりにされる前に、姫さまを少し\火あぶりにしてみるか。\　炎の魔物を召喚して、な」\	So before she gets to roast me, how about I roast the Princess a little? With a summoned fire monster, that is.	dialogue
 s002_12278	012278	56	戦士ネロ	%X0004%n戦士ネロ%X0108「さ、姫さま、頑張ってみな！」\	[Nero] All right, Princess, show me what you've got!	dialogue
 s002_122D4	0122D4	56	戦士ネロ	%X0004%n戦士ネロ%X0108「さ、姫さま、頑張ってみな！」\	[Nero] All right, Princess, show me what you've got!	dialogue
 s002_12330	012330	64	戦士ネロ	%X0004%n戦士ネロ%X0108「ま、ここは素直に通してやろう―――」\	[Nero] Eh, I'll just let her through this time--	dialogue
@@ -248,8 +248,8 @@ s002_12DA4	012DA4	124	アンジェラ	%X0004%nアンジェラ%X0108「で、持�
 s002_12E40	012E40	84	アンジェラ	%X0004%nアンジェラ%X0108「やってられないわ、\　また気が向いたら探しに来ましょ」\	[Elise] Forget this. I'll come back and look when I feel like it.	dialogue
 s002_12EDC	012EDC	212	戦士ネロ	%X0004%n戦士ネロ%X0108「ふん。\　クエストが楽しいかい、姫さま。\\　色々用意しておいてやったから、\クイーンエルフの城ができるまで、\足止めされててくれや―――\　・・・んん？\　何だ、あのハゲタカどもは・・・」\	[Nero] Heh. Having fun with your quests, Princess? I set up all kinds of stuff for you, so stay stuck here till the Queen Elf's castle is ready-- ...Hm? What's with those vultures...?	dialogue
 s002_12FC4	012FC4	76	青のコンドル	%X0004%n青のコンドル%X0108「・・・」\%X0004%n赤のコンドル%X0108「・・・」\	[Blue Condor] ... [Red Condor] ...	dialogue
-s002_13024	013024	104	戦士ネロ	%X0004%n戦士ネロ%X0108「ただのハゲタカじゃないな。\　魔物の使いだな・・・\　姫さまを見張っているのか？\	[Nero] Those ain't ordinary vultures. They're working for some monster... Are they keeping an eye on the princess?	dialogue
-s002_130A0	0130A0	240		　ははあ・・・姫さまの冒険は俺が仕組んでる\だけだってのに、本物の勇者とカン違いしてる\魔物がいるな？\　自分を退治しに来るんじゃないかと恐れて\見張らせているんだろう。\　こりゃいいや。\　姫様も、本物の勇者に一歩近づいたようだ\ぜ・・・！」\	Ha, I get it... I'm the one staging the princess's whole adventure, but some monster's got her mixed up with a real hero. It's scared she's coming to take it out, so it's having her watched. Oh, this is rich. Looks like our princess is one step closer to being a real hero...!	dialogue
+s002_13024	013024	104	戦士ネロ	%X0004%n戦士ネロ%X0108「ただのハゲタカじゃないな。\　魔物の使いだな・・・\　姫さまを見張っているのか？\	[Nero] Those ain't ordinary vultures. They're working for some monster... Are they keeping an eye on the Princess?	dialogue
+s002_130A0	0130A0	240		　ははあ・・・姫さまの冒険は俺が仕組んでる\だけだってのに、本物の勇者とカン違いしてる\魔物がいるな？\　自分を退治しに来るんじゃないかと恐れて\見張らせているんだろう。\　こりゃいいや。\　姫様も、本物の勇者に一歩近づいたようだ\ぜ・・・！」\	Ha, I get it... I'm the one staging the Princess's whole adventure, but some monster's got her mixed up with a real hero. It's scared she's coming to take it out, so it's having her watched. Oh, this is rich. Looks like our princess is one step closer to being a real hero...!	dialogue
 s002_131E0	0131E0	324	アンジェラ	%X0004%nアンジェラ%X0108「どいつもこいつも。\　勇者とみればお願いします、\お願いしますって・・・\　そりゃあ、あたしの方からクエスト欲しいって\言い出したんだけど。\　全部でクエスト何個、４個？\　だいたい、何でこんなにクエスト増えてきた\のよ？\\　ははあん・・・\　あたしを足止めしようと、誰かが陰で\糸を引いているわね？」\	[Elise] Honestly, these people. They see a hero and it's "Please help" this and "Please help" that... Okay, sure, I'm the one who said I wanted quests. But how many is that altogether, four? Why are there so many quests all of a sudden, anyway? Ohhh, I get it... Somebody's pulling strings behind the scenes to hold me up, aren't they?	dialogue
 s002_13338	013338	40	戦士ネロ	%X0004%n戦士ネロ%X0108（ぎくっ・・・）\	[Nero] (Gulp...)	dialogue
 s002_13374	013374	160	アンジェラ	%X0004%nアンジェラ%X0108「それはもちろん、闇の女王、クイーンエルフ！\\\　門は閉め切ってしまうし、よっぽどあたしが\怖いのね。\　ふふん、会うのが楽しみだわ♪」\	[Elise] And that somebody is, of course, the queen of darkness, the Queen Elf! She even shut the gate on me. She must be scared stiff. Heh heh, I can't wait to meet her♪	dialogue
@@ -329,7 +329,7 @@ s002_160E4	0160E4	132	アンジェラ	%X0004%nアンジェラ%X0108「・・・\
 s002_161A4	0161A4	108	アンジェラ	%X0004%nアンジェラ%X0108「・・・\　本当に結界、消えてるんでしょうね？\　・・・\　・・・\　・・・\　・・・\	[Elise] ...The barrier really is gone, right? ... ... ... ...	dialogue
 s002_16224	016224	88		　飛ばされない♪\　消えてるわ、風の結界。これで\クイーンエルフの城まで行けるわね☆」\	I'm not getting blown away♪ It's gone, the wind barrier's gone. Now I can get to the Queen Elf's castle☆	dialogue
 s002_16298	016298	76	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・」\%X0004%n少女の声%X0108「毎度どうも♪」\	[Nero] ... [Girl's Voice] Thank you for your business♪	dialogue
-s002_162F8	0162F8	520	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・時間稼ぎ、やれるだけ\やったからな。\　これで城ができてないなんて言うなよ」\%X0004%nメイミ%X0108「お城はとっくに出来てたわよ。\　ただ、クイーンエルフがなかなか\入り込んでくれなくてね。\　警戒してるのよ、またオジサマ戦士が\退治しに来るんじゃないかって」\%X0004%nオジサマ戦士%X0108「誰がオジサマだ」\%X0004%nメイミ%X0108「女の子専用の結界を張ったらやっと\入ってくれたわ。\　中にいるわよ、クイーンエルフ―――」\%X0004%n戦士ネロ%X0108「よし。\　あとは姫さまに任せよう。\　ご苦労さん・・・」\	[Nero] ...I stalled her for as long as I could. So don't you tell me the castle ain't ready. [Kate] Oh, the castle's been ready for ages. It's just that the Queen Elf wouldn't move in. She's on her guard, you see. She's afraid some dapper older warrior will come and beat her again. [Dapper Older Warrior] Who're you calling "older"? [Kate] She finally went in once I put up a girls-only barrier. She's in there now, the Queen Elf-- [Nero] Good. The rest is up to the princess. Nice work...	dialogue
+s002_162F8	0162F8	520	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・時間稼ぎ、やれるだけ\やったからな。\　これで城ができてないなんて言うなよ」\%X0004%nメイミ%X0108「お城はとっくに出来てたわよ。\　ただ、クイーンエルフがなかなか\入り込んでくれなくてね。\　警戒してるのよ、またオジサマ戦士が\退治しに来るんじゃないかって」\%X0004%nオジサマ戦士%X0108「誰がオジサマだ」\%X0004%nメイミ%X0108「女の子専用の結界を張ったらやっと\入ってくれたわ。\　中にいるわよ、クイーンエルフ―――」\%X0004%n戦士ネロ%X0108「よし。\　あとは姫さまに任せよう。\　ご苦労さん・・・」\	[Nero] ...I stalled her for as long as I could. So don't you tell me the castle ain't ready. [Kate] Oh, the castle's been ready for ages. It's just that the Queen Elf wouldn't move in. She's on her guard, you see. She's afraid some dapper older warrior will come and beat her again. [Dapper Older Warrior] Who're you calling "older"? [Kate] She finally went in once I put up a girls-only barrier. She's in there now, the Queen Elf-- [Nero] Good. The rest is up to the Princess. Nice work...	dialogue
 s002_16558	016558	88	アンジェラ	%X0004%nアンジェラ%X0108「やっとたどりついた・・・\　けっこうめんどくさかったわね。\	[Elise] I finally made it... That was kind of a pain.	dialogue
 s002_165C4	0165C4	108		　さあ、それじゃ世界の運命を決める会談に\出席するとしましょうか。\　あたしの世界、横取りはさせないからね」	Well then, time to attend the summit that decides the fate of the world. This is my world, and nobody's stealing it.	dialogue
 s002_16668	016668	104	戦士ネロ	%X0004%n戦士ネロ%X0108「今回は厳しい冒険だったろうに、ちゃんと\こなしてみせたな。\　立派、立派―――」\	[Nero] That was one tough adventure, and she went and pulled it off. Attagirl, Princess--	dialogue
@@ -340,7 +340,7 @@ s002_16940	016940	116	戦士ネロ	%X0004%n戦士ネロ%X0108「おいおい・�
 s002_169EC	0169EC	88	アンジェラ	%X0004%nアンジェラ%X0108「湿気で錆びちゃった、ねえ。\　なるほど、開きそうにないわね」\	[Elise] "The damp made it rust," huh. Yeah, I see. It doesn't look like it's gonna open.	dialogue
 s002_16A80	016A80	76	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・んん？\　何だ、あのハゲタカどもは・・・」\	[Nero] ...Hm? What's with those vultures...?	dialogue
 s002_16AE0	016AE0	76	青のコンドル	%X0004%n青のコンドル%X0108「・・・」\%X0004%n赤のコンドル%X0108「・・・」\	[Blue Condor] ... [Red Condor] ...	dialogue
-s002_16B40	016B40	408	戦士ネロ	%X0004%n戦士ネロ%X0108「ただのハゲタカじゃないな。\　魔物の使いだな・・・\　姫さまを見張っているのか？\　ははあ・・・姫さまの冒険は俺が仕組んでる\だけだってのに、本物の勇者と勘違いしてる\魔物がいるな？\　自分を退治しに来るんじゃないかと恐れて\見張らせているんだろう。\　姫さまも、本物の勇者に一歩近づいたな。\　とは言え、どこのどいつが送り込んで\きたもんか、気にはなる。\　調べておいた方がいいか―――」\	[Nero] Those ain't ordinary vultures. They're working for some monster... Are they keeping an eye on the princess? Ha, I get it... I'm the one staging the princess's whole adventure, but some monster's got her mixed up with a real hero. It's scared she's coming to take it out, so it's having her watched. Looks like the princess is one step closer to being a real hero. Still, I'd like to know who the heck sent 'em. Maybe I'd better look into it--	dialogue
+s002_16B40	016B40	408	戦士ネロ	%X0004%n戦士ネロ%X0108「ただのハゲタカじゃないな。\　魔物の使いだな・・・\　姫さまを見張っているのか？\　ははあ・・・姫さまの冒険は俺が仕組んでる\だけだってのに、本物の勇者と勘違いしてる\魔物がいるな？\　自分を退治しに来るんじゃないかと恐れて\見張らせているんだろう。\　姫さまも、本物の勇者に一歩近づいたな。\　とは言え、どこのどいつが送り込んで\きたもんか、気にはなる。\　調べておいた方がいいか―――」\	[Nero] Those ain't ordinary vultures. They're working for some monster... Are they keeping an eye on the Princess? Ha, I get it... I'm the one staging the Princess's whole adventure, but some monster's got her mixed up with a real hero. It's scared she's coming to take it out, so it's having her watched. Looks like the Princess is one step closer to being a real hero. Still, I'd like to know who the heck sent 'em. Maybe I'd better look into it--	dialogue
 s002_16CEC	016CEC	72	戦士ネロ	%X0004%n戦士ネロ%X0108「・・・ん？\　またあのハゲタカどもだ―――」\	[Nero] ...Hm? Those vultures again--	dialogue
 s002_16D48	016D48	76	青のコンドル	%X0004%n青のコンドル%X0108「・・・」\%X0004%n赤のコンドル%X0108「・・・」\	[Blue Condor] ... [Red Condor] ...	dialogue
 s002_16DA8	016DA8	116	戦士ネロ	%X0004%n戦士ネロ%X0108「どこのどいつが送り込んできたのか知らんが、\気にはなるな。\　調べておいた方がいいか―――」\	[Nero] I don't know who the heck sent 'em, but it bugs me. Maybe I'd better look into it--	dialogue
@@ -350,7 +350,7 @@ s002_16F34	016F34	100	戦士ネロ	%X0004%n戦士ネロ%X0108「さあ、自分�
 s002_16FA0	016FA0	12		ピーマン	Peppers	choice
 s002_16FB0	016FB0	12		シイタケ	Shiitake	choice
 s002_16FC0	016FC0	16		何でも食べる	Eats anything	choice
-s002_16FDC	016FDC	80		　で、姫さまは何が苦手かね？\　俺は小さい時からニンジンが苦手だった\が・・・」\	Now, what food does the princess hate? Me, I've never been able to stand carrots, ever since I was little...	dialogue
+s002_16FDC	016FDC	80		　で、姫さまは何が苦手かね？\　俺は小さい時からニンジンが苦手だった\が・・・」\	Now, what food does the Princess hate? Me, I've never been able to stand carrots, ever since I was little...	dialogue
 s002_17040	017040	116	戦士ネロ	%X0004%n戦士ネロ%X0108「ピーマンが嫌いか。\　じゃあ、ピーマンを門に置いとくとしよう。\　たんとお上がりよ―――♪」\	[Nero] So she hates peppers. Then peppers at the gate it is. Eat up, now--♪	dialogue
 s002_170E0	0170E0	116	戦士ネロ	%X0004%n戦士ネロ%X0108「シイタケが嫌いか。\　じゃあ、シイタケを門に置いとくとしよう。\　たんとお上がりよ―――♪」\	[Nero] So she hates shiitake. Then shiitake at the gate it is. Eat up, now--♪	dialogue
 s002_17180	017180	88	戦士ネロ	%X0004%n戦士ネロ%X0108「好き嫌いはないのか。\　じゃまあ、ここはいいとするか・・・」\	[Nero] Not a picky eater, huh? Well then, guess I'll let this one slide...	dialogue
@@ -372,7 +372,7 @@ s002_17B44	017B44	88	アンジェラ	%X0004%nアンジェラ%X0108「・・・�
 s002_17BD4	017BD4	80	戦士ネロ	%X0004%n戦士ネロ%X0108「お疲れのところかも知れんが、\もう一暴れしてもらうぜ。\	[Nero] You're probably worn out, but I'm gonna make you go one more round.	dialogue
 s002_17C54	017C54	12		ピーマン	Peppers	choice
 s002_17C64	017C64	12		シイタケ	Shiitake	choice
-s002_17C84	017C84	100		　修行なんだからな、甘くはしないぞ。\　さあて、門には姫さまの苦手なものを\呼び寄せておくか―――\	This is training, so I ain't going easy on you. Now then, let's call something the princess can't stand to the gate--	dialogue
+s002_17C84	017C84	100		　修行なんだからな、甘くはしないぞ。\　さあて、門には姫さまの苦手なものを\呼び寄せておくか―――\	This is training, so I ain't going easy on you. Now then, let's call something the Princess can't stand to the gate--	dialogue
 s002_17CF0	017CF0	20		キラワレピーマン	Hated Pepper	choice
 s002_17D08	017D08	12		シイタケ	Shiitake	choice
 s002_17D28	017D28	92		　キラワレピーマンは前にけしかけたことが\あったな。\　じゃあ、シイタケでも食わせるか？」\	I already sicced the Hated Pepper on her once. So maybe I'll feed her some shiitake?	dialogue
@@ -384,8 +384,8 @@ s002_17EC0	017EC0	104	戦士ネロ	%X0004%n戦士ネロ%X0108「シイタケ、�
 s002_17F78	017F78	152	アンジェラ	%X0004%nアンジェラ%X0108「んで、この角笛を吹けば、\門を開かなくしてる精霊を追い払えるのね。\　それじゃあ・・・（こほん）\　ぶお～、ぶ～、お～・・・\	[Elise] So if I blow this horn, it'll chase off the spirit that's keeping the gate shut. Well then... (Ahem.) Toooot, toot, tooooot...	dialogue
 s002_18024	018024	64		　かなりヘッポコな音になっちゃったわ。\　これでだいじょうぶ？\	That came out sounding pretty lame. Is that gonna work?	dialogue
 s002_18078	018078	68		　おおっ！\　逃げてく、逃げてく！\　あれがイタズラものの精霊かあ」\	Whoa! There it goes, there it goes! So that's the mischievous spirit.	dialogue
-s002_180D8	0180D8	152	戦士ネロ	%X0004%n戦士ネロ%X0108「な・・・なに？\　精霊が見えるのか、姫さまには？\　俺には何も見えないぞ？\　まさか、本気で姫さまが真の勇者だなんて\ことが・・・\	[Nero] Wh... What? The princess can see spirits? I don't see a thing! Don't tell me the princess really is a true hero...	dialogue
-s002_18184	018184	108		　い、いやあ、違う、違う。\　姫さまはまだ子供だ、純真無垢なうちは\精霊を見ることができるってだけさ・・・」	N-nah, no way, no way. The princess is still a kid, that's all. They say you can see spirits while you're pure and innocent...	dialogue
+s002_180D8	0180D8	152	戦士ネロ	%X0004%n戦士ネロ%X0108「な・・・なに？\　精霊が見えるのか、姫さまには？\　俺には何も見えないぞ？\　まさか、本気で姫さまが真の勇者だなんて\ことが・・・\	[Nero] Wh... What? The Princess can see spirits? I don't see a thing! Don't tell me the Princess really is a true hero...	dialogue
+s002_18184	018184	108		　い、いやあ、違う、違う。\　姫さまはまだ子供だ、純真無垢なうちは\精霊を見ることができるってだけさ・・・」	N-nah, no way, no way. The Princess is still a kid, that's all. They say you can see spirits while you're pure and innocent...	dialogue
 s002_18260	018260	112	アンジェラ	%X0004%nアンジェラ%X0108「うわー、雪！\　パロちゃん、雪だよ、冬でもないのに！\　何でこの季節に雪降ってんの？\	[Elise] Wow, snow! Look, Paro-chan, it's snow, and it's not even winter! Why's it snowing this time of year?	dialogue
 s002_182E4	0182E4	148		　さては雪好きの誰かが、\『毎日雪が降っててくれなきゃヤダ』とか\わがまま言ってるわね。\　そうじゃなくて？\　これが雪国ってもん？\　ふーん・・・」\	I bet somebody who loves snow is pouting, like, "I want it to snow every single day!" Or is that not it? Is this just how it is in snow country? Huh...	dialogue
 s002_183B8	0183B8	116	アンジェラ	%X0004%nアンジェラ%X0108「雪国でお仕事か・・・\　氷の魔物が出てくるのよね。\　氷に強い防具、探した方がいいかな」\	[Elise] A job in snow country, huh... There'll be ice monsters, right? Maybe I should look for some armor that's good against ice.	dialogue

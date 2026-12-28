@@ -44,7 +44,7 @@ s004_02CAC	002CAC	92		%T001冒険者「%T008美しい髪の毛、%w030\　きら
 s004_02D1C	002D1C	40		%T008　それだけがあなたの人生ですよ。	%T008That is all there is to your life.	dialogue
 s004_02D58	002D58	32		%T008　あなたは何ができます？	%T008What can you actually do?	dialogue
 s004_02D8C	002D8C	56		%T008　私は武器を使えます。%w045仲間は魔法も使えます。	%T008I can wield a weapon. %w045My companions can even use magic.	dialogue
-s004_02DD8	002DD8	92		%T008　あなたにできることといったら、%w015\　わがままを言って相手を困らせることぐらいだ。	%T008The only thing you can do %w015is make selfish demands and drive people to despair.	dialogue
+s004_02DD8	002DD8	92		%T008　あなたにできることといったら、%w015\　わがままを言って相手を困らせることぐらいだ。	%T008The only thing you can do %w015is pout and make everyone else miserable.	dialogue
 s004_02E48	002E48	64		%T008　冒険の旅なんてできっこない、%w030ひどい足手まといです。	%T008You could never manage a real adventure. %w030You would be nothing but dead weight.	dialogue
 s004_02E9C	002E9C	84		%T008　私についてきたいとおっしゃるなら、%w060\　まずはその長い髪をどうにかなさい。	%T008If you insist on coming with me, %w060then first, do something about that long hair.	dialogue
 s004_02F04	002F04	68		%T008　上品なだけのドレスも脱ぎすてて、%w030防具に着替えるんだ。	%T008Throw off that dress, which is elegant and nothing more, %w030and change into armor.	dialogue
@@ -83,7 +83,7 @@ s004_038A4	0038A4	60		%T007　わがままを言い出すと%w010誰にも止め
 s004_038F4	0038F4	96		%T007　一人前の冒険者になるって言ってるんだろう、%w030\　それならボディガードなんかいらねえよ。	%T007She says she'll be a full-fledged adventurer, right? %w030Then she don't need any bodyguard.	dialogue
 s004_03968	003968	64		%T007　誰かに守られながら旅をして、%w030腕が上がるもんかい。	%T007Nobody gets any better %w030traveling with someone to protect 'em.	dialogue
 s004_039BC	0039BC	48		%T006　守るより%w015きたえてやらなくちゃな。	%T006She doesn't need guarding. %w015She needs toughening up.	dialogue
-s004_03A08	003A08	56		%T006　よし、%w030%T008俺が姫様のじゃまをしてやろう。	%T006All right. %w030%T008I'll go and get in the princess's way for you.	dialogue
+s004_03A08	003A08	56		%T006　よし、%w030%T008俺が姫様のじゃまをしてやろう。	%T006All right. %w030%T008I'll go and get in the Princess's way for you.	dialogue
 s004_03A54	003A54	68		%T008　負けずに冒険を続けられたら、%w030いつかヒーローになれるぜ。	%T008If she can keep going without giving up, %w030she'll make a hero someday.	dialogue
 s004_03AAC	003AAC	48		%T008　あ、%w030お姫様だから%w005ヒロインか」	%T008Oh, %w030she's a princess, %w005so I guess that's heroine."	dialogue
 s004_03AF0	003AF0	124		%T008　そう言われてお父様は、%w025\　じゃまをしてもらえば帰ってくるかも知れないと思い、%w035\　戦士に任せることにしました。	%T008Hearing this, your father figured %w025that with someone in your way, you might just come home, %w035so he left it all to the warrior.	dialogue
@@ -130,7 +130,7 @@ s004_04B7C	004B7C	156	戦士ネロ	%X0004%n戦士ネロ%X0108「いつまでも�
 s004_04C2C	004C2C	112	オウム	%X0004%nオウム%X0108「アンジェラ！　アンジェラ！」\%X0004%nアンジェラ%X0108「あー、やっぱり！\　パロちゃーん！\	[Parrot] ELISE! ELISE! [Elise] Ahh, I knew it! Paro-chan!	dialogue
 s004_04CB0	004CB0	240	パロ	　うれしー！\　あたしを追いかけて飛んできてくれたの？\\　あはは、あたしがいなくなって寂しかった？」\%X0004%nパロ%X0108「アンジェラ！　アンジェラ！」\\%X0004%nアンジェラ%X0108「ごめんねー、これからは一緒に旅しようねー！\　あははは・・・」\	I'm so happy! You came flying all this way after me? Aha ha, were you lonely without me? [Paro] ELISE! ELISE! [Elise] I'm sorryyy! From now on, we'll travel together! Aha ha ha...	dialogue
 s004_04DB4	004DB4	236	戦士ネロ	%X0004%n戦士ネロ%X0108「人の言葉をしゃべるオウムか。\　オハヨーとか、コンニチハーとか教えて\ないで、呪文を教えてやるんだな。\　体力回復の魔法だけは俺が教えておいて\やったぜ、あとは自分のＭＰでパロちゃんに\呪文を唱えてもらうがいいさ！」	[Nero] A parrot that talks like a person, huh? Quit teaching it "good morning" and "hello" and teach it some spells. I already taught it one that heals. The rest is up to you: spend your own MP and let your Paro-chan do the casting!	dialogue
-s004_04F30	004F30	108	アンジェラ	%X0004%nアンジェラ%X0108「愉快な敵だったけど、けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] That was one funny enemy, but it's kind of a lot of work. It'd be so much easier if they'd just hold still.	dialogue
+s004_04F30	004F30	108	アンジェラ	%X0004%nアンジェラ%X0108「愉快な敵だったけど、けっこう苦労するわね。\　動かないでくれてりゃラクなのに。\	[Elise] That was one funny enemy, but beating it sure was a lot of work. It'd be so much easier if they'd just hold still.	dialogue
 s004_04FB8	004FB8	96		　うん、それがいいわ。\　強そうなのが出てきたら、あんたは動くな！\　って言ってやりましょ♪」\	Yeah, that's it! When something strong shows up, I'll just tell it, "Hey, stand still!"♪	dialogue
 s004_05038	005038	68		%C001☆　わがまま「あんたは動くな！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Hey, stand still!"	dialogue
 s004_050B8	0050B8	204	アンジェラ	%X0004%nアンジェラ%X0108「せっかくオバケに会えたのに、魔法を使われる\んじゃないかってびくびくしながら戦ってたら、\つまんないわ。\　やっぱりそうね、呪文を唱えそうな奴には\黙っててもらった方がいいわね☆」\	[Elise] I finally get to meet a ghost, and I spend the whole fight worrying it'll cast a spell on me? Boooring. Yep, that settles it. Anything that looks like it casts spells had better keep quiet☆	dialogue
@@ -330,7 +330,7 @@ s004_0AF14	00AF14	76		%T001アンジェラ「%T012ああ、%w045はやくいら�
 s004_0AF74	00AF74	48		%T008そして待ちかねたアンジェラの前に・・・\	%T008And there, before the eagerly waiting Elise...	dialogue
 s004_0AFC0	00AFC0	24		%T008あの冒険者が。\	%T008stood the adventurer.	dialogue
 s004_0AFEC	00AFEC	28		%T001冒険者「%T006お嬢様。\	%T001Adventurer: "%T006My lady.	dialogue
-s004_0B01C	00B01C	60		%T006　砂漠を旅されていると聞いて%w030心配していました。\	%T006I heard that you were traveling the desert, %w030and I was worried.	dialogue
+s004_0B01C	00B01C	60		%T006　砂漠を旅されていると聞いて%w030心配していました。\	%T006I heard you were traveling the desert, %w030and I feared for you.	dialogue
 s004_0B06C	00B06C	48		%T006　無事、%w030お戻りになられたのですね」\	%T006And now you have returned, %w030safe and sound."	dialogue
 s004_0B0B8	00B0B8	64		%T001アンジェラ「%T007まあ、%w045心配していてくださったの？\	%T001Elise: "%T007Oh my, %w045you were worried about me?	dialogue
 s004_0B10C	00B10C	52		%T007　ありがとう、%w030でも%w030大丈夫ですわ。\	%T007Thank you, %w030but %w030I'm quite all right.	dialogue

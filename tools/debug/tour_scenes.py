@@ -484,13 +484,15 @@ def menu_items_kept(t):
 
 
 def mimicry_page(t):
-    """The slime's page with a part of four monsters, the longest names first."""
+    """The slime's page with a part of four monsters: the longest names, then the longest skills."""
     rows = english.read_rows()
     names = sorted(tour.distinct(t.iso, 17), key=lambda n: -english.width(rows.get(f"r017_{n:03d}_000", {"en": ""})["en"]))
+    # (head, hands, body, feet): skill row r007 = 4 * monster + (head, body, hands, feet)
+    pages = [names[4 * n:4 * n + 4] for n in range(3)] + [(127, 93, 39, 127), (126, 12, 145, 126), (125, 138, 39, 125)]
     t.do(*FIELD)
     companions(t)
-    for page in range(3):
-        t.poke(t.vm + tour.PARTY + tour.MEMBER + 0x72, "4h", *names[4 * page:4 * page + 4])
+    for page, parts in enumerate(pages):
+        t.poke(t.vm + tour.PARTY + tour.MEMBER + 0x72, "4h", *parts)
         t.do("tap triangle", "60 -", "tap circle", "60 -", "tap rtrigger", "40 -", "tap circle", "60 -")
         t.shot(f"parts{page}")
         t.do(*["tap cross", "60 -"] * 3)

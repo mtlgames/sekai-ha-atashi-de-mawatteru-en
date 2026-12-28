@@ -54,7 +54,9 @@ SPECIAL = {
     **{f"m043_{n:03d}": ("element", 24, 1) for n in (35, 36, 37)},  # item book: between two numbers
     **{f"m037_{n:03d}": ("part", 40, 1) for n in (61, 62, 63, 64)},  # mimicry page: the name starts at 42 px
     **{f"m036_{n:03d}": ("mimic_line", 208, 1) for n in range(42, 80)},  # x40, frame at x252
-    "m043_030": ("price_label", 60, 1), #the price starts 64 px to the right of it (item book)
+    # what a mimicked part can do: the mimicry page writes it from x56, frame at x252 (in a battle's banner any width fits)
+    **{f"r007_{n:03d}_000": ("skill", 190, 1) for n in range(592)},
+    "m043_030": ("price_label", 60, 1),  # the price starts 64 px to the right of it (item book)
     "m041_069": ("price_head", 36, 1),  # shop list: x260, the comparison pane starts at x300
     # no code reads these two: the status screen shows the condition as an icon (docs/re/tables.md)
     "m037_053": ("undrawn", 84, 1), "m037_054": ("undrawn", 84, 1),

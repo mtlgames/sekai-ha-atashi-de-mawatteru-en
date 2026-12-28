@@ -333,7 +333,7 @@ s000_07AA4	007AA4	56	%s000	%X0004%n%s000%X0108「%T007お馬さんがかわい�
 s000_07AF0	007AF0	76	%s000	%X0004%n%s000%X0108「%T007あんただってそうよ、%w015\　下の馬がかわいそう」	[%s000] %T007And you're just the same.%w015 That poor horse under you!	dialogue
 s000_07B50	007B50	40	%s000	%X0004%n%s000%X0108「%T006降りなさい」	[%s000] %T006Get off.	dialogue
 s000_07B8C	007B8C	52	人馬	%X0004%n人馬%X0108「%T008いや、降りろと言われても」	[Centaur] %T008Er, you may tell me to get off, but...	dialogue
-s000_07BD4	007BD4	100	%s000	%X0004%n%s000%X0108「%T010大体ね、%w030冒険の旅って%w030\　自分の足で歩くから楽しいし有意義なのよ」	[%s000] %T010Look,%w030 half the fun of an adventure%w030 is walking on your own two feet. That's what makes it worthwhile!	dialogue
+s000_07BD4	007BD4	100	%s000	%X0004%n%s000%X0108「%T010大体ね、%w030冒険の旅って%w030\　自分の足で歩くから楽しいし有意義なのよ」	[%s000] %T010Look,%w030 half the fun of an adventure%w030 is walking on your own feet. That's what makes it worthwhile!	dialogue
 s000_07C4C	007C4C	48	人馬	%X0004%n人馬%X0108「%T008これは私の足なのだが」	[Centaur] %T008But these ARE my own feet.	dialogue
 s000_07C90	007C90	84	%s000	%X0004%n%s000%X0108「%T008そうそう、%w030\　騎士って%w015みんな同じこと言うわね」	[%s000] %T008Yeah, yeah.%w030 You knights%w015 all say the same thing.	dialogue
 s000_07CF8	007CF8	60	%s000	%X0004%n%s000%X0108「%T008馬はわしの足同然！%w015\　って」	[%s000] %T008"My horse's legs are practically my own!"%w015 Right?	dialogue
