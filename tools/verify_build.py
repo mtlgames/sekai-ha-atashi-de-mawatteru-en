@@ -227,8 +227,10 @@ def message_problem(old, new, slots, rows):
 
 def text_problem(path, old, new, slots, rows):
     if path == extract.ELF:
-        # the patched EBOOT word for word: hooks, their jumps, the cave and its unused rest
-        at = outside(strtokens.patch_elf(old), new, [(s.offset, s.offset + s.size) for s in slots if s.key in rows])
+        # the EBOOT with the reviewed hook code, word for word: the jumps, the cave and its unused rest. Not
+        # assembled again: a comparison of two assemblies passes when both go wrong.
+        want = strtokens.put_words(old, strtokens.reviewed_hooks())
+        at = outside(want, new, [(s.offset, s.offset + s.size) for s in slots if s.key in rows])
         return at and f"differs from the hook patch outside its text slots at {at}"
     elif path == extract.SFO:
         keys, _, count = struct.unpack_from("<III", old, 8)
@@ -262,17 +264,17 @@ def slots_of(path, data, slots):
 
 
 def readback(path, old, new, slots, rows, pools, glyphs, problems):
-    """Compare every slot of one built copy with the line it should hold. Returns the row ids read back in English
-    and the pool strings they use."""
-    seen, used = set(), set()
+    """Compare every slot of one built copy with the line it should hold. Returns the row ids read back in English,
+    the pool strings they use and the (start, end) of each UTF-16 text that is as expected and has no Japanese."""
+    seen, used, held = set(), set(), []
     try:
         after = slots_of(path, new, slots)
     except (ValueError, struct.error) as e:
         problems.append(f"{path}: cannot read back: {e}")
-        return seen, used
+        return seen, used, held
     if len(after) != len(slots):
         problems.append(f"{path}: {len(slots)} -> {len(after)} strings")
-        return seen, used
+        return seen, used, held
     for was, now in zip(slots, after):
         row = rows.get(was.key)
         english_ = bool(row and row["en"] and not was.reason)
@@ -298,14 +300,17 @@ def readback(path, old, new, slots, rows, pools, glyphs, problems):
         if text != want_text:
             problems.append(f"{path} {was.key}: holds {text[:60]!r}, expected {want_text[:60]!r}")
             continue
-        if not was.reason and JAPANESE.search(text):
+        japanese = JAPANESE.search(text)
+        if japanese and not was.reason:
             problems.append(f"{path} {was.key}: Japanese left: {text[:60]!r}")
+        if not japanese and now.encoding == extract.WIDE:
+            held.append((now.offset, now.offset + len(raw)))
         if english_:
             seen.add(was.key)
             own = was.raw(old).decode(was.encoding)  # the original's own glyphless marks (U+F8F2) stay
             if lost := {c for c in text if c >= " " and c not in own and any(not f.table[ord(c)] for f in glyphs)}:
                 problems.append(f"{path} {was.key}: no glyph for {sorted(lost)}")
-    return seen, used
+    return seen, used, held
 
 
 def counts_by_table(rows, sources, seen, problems):
@@ -348,9 +353,6 @@ def runs_of(chars):
 RUN16 = runs_of(jis_japanese() + "ｦ-ﾟ")
 RUN932 = runs_of(jis_japanese())  # single half-width kana bytes are common in binary data
 STRING932 = re.compile(rb"(?:[\r\n -~\xa1-\xdf]|[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+")
-KANA = re.compile("[ぁ-ゖァ-ヺｦ-ﾟ]")
-# the UTF-16 units of a built string: ASCII, condensed letters, string tokens
-ENGLISH = ((0, 0), (10, 10), (13, 13), (32, 126), (0xA000, 0xA0BF), (strtokens.FIRST, strtokens.LAST))
 MAPS = (0xA0E60, 0xE0E60)  # JIS <-> UTF-16 conversion tables of the EBOOT
 DATA = (0x9C8AC, 0xE7814)  # its read-only and data sections; code before them is not text
 KNOWN = Path(__file__).resolve().with_name("jp_known.tsv")  # false positives: file, offset, run, reason
@@ -360,12 +362,6 @@ GRID_PATHS = ("042", "PROG_MESS_SMAIN.TBL")
 
 def units(data, start, end):
     return [int.from_bytes(data[i:i + 2], "little") for i in range(start, end, 2)]
-
-
-def straddle(data, at, end):
-    """Whether these bytes, read one byte earlier, are English: its halves spell kanji."""
-    return at > 0 and all(any(a <= u <= b for a, b in ENGLISH)
-                          for u in units(data, at - 1, min(end + 1, len(data))))
 
 
 def japanese_runs(path, data):
@@ -386,10 +382,7 @@ def japanese_runs(path, data):
     if wide:
         for phase in (lo, lo + 1):  # text may sit at an odd offset
             text = "".join(map(chr, units(data, phase, hi - 1)))
-            for m in RUN16.finditer(text):
-                at, end = phase + 2 * m.start(), phase + 2 * m.end()
-                if KANA.search(m[0]) or not straddle(data, at, end):
-                    found.append((at, m[0]))
+            found += [(phase + 2 * m.start(), m[0]) for m in RUN16.finditer(text)]
     if narrow_:
         for string in STRING932.finditer(data, lo, hi):
             text = string[0].decode("cp932", errors="replace")
@@ -408,8 +401,13 @@ def known():
     return {(path, int(at, 16), run) for path, at, run, _ in rows}
 
 
-def japanese_in(path, data):
-    """[(offset, text)] without the documented exceptions; None for files that hold no text."""
+def japanese_in(path, data, held=()):
+    """[(offset, text)] without the documented exceptions; None for files that hold no text.
+
+    held: spans of UTF-16 text already read back, unit for unit, as the line that belongs there. The halves of
+    neighbouring tokens (E0xx E0yy) spell kanji one byte off, about 800 runs that move with every edit: a run at an
+    odd distance inside such a span (or from the zero byte before it) is no text. Nothing is dropped for looking like
+    English: outside the spans every run is reported."""
     if path == extract.SFO:
         text = data.decode("utf-8", errors="replace")
         return [(0, text)] if JAPANESE.search(text) else []
@@ -427,7 +425,9 @@ def japanese_in(path, data):
         bounds = dtbl.message_offsets(data)
         skip = [(bounds[GRID[0]], bounds[GRID[-1] + 1])]
     return [(at, text) for at, text in found
-            if not any(a <= at < b for a, b in skip) and (primary, at, text) not in known()]
+            if not any(a <= at < b for a, b in skip) and (primary, at, text) not in known()
+            and not any((a < at or at == a - 1 and not data[at]) and at + 2 * len(text) <= b and (at - a) % 2
+                        for a, b in held)]
 
 
 def files(built, changed, problems):
@@ -459,11 +459,12 @@ def files(built, changed, problems):
         if now is None:
             continue
         drawn = redraw(was)
+        held = []
         if path in sources:
             paths, slots = sources[path]
-            seen[path], strings = readback(path, was, now, slots, rows, pools, glyphs, problems)
+            seen[path], strings, held = readback(path, was, now, slots, rows, pools, glyphs, problems)
             used |= strings
-        found = japanese_in(path, now)
+        found = japanese_in(path, now, held)
         if found is not None:
             counts["scanned"] += 1
             problems += [f"{path} {at:#x}: Japanese in the text region: {text[:40]!r}" for at, text in found[:5]]

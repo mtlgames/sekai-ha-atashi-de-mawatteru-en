@@ -4,6 +4,7 @@ The letters are removed with clean pixels of the same pattern: every still of a 
 another colour, so a hidden pixel is read from another still (or a repeat of the pattern in the same one), its
 colour mapped to this still and corrected by the local shade. The source that agrees best around the pixel wins.
 """
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 
 import numpy as np
@@ -75,9 +76,12 @@ def texts():
     return {(kind, jp): en for kind, jp, en in (r.split("\t") for r in rows)}
 
 
+ART = {}  # a worker process gets the decoded stills from its parent
+
+
 @cache
 def originals():
-    return {int(key.split("_")[0]): np.array(gfx.decode(blob)).astype(float)
+    return ART or {int(key.split("_")[0]): np.array(gfx.decode(blob)).astype(float)
             for key, (_, blob) in gfx.originals().items() if int(key.split("_")[0]) in STILLS}
 
 
@@ -174,6 +178,13 @@ def background(still):
     return out.clip(0, 255).round()
 
 
+@cache
+def backgrounds():
+    """{still: its background}, drawn in parallel: one still takes about 3.5 s, and every build needs them all."""
+    with ProcessPoolExecutor(6, initializer=ART.update, initargs=(originals(),)) as pool:
+        return dict(zip(STILLS, pool.map(background, STILLS)))
+
+
 def rects(key):
     still = int(key.split("_")[0])
     return [(0, 28, 256, 164)] if still == 1468 else [(0, 100, 256, 92)]
@@ -183,7 +194,7 @@ def draw(key, image):
     still = int(key.split("_")[0])
     a = np.array(image.convert("RGBA"))
     hole = japanese(still)
-    a[..., :3][hole] = background(still)[hole]
+    a[..., :3][hole] = backgrounds()[still][hole]
     layer = Image.new("RGBA", (256 * SCALE, 192 * SCALE))  # drawn large and reduced: small counters stay open
     pen = ImageDraw.Draw(layer)
     english = texts()

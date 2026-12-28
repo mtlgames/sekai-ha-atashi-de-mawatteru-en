@@ -8,9 +8,12 @@ draws, so the font keeps its size. The loader (0x08896680) adds the font address
 included; the stub subtracts it again. See docs/re/tokens.md.
 """
 import struct
+from pathlib import Path
 
+import capstone
 import keystone
 
+REVIEWED = Path(__file__).resolve().with_name("hook_code.tsv")
 BASE = 0x08804000 - 0x54  # VA - file offset in the ELF
 CAVE = 0x088C0000  # JIS -> UTF-16 table (0x088A4E0C), indexes past 0x7426: no JIS X 0208 code reaches them
 CAVE_END = 0x088C4E00
@@ -28,6 +31,7 @@ HOOKS = {
 }
 
 # a0 = text object, a1 = string. t9 is only a scratch register here: the game is linked without PIC.
+# The calls take numbers, never labels: keystone sometimes turns `jal label` into a load from $gp and `jalr $t9`.
 ENTRY = """
     beqz $a1, orig
     move $t0, $a1
@@ -44,13 +48,14 @@ scan:
     sw $ra, 0x41c($sp)
     jal EXPAND
     addiu $t0, $sp, 0x10
-    jal orig
+    jal ORIG
     addiu $a1, $sp, 0x10
     lw $ra, 0x41c($sp)
     jr $ra
     addiu $sp, $sp, 0x420
 orig:
 """
+ORIG = 4 * 19  # from the start of ENTRY to `orig`
 
 # a0 text object, a1 source, t0 destination; keeps a0, a2, a3. t9 counts the units left.
 EXPAND = """
@@ -171,23 +176,56 @@ def assemble(source, address):
     return bytes(code)
 
 
-def patch_elf(elf):
-    """The decrypted EBOOT with the hooks and their code cave."""
-    check_hook_sites(elf)
-    out = bytearray(elf)
+def assemble_hooks():
+    """{address: word} of the hooks and their code cave, from the sources above."""
     code = assemble(EXPAND.format(limit=LIMIT), CAVE)
-    hooks = [(entry, ENTRY.replace("EXPAND", hex(CAVE)) + original.replace(";", "\n"))
-             for entry, original in HOOKS.values()]
+    out = {}
+    hooks = [(entry, ENTRY + original.replace(";", "\n")) for entry, original in HOOKS.values()]
     hooks.append((WRAP[0], WRAP[1].replace("SLACK", str(SLACK))))
     for entry, source in hooks:
         start = CAVE + len(code)
-        code += assemble(source, start)
-        out[entry - BASE:entry - BASE + 8] = struct.pack("<II", 0x08000000 | start >> 2 & 0x3FFFFFF, 0)
-    at = CAVE - BASE
-    if any(elf[at:at + len(code)]) or CAVE + len(code) > CAVE_END:
-        raise ValueError("code cave is not free")
-    out[at:at + len(code)] = code
+        code += assemble(source.replace("EXPAND", hex(CAVE)).replace("ORIG", hex(start + ORIG)), start)
+        out[entry], out[entry + 4] = 0x08000000 | start >> 2 & 0x3FFFFFF, 0
+    out.update((CAVE + 4 * i, word) for i, (word,) in enumerate(struct.iter_unpack("<I", code)))
+    return out
+
+
+def reviewed_hooks():
+    """{address: word} of hook_code.tsv: the reviewed machine code, which doesn't depend on the assembler."""
+    rows = [line.split("\t") for line in REVIEWED.read_text(encoding="utf-8").splitlines() if line[:1] != "#"]
+    return {int(address, 16): int(word, 16) for address, word, _ in rows}
+
+
+def put_words(elf, words):
+    """The original EBOOT with `words` written: over the displaced instructions, or into the empty cave."""
+    check_hook_sites(elf)
+    sites = {entry + n for entry in DISPLACED for n in (0, 4)}
+    out = bytearray(elf)
+    for address, word in words.items():
+        at = address - BASE
+        if address not in sites and (not CAVE <= address < CAVE_END or any(elf[at:at + 4])):
+            raise ValueError(f"{address:08X} is neither a hook nor free cave space")
+        out[at:at + 4] = struct.pack("<I", word)
     return bytes(out)
+
+
+def patch_elf(elf):
+    """The decrypted EBOOT with the hooks and their code cave."""
+    words = assemble_hooks()
+    if words != reviewed_hooks():
+        raise ValueError(f"the assembled hooks are not the code in {REVIEWED.name}: review the change, then rewrite it "
+                         "(python tools/strtokens.py)")
+    return put_words(elf, words)
+
+
+def listing():
+    """hook_code.tsv for the current sources."""
+    md = capstone.Cs(capstone.CS_ARCH_MIPS, capstone.CS_MODE_MIPS32 | capstone.CS_MODE_LITTLE_ENDIAN)
+    lines = ["# The EBOOT hooks, word by word: address, word, disassembly. verify_build.py compares the build with it."]
+    for address, word in sorted(assemble_hooks().items()):
+        ins = next(md.disasm(struct.pack("<I", word), address))
+        lines.append(f"{address:08X}\t{word:08X}\t{ins.mnemonic} {ins.op_str}".rstrip())
+    return "\n".join(lines) + "\n"
 
 
 class Pool:
@@ -223,3 +261,7 @@ class Pool:
             span[0] += len(raw)
         self.left = sum(b - a for a, b in spans)
         return bytes(out)
+
+
+if __name__ == "__main__":  # after a reviewed change of the hook sources
+    REVIEWED.write_text(listing(), encoding="utf-8", newline="\n")

@@ -37,6 +37,7 @@ SYSDIR/EBOOT.ELF	09D7F3	專特	binary constants of .rodata
 SYSDIR/EBOOT.ELF	09D811	楓湧	ASCII C string (path or message) read as UTF-16
 SYSDIR/EBOOT.ELF	09DC5D	聽鰈聽	math constants and float tables
 SYSDIR/EBOOT.ELF	09DC9F	合堤	math constants and float tables
+SYSDIR/EBOOT.ELF	09DD55	簀簀	math constants and float tables (words 0000007C 0000007C one byte off)
 SYSDIR/EBOOT.ELF	09E0F1	上逾	math constants and float tables
 SYSDIR/EBOOT.ELF	09E0FD	鷆愽	math constants and float tables
 SYSDIR/EBOOT.ELF	09E511	耀丿	math constants and float tables
@@ -366,6 +367,10 @@ TABLE/ALL_TBL.BIN.GZ/009	0027C0	住住住住住住住住住住住住住住住住
 TABLE/ALL_TBL.BIN.GZ/009	0027C1	住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住	numeric record fields (grid and stat bytes)
 TABLE/ALL_TBL.BIN.GZ/017	00047D	吃合	numeric record fields (grid and stat bytes)
 TABLE/ALL_TBL.BIN.GZ/017	00136D	切刈刈	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/017	001563	儀儀儀儀	numeric record fields (five halfwords 0051 one byte off)
 TABLE/ALL_TBL.BIN.GZ/017	001B4B	霄霈霈霈	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/017	001B93	刀刀刀刀	numeric record fields (four halfwords 0052 one byte off)
+TABLE/ALL_TBL.BIN.GZ/030	000055	儀刀	numeric record fields (ids 0050 0051 0052 between FFFF one byte off)
 TABLE/ALL_TBL.BIN.GZ/031	0005DB	退攀	numeric record fields (grid and stat bytes)
 TABLE/ALL_TBL.BIN.GZ/032	0002DD	蜀蜀椀	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/032	00099D	椀椀	numeric record fields (ids 0069 0069 one byte off)
