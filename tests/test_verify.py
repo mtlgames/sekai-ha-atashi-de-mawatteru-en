@@ -17,6 +17,18 @@ import verify_build
 ICON, ROOM = "/PSP_GAME/ICON0.PNG", "/PSP_GAME/USRDIR/ROOM.BIN"
 
 
+def test_sfo_title_length_includes_nul():
+    sfo = bytearray(52)
+    struct.pack_into("<III", sfo, 8, 36, 44, 1)
+    struct.pack_into("<HHIII", sfo, 20, 0, 0x204, 6, 8, 0)
+    sfo[36:42] = b"TITLE\0"
+    sfo[44:50] = b"Elise\0"
+    slots = list(extract.title(sfo))
+    new = bytearray(sfo)
+    new[24] = 5
+    assert "invalid built SFO" in verify_build.text_problem(extract.SFO, sfo, new, slots, {})
+
+
 def record(name, lba, size, folder=False):
     out = bytearray(33 + len(name) + (33 + len(name)) % 2)
     out[0] = len(out)

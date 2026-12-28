@@ -8,7 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder, `python 
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/sekai-atashi_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Scenes:   `python -X utf8 tools/debug/regen.py` (debug tool: every scene from a cold boot; `docs/re/debug.md`); any string: `tools/debug/viewer.py`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (add `--force` to rebuild the same local version, never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`; `python -X utf8 tools/skill.py fetch_emu.py ppsspp-headless` (also `ppsspp`, `xdelta3`); `pip install pytest pillow numpy capstone keystone-engine pyeboot`
 

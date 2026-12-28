@@ -34,3 +34,6 @@ emulator-qa.md: `vqa.py --jp` pairs of 12-tile sheets come back "unreadable at s
 emulator-qa.md: a text log proves a string was drawn, not that a shot shows it: a loading bubble was "covered" in every scene and visible in none.
 platform-psp.md: a pane may be cleared one column short of its width; ink in the last column then stays on every later entry. Look for the same mark on many shots.
 emulator-qa.md: a second independent review pass found defects the first one missed (a name in the credits against the script); it costs about ten minutes for 500 sheets.
+pipeline.md: a small edit in a nested gzip can fail patchaudit. Preserve the inner slot size and splice only the enclosing DEFLATE blocks with Z_BLOCK boundaries and a matching 32 KiB history.
+emulator-qa.md: play.py resumed PPSSPPHeadless qa-4 states on the same English build with 20-frame button holds, despite earlier short presses being dropped.
+platform-psp.md: Z_SYNC_FLUSH leaves a legal empty stored block that crashed this game's inflater on dungeon entry. Use a one-byte stored block at each join and test the load in-game.

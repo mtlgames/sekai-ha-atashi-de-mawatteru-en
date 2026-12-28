@@ -80,6 +80,40 @@ def _member_path(path, i, raw):
     return f"{path}/{i:03}{'_' + name if name else ''}"
 
 
+# Z_BLOCK boundaries in the four pinned gzip streams around member 129 (ICON_TEX).
+# Unpacked start, bit offset including the gzip header, unpacked end, aligned byte
+# offset. The last 32 KiB before the end must be identical for later backreferences.
+ROOM_BLOCKS = {
+    "DUNGEON/ROOM_MDL.BIN.GZ": (3010786, 14884978, 3593174, 19412408 // 8),
+    "DUNGEON/ROOM_MDL_CAS.BIN.GZ": (2947868, 12738095, 3332355, 15681752 // 8),
+    "DUNGEON/ROOM_MDL_FIRE.BIN.GZ": (2952582, 13664580, 3438173, 17402032 // 8),
+    "DUNGEON/ROOM_MDL_ICE.BIN.GZ": (2971264, 13730106, 3553327, 18257016 // 8),
+}
+
+
+def room_gzip(path, data, original, body):
+    """Keep the models on the player's disc. Only recompress the blocks around the icon."""
+    lo, bits, hi, suffix = ROOM_BLOCKS[path]
+    if original[:lo] != body[:lo] or original[hi - 32768:] != body[hi - 32768:]:
+        raise ValueError(f"{path}: edit outside icon blocks")
+    # Use nonempty stored blocks at the joins. The game's decoder crashes on
+    # zero-length stored blocks even though desktop zlib accepts them.
+    byte, n = divmod(bits, 8)
+    # Keep n bits, append the three zero header bits for a non-final stored block, align.
+    bridge = (data[byte] & ((1 << n) - 1)).to_bytes((n + 3 + 7) // 8, "little")
+    encoder = zlib.compressobj(9, wbits=-15)
+    middle = encoder.compress(body[lo + 1:hi - 1]) + encoder.flush(zlib.Z_SYNC_FLUSH)
+    if not middle.endswith(b"\0\0\xff\xff"):
+        raise ValueError("missing sync marker")
+    single = b"\x01\0\xfe\xff"
+    packed = (data[:byte] + bridge + single + body[lo:lo + 1] + middle[:-4]
+              + single + body[hi - 1:hi] + data[suffix:-8]
+              + struct.pack("<II", zlib.crc32(body), len(body)))
+    if _gunzip(packed)[0] != body:
+        raise ValueError(f"{path}: gzip splice failed")
+    return packed
+
+
 def repack(data, path, edit):
     """Unpack recursively, apply edit(path, bytes) at each walk() leaf, then rebuild."""
     if data.startswith(GZIP):
@@ -94,6 +128,8 @@ def repack(data, path, edit):
         if body == original:
             # zlib doesn't reproduce the original encoder's block boundaries.
             compressed = data[start:end - 8]
+        elif path in ROOM_BLOCKS:
+            return room_gzip(path, data[:end], original, body)
         else:
             encoder = zlib.compressobj(9, wbits=-15)
             compressed = encoder.compress(body) + encoder.flush()
@@ -110,7 +146,10 @@ def repack(data, path, edit):
     members = []
     for i, (start, end) in enumerate(zip(offs, offs[1:])):
         raw = data[start:end]
-        members.append(repack(raw, _member_path(path, i, raw), edit) if raw else b"")
+        member = repack(raw, _member_path(path, i, raw), edit) if raw else b""
+        if path in ROOM_BLOCKS and i == 129:
+            member = member.ljust(len(raw), b"\0")  # preserve the offset table
+        members.append(member)
     return pack(members, alignment)
 
 

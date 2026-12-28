@@ -233,6 +233,10 @@ def text_problem(path, old, new, slots, rows):
         at = outside(want, new, [(s.offset, s.offset + s.size) for s in slots if s.key in rows])
         return at and f"differs from the hook patch outside its text slots at {at}"
     elif path == extract.SFO:
+        try:
+            list(extract.title(new))  # the PSP uses the stored length including NUL
+        except (ValueError, struct.error) as error:
+            return f"invalid built SFO: {error}"
         keys, _, count = struct.unpack_from("<III", old, 8)
         entry = next(20 + 16 * i for i in range(count)
                      if old.startswith(b"TITLE\0", keys + struct.unpack_from("<H", old, 20 + 16 * i)[0]))

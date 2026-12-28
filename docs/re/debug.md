@@ -24,7 +24,8 @@ look at the sheet, then `--record`.
 - Text copy of thread 0's message: UTF-16 at 0x089BB998.
 
 ## Emulator facts
-- After `game.state.load`, button presses are ignored by the game: boot cold (about 6 s to a loaded save).
+- Early state-load tests missed input. On PPSSPPHeadless qa-4, `play.py` with 20-frame presses works
+  from states on the same build. Cold-boot the tour and make new states after each rebuild.
 - Circle confirms; presses shorter than about 20 frames are often dropped.
 - The message box draws half-width ASCII with proportional advance (seen with an injected English line, which
   wrapped mid-word: explicit breaks are needed).
@@ -66,6 +67,14 @@ string drawn with its position (`text.tsv`) and texts that run into each other (
 Then `overlap.py`, the skill's `textcover.py`, `unseen_calls.py`, `sheets.py`. `probe` is for finding routes.
 PPSSPP memory breakpoints (`tour_scenes.readers`) tell which code reads a picture: that is how the page of a find was
 found, after no scene had shown the picture 1146_0.
+
+## Chapter playtests
+
+Start chapter 1 with `python -X utf8 tools/skill.py play.py work/playtest/grass --rom build/sekai-atashi_en.iso --wait 900`.
+With the English world save from regen.py, `python -X utf8 tools/debug/playstarts.py` boots the image anew for
+each later chapter and warps to its finale. For example, start chapter 2 with
+`python -X utf8 tools/skill.py play.py work/playtest/desert --rom build/sekai-atashi_en.iso --state work/playtest/starts/desert/start.ppst --wait 190`.
+Use snow and chaos for chapters 3 and 4. Use fresh session folders and follow `docs/playtester-brief.md`.
 
 ## Not reached
 - Boss battles (same battle UI; the boss lines show in the viewer).

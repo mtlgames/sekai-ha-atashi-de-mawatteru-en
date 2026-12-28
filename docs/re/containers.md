@@ -12,7 +12,21 @@ at EOF. Nested streams have zero padding to the container alignment. The payload
 `arc.repack` inflates each stream, rebuilds the payload, writes the filename size, CRC and trailer size, and
 regenerates padding in the parent. It retains the original DEFLATE bytes when the rebuilt payload matches.
 For changed data it uses raw zlib level 9. Tests cover nested growth, alignment, empty slots and sibling data.
-Running changed assets in the game remains for phase 5.
+
+### Dungeon icons
+
+In the four `DUNGEON/ROOM_MDL*.BIN.GZ` files a single 608-byte icon changes in member 129.
+Recompressing each whole file put enough unchanged model data into the patch to fail the release audit.
+`arc.ROOM_BLOCKS` records block boundaries from zlib inflate with Z_BLOCK on the pinned disc.
+At a block boundary (data_type bit 7), the bit offset is total_in × 8 minus the low three bits of
+data_type. Choose a boundary before member 129, then the first byte-aligned boundary at least 32 KiB
+past that member. Keep the member's original padded size so the table and following members stay put.
+`room_gzip` checks both the shared history and the entire unpacked result. `test_room_icon_reuses_compressed_models`
+checks the copied blocks, offsets and all leaves in each file.
+
+The game's decoder needs nonempty stored blocks. With empty blocks at both joins desktop zlib
+verified every byte, but the game crashed on entry to the dungeon. Both `dungeon` and `floors`
+pass with a one-byte stored block at each join. Keep those cold boots in the release checks.
 
 `python -X utf8 tools/arc.py x work/unpacked` extracts the 2675 leaves. The build reads the dump directly
 and calls `edit(path, data)` with the same USRDIR-relative paths. Each copy has its own path. Return bytes

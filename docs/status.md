@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started). Phase 8 is done. `python -X utf8 tools/build.py` writes the English ISO, with a
+- **Phase:** 9. Release verification in progress. `python -X utf8 tools/build.py` writes the English ISO, with a
   signed EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
@@ -42,7 +42,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   as UTF-16 look like kanji). Check the bytes, then move the line.
 - **Left from the phase 7 reviews (Minor, not fixed):** the description lint counts wrapped rows but not the width of
   each line (and wraps at 150 px, insertion at 152); 23 non-Japanese source rows have no English and no keep reason;
-  `verify_build.py` doesn't check the built XMB title's length field; the pre-commit check runs tests and lint only.
+  the pre-commit check runs tests and lint only. Phase 9 added a check for the built XMB title's length field.
 - **Done (phase 8):** `python -X utf8 tools/phase8_check.py`. It reads what the tour left in `work/qa/` (not in git): after
   any change to the build run, in this order, `tools/debug/tour.py --jobs 4` (all scenes, about an hour), `tools/debug/sheets.py`,
   `qa_gate.py init` and `todo`, `vqa.py codex` on the chunks, then the check. An unchanged sheet keeps its verdict.
@@ -58,8 +58,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     scene passed when run again, and 40 loads in a row passed. In a later tour scenes stopped with MemoryError because the
     PC was short of memory, which may be the cause of both: run the event scenes with `--jobs 1` or 2 when others work.
   - Pictures: `docs/re/graphics.md` says which scene shows each redrawn one.
-- **Next (phase 9):** `assets/release.py` of the skill into `tools/`, agent playtesters over every chapter
-  (`references/emulator-qa.md`), 4 page screenshots, README. Set the phase's real version in its check.
+- **Phase 9 in progress:** version 1.0, ISO SHA-1 `fe7625c1a9d06311355fdb55607d0df84027bb43`. The original
+  patch exceeded the audit limit. Keeping the dungeon model blocks brought the patch under the limit.
+  The first attempt crashed on dungeon entry. With nonempty blocks at the joins the dungeon and floors
+  routes pass. `build/rc2.iso` matches `build/sekai-atashi_en.iso` byte for byte.
+- **Next:** finish the tour, review new sheets, record chapter playtests and commit four page screenshots,
+  then run `python -X utf8 tools/release.py --version 1.0 --force`. Keep the verified ZIP local.
 - **Open risks:** never seen on a screen: the two save dialogs for a full or missing Memory Stick, the title in a real
   XMB, the name entry screen (the game never opens it). The Vixen's sign (483_35D78) is not legible in the game.
   Staff name readings are unverified (D15), most doubtful: 二十翔 Sho Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季

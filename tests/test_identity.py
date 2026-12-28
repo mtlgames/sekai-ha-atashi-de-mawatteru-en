@@ -9,6 +9,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import arc
 import build
+import iso9660
 
 
 def test_disc_identity(tmp_path):
@@ -40,6 +41,28 @@ def compressed(name, data):
     with gzip.GzipFile(filename=f"{len(data)}_{name}", fileobj=buf, mode="wb", mtime=123) as f:
         f.write(data)
     return buf.getvalue()
+
+
+@pytest.mark.parametrize("name", arc.ROOM_BLOCKS)
+def test_room_icon_reuses_compressed_models(name):
+    with build.ROM.open("rb") as disc:
+        lba, size = next((lba, size) for path, lba, size, _ in iso9660.listing(disc)
+                         if path == "/PSP_GAME/USRDIR/" + name)
+        disc.seek(lba * 2048)
+        raw = disc.read(size)
+    icon = name + "/129_ICON_TEX.bin/001/003/005"
+    expected = dict(arc.walk(raw, name))
+    expected[icon] = bytes(len(expected[icon]))
+    packed = arc.repack(raw, name, lambda path, data: expected[path])
+    _, bits, _, suffix = arc.ROOM_BLOCKS[name]
+    assert packed[:bits // 8] == raw[:bits // 8]
+    assert packed[:-8].endswith(raw[suffix:-8])
+    # Both joins must have LEN=1 and NLEN=fffe. Empty stored blocks pass
+    # gzip.decompress but crash this game when the dungeon loads.
+    for at in ((bits + 3 + 7) // 8, len(packed) - (len(raw) - suffix) - 5):
+        assert packed[at:at + 4] == b"\x01\0\xfe\xff"
+    assert arc.offsets(gzip.decompress(packed)) == arc.offsets(gzip.decompress(raw))
+    assert dict(arc.walk(packed, name)) == expected
 
 
 @pytest.mark.parametrize("alignment", [16, 32, 64])
