@@ -37,8 +37,20 @@ def build_image(out, edit, system=None):
     out.parent.mkdir(parents=True, exist_ok=True)
     files = replacements(edit)
     files.update(system or {})
-    iso9660.patch(ROM, out, files)
-    print(f"{out}: {len(files)} files rebuilt")
+    writes = []
+    iso9660.patch(ROM, out, files, writes)
+    log_writes(ROM, out.with_suffix(".writes"), writes)
+    print(f"{out}: {len(files)} files rebuilt, {len(writes)} writes logged")
+
+
+def log_writes(original, path, writes):
+    """romdiff.py --writes format, against the clean dump (bytes past its end count as FF)."""
+    with original.open("rb") as disc, path.open("w", encoding="ascii", newline="\n") as log:
+        for at, data, name in writes:
+            disc.seek(at)
+            old = disc.read(len(data)).ljust(len(data), b"\xff")
+            if data:
+                log.write(f"{at:X} {old.hex()} {data.hex()} {name}\n")
 
 
 def main():

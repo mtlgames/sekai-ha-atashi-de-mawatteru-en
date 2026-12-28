@@ -25,7 +25,15 @@ def listing(f):
 
 def both(v): return struct.pack('<I', v) + struct.pack('>I', v)
 
-def patch(iso_in, iso_out, repl):
+def patch(iso_in, iso_out, repl, writes=None):
+    """With `writes` a list, only the writes that change bytes are made, each appended as (offset, bytes, name)."""
+    def put(f, at, data, name):
+        f.seek(at)
+        if writes is not None:
+            if f.read(len(data)) == data: return
+            writes.append((at, data, name))
+            f.seek(at)
+        f.write(data)
     with open(iso_in, 'rb') as f: files = {p: (lba, ln, pos) for p, lba, ln, pos in listing(f)}
     repl = {'/' + p.replace('\\', '/').lstrip('/'): d for p, d in repl.items()}  # Git Bash rewrites a leading /
     for p in repl:   # before the copy: a failed put must not leave OUT as an unpatched copy
@@ -35,15 +43,14 @@ def patch(iso_in, iso_out, repl):
         f.seek(0, 2); end = f.tell(); assert end % 2048 == 0
         for p, data in repl.items():
             lba, ln, pos = files[p]
-            if -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
+            if -(-len(data) // 2048) <= -(-ln // 2048): new_lba, pad = lba, -(-ln // 2048) * 2048
             else:
-                new_lba = end // 2048; f.seek(end); f.write(b'\0' * (-(-len(data) // 2048) * 2048)); end += -(-len(data) // 2048) * 2048
-            f.seek(new_lba * 2048); f.write(data)
-            old_pad = -(-ln // 2048) * 2048
-            if new_lba == lba and len(data) < old_pad:   # clear the tail so stale bytes do not linger
-                f.write(b'\0' * (old_pad - len(data)))
-            f.seek(pos + 2); f.write(both(new_lba)); f.seek(pos + 10); f.write(both(len(data)))
-        f.seek(16 * 2048 + 80); f.write(both(end // 2048))     # volume space size
+                new_lba, pad = end // 2048, -(-len(data) // 2048) * 2048; end += pad
+            put(f, new_lba * 2048, data, p)
+            # the tail is cleared so stale bytes do not linger
+            put(f, new_lba * 2048 + len(data), b'\0' * (pad - len(data)), p + ' padding')
+            put(f, pos + 2, both(new_lba), p + ' record LBA'); put(f, pos + 10, both(len(data)), p + ' record size')
+        put(f, 16 * 2048 + 80, both(end // 2048), 'volume space size')
 
 if __name__ == '__main__':
     if sys.argv[1:2] in (['-h'], ['--help']):

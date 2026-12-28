@@ -31,10 +31,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Cold-boot shots looked at: title, prologue, world map, town prompt, dialogue, field menu and its pages, quest list,
     town map, inn, food, arms shop, battle menu, field; status screen well and poisoned (an icon, no word), gear list.
 - **Done (phase 7):** `python -X utf8 tools/phase7_check.py` (tests, text lint, phase 6 check, build,
-  `tools/verify_build.py`, polish list closed). verify_build compares the built ISO with the dump: only the expected
-  files and members change, each only in text slots, script strings, vacant font entries, redrawn images and EBOOT
-  hooks, and no text slot the game shows holds Japanese. `tools/story_review.py` runs the story pass for every chapter
-  without a current verdict.
+  `tools/verify_build.py`, polish list closed). verify_build: every byte of the ISO outside the changed files, their
+  directory records and the volume size equals the dump; the build's write log (`build/*.writes`, ~170 MB) passes
+  `tools/romdiff.py`; members change only in text slots, script strings and jump targets (same instruction), the pool
+  and condensed font entries, redrawn images and EBOOT hooks; all 6,956 rows with English are read back from every
+  copy; a scan without the extractor finds no Japanese (exceptions listed in the file). `tools/story_review.py` runs
+  the story pass for every chapter without a current verdict.
+- **Left from the phase 7 review (Minor, not fixed):** the description lint counts wrapped rows but not the width of
+  each line (and wraps at 150 px, insertion at 152); 23 non-Japanese source rows have no English and no keep reason.
 - **Next (phase 8):** tour the changed scenes with the debug tool, visual QA verdicts through codex, `qa_gate.py`.
   The name-entry grid keeps its kana pages beside the Latin ones (input, not text): look at it in the game.
   `docs/polish.md` ends with 16 waived Minor notes; take them in only if their chapter changes anyway.

@@ -1,0 +1,122 @@
+"""Phase 7. The build checks must catch what the phase 7 review slipped past them."""
+import struct
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import english
+import extract
+import iso9660
+import rls
+import romdiff
+import verify_build
+
+ICON, ROOM = "/PSP_GAME/ICON0.PNG", "/PSP_GAME/USRDIR/ROOM.BIN"
+
+
+def record(name, lba, size, folder=False):
+    out = bytearray(33 + len(name) + (33 + len(name)) % 2)
+    out[0] = len(out)
+    out[2:18] = iso9660.both(lba) + iso9660.both(size)
+    out[25], out[32] = 2 * folder, len(name)
+    out[33:33 + len(name)] = name
+    return bytes(out)
+
+
+@pytest.fixture
+def images(tmp_path):
+    """A small disc and its patch: (original, patched, listings, write log)."""
+    disc = bytearray(24 * 2048)
+    disc[16 * 2048 + 1:16 * 2048 + 6] = b"CD001"
+    disc[16 * 2048 + 80:16 * 2048 + 88] = iso9660.both(24)
+    disc[16 * 2048 + 156:16 * 2048 + 190] = record(b"\0", 18, 2048, True)
+    for sector, records in ((18, [record(b"PSP_GAME", 19, 2048, True)]),
+                            (19, [record(b"ICON0.PNG", 21, 3000), record(b"USRDIR", 20, 2048, True)]),
+                            (20, [record(b"ROOM.BIN", 23, 100)])):
+        data = b"".join(records)
+        disc[sector * 2048:sector * 2048 + len(data)] = data
+    old, new, log = tmp_path / "old.iso", tmp_path / "new.iso", tmp_path / "new.writes"
+    old.write_bytes(disc)
+    writes = []
+    iso9660.patch(old, new, {ROOM: b"E" * 3000}, writes)
+    import build
+    build.log_writes(old, log, writes)
+    return (old.read_bytes(), bytearray(new.read_bytes()), verify_build.table(old), verify_build.table(new),
+            romdiff.load_writes(log))
+
+
+def test_clean_patch_passes(images):
+    a, b, old, new, writes = images
+    problems, changed, _ = verify_build.layout(a, b, old, new)
+    assert problems == [] and list(changed) == [ROOM]
+    assert romdiff.check(a, b, set(), writes)[0] == []
+
+
+@pytest.mark.parametrize("where,problem", [
+    ("record of an unchanged file, big-endian only", "image changed where nothing may"),
+    ("padding after a rebuilt file", "nonzero padding"),
+    ("big-endian record of a rebuilt file", "byte orders"),
+])
+def test_stray_write_fails_both_checks(images, where, problem):
+    a, b, old, new, writes = images
+    at = {"record of an unchanged file, big-endian only": old[ICON][2] + 9,
+          "padding after a rebuilt file": new[ROOM][0] * 2048 + new[ROOM][1],
+          "big-endian record of a rebuilt file": new[ROOM][2] + 9}[where]
+    b[at] ^= 1
+    assert any(problem in p for p in verify_build.layout(a, b, old, new)[0])
+    assert romdiff.check(a, b, set(), writes)[0]
+
+
+def test_write_to_an_unexpected_place_fails(images):
+    a, b, old, new, _ = images
+    lba, size, pos = new[ROOM]
+    b += b[lba * 2048:(lba + 2) * 2048]
+    b[pos + 2:pos + 10] = iso9660.both(lba + 2)
+    b[16 * 2048 + 80:16 * 2048 + 88] = iso9660.both(len(b) // 2048)
+    assert any("appended at sector" in p for p in verify_build.layout(a, b, old, {**new, ROOM: (lba + 2, size, pos)})[0])
+
+
+SCRIPTS = rls.load_all() if rls.RLS_DIR.is_dir() else {}
+
+
+@pytest.mark.skipif(not SCRIPTS, reason="work/unpacked absent")
+def test_jump_targets_are_compared():
+    script = SCRIPTS["000_boss.rls"]
+    old = script.data
+    strings = {off: text + b"A" * 5 for _, _, off, text in script.strings()}
+    built = script.build(strings)
+    assert verify_build.script_problem(old, built) is None
+    goto = rls.HEADER + 4  # the opening jump
+    assert struct.unpack_from("<I", built, goto)[0] == 0x38
+    for target in (0xFFFFFFFF, rls.Script(built).code[2].off):  # outside the script, and a wrong instruction
+        broken = built[:goto] + struct.pack("<I", target) + built[goto + 4:]
+        assert "target" in verify_build.script_problem(old, broken)
+    assert "header" in verify_build.script_problem(old, struct.pack("<I", 0x30) + built[4:])
+    assert "parse" in verify_build.script_problem(old, built[:0x20] + bytes(4) + built[0x24:])
+
+
+def test_readback_catches_missing_and_wrong_english():
+    paths, data, slots = next(s for s in extract.sources() if extract.ELF in s[0])
+    rows = english.read_rows()
+    built = bytearray(data)
+    translated = [s for s in slots if rows.get(s.key, {}).get("en")]
+    assert translated
+    for slot in translated:
+        built[slot.offset:slot.offset + slot.size] = bytes(slot.size)
+    problems = []
+    seen, _ = verify_build.readback(extract.ELF, data, bytes(built), slots, rows, [], [], problems)
+    assert not seen and len(problems) == len(translated)
+    problems = []
+    seen, _ = verify_build.readback(extract.ELF, data, data, slots, rows, [], [], problems)
+    assert len(problems) >= len([s for s in translated if rows[s.key]["en"] != rows[s.key]["jp"]])
+    verify_build.counts_by_table(rows, [(paths, slots)], {paths[0]: seen}, problems := [])
+    assert any("system" in p for p in problems)
+
+
+def test_scan_finds_japanese_without_the_extractor():
+    text = "こんにちは".encode("utf-16le") + bytes(2)
+    assert verify_build.japanese_in(extract.RECORD + "005", bytes(16) + text)
+    assert verify_build.japanese_in(extract.EVENT + "000_boss.rls", bytes(4) + "こんにちは".encode("cp932") + bytes(4))
+    assert verify_build.japanese_in("FONT/FONT.BIN.GZ", text) is None
