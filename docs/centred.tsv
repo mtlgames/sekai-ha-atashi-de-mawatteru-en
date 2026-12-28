@@ -4,7 +4,7 @@ gather	*_quest31_5	20,58,280,22	4	--ink 255,255,255 --diff 60	found item's name,
 battle_starts	*_first_00	74,94,332,22	4	--ink 0,0,0 --diff 60	First Strike!
 battle_starts	*_lost_00	102,116,276,20	4	--ink 0,0,0 --diff 60	The monsters are gone.
 battle_end	009_win05	102,98,276,18	4	--ink 0,0,0 --diff 60	You won the battle!
-battle_end	009_win05	102,158,276,18	10	--ink 0,0,0 --diff 60	gained! (its row starts with a space: 5 px to the right)
+battle_end	009_win05	102,158,276,18	4	--ink 0,0,0 --diff 60	gained!
 banners0	004_*	72,10,336,18	4	--ink 0,0,0 --diff 60	action name in the banner
 dungeon	002_floor	210,6,60,16	4	--ink 255,255,255 --diff 40	floor name on its plate
 land3	002_place23	30,206,102,16	4	--ink 0,0,0 --diff 60	name of the land on its plate
