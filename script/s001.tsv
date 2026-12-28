@@ -135,12 +135,12 @@ s001_0DF14	00DF14	108	アンジェラ	%X0004%nアンジェラ%X0108「ふーん�
 s001_0DFB0	00DFB0	84	アンジェラ	%X0004%nアンジェラ%X0108「きゃー、幽霊屋敷だ♪\　オバケいっぱいいるんだろうな☆」\	[Elise] Eeee, the Haunted Mansion♪ I bet it's just full of ghosts☆	dialogue
 s001_0E02C	00E02C	56		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＮ　　■\	◎ Burglar Switch ◎\\      ①: ON ■	dialogue
 s001_0E078	00E078	272	アンジェラ	%X0004%nアンジェラ%X0108「ん・・・何これ。\　ドロボウスイッチ？\　説明が書いてあるわね」\＊　お客さまが来られている時はスイッチを\　　ＯＦＦにすること：\\%X0004%nアンジェラ%X0108「ようするに警備装置？\　なによ、あたしっていう客が来てるじゃない。\　ＯＦＦにしちゃえ☆」\	[Elise] Hm... What's this? A Burglar Switch? There are instructions on it.\\* Turn the switch OFF when guests are visiting. [Elise] So basically, it's a security system? Well, hel-lo, you've got a guest: me. OFF you go☆	dialogue
-s001_0E19C	00E19C	56		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＦＦ　□\	◎ Burglar Switch ◎\\      ①: OFF □	dialogue
+s001_0E19C	00E19C	56		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＦＦ　□\	◎ Burglar Switch ◎\\①: OFF □	dialogue
 s001_0E1E8	00E1E8	80	アンジェラ	%X0004%nアンジェラ%X0108「うん。\　これで警備システムは動かなくなったはずね」\	[Elise] There. That should've shut down the Security System.	dialogue
 s001_0E27C	00E27C	84		　　　　警備システム：①\　　□　あなたはお客さま　□\　　　どうぞお通り下さい！\	Security System: ①\□ You are a guest □\Please come through!	dialogue
 s001_0E2E4	00E2E4	68	アンジェラ	%X0004%nアンジェラ%X0108「オッケー☆\　通れるようになってるわ♪」\	[Elise] Okay☆ Now I can get through♪	dialogue
 s001_0E350	00E350	132	アンジェラ	　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＮ　　■\%X0004%nアンジェラ%X0108「またスイッチ。\　えいっ、ＯＦＦにしちゃえっ」\\	◎ Burglar Switch ◎\\      ②: ON ■ [Elise] Another switch. Hup, OFF you go!	dialogue
-s001_0E3E8	00E3E8	56		　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＦＦ　□\	◎ Burglar Switch ◎\\      ②: OFF □	dialogue
+s001_0E3E8	00E3E8	56		　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＦＦ　□\	◎ Burglar Switch ◎\\②: OFF □	dialogue
 s001_0E580	00E580	52		　部屋の中で「サマーセーター」を\見つけました☆\	You found the Summer Sweater in the room☆	dialogue
 s001_0E5C8	00E5C8	108	アンジェラ	%X0004%nアンジェラ%X0108「ふむ。\　サマーと言うからには涼しいのよね。\　で、セーターだから暖かいはずだわ。\	[Elise] Hmm. It says "summer," so it must be cool. But it's a sweater, so it's gotta be warm.	dialogue
 s001_0E648	00E648	88		　って、結局どっちよ。\　炎属性の服なの？\　氷属性の服なの？\　両方？\　ほほう・・・」\	So which is it? Fire-element clothes? Ice-element clothes? Both? Ooh...	dialogue
@@ -285,16 +285,16 @@ s001_1444C	01444C	28		＊　最強ワルキリー襲撃！\	* The strongest Valk
 s001_14490	014490	92		☆　最強ワルキリー撃破！\アンジェラ「・・・\　ご褒美は？」\☆　なし！\アンジェラ「あ、そ」\	☆ Strongest Valkyrie defeated!\\Elise: "...So where's my reward?"\☆ None!\Elise: "Oh. Figures."	dialogue
 s001_145F0	0145F0	76		「その名を刻んで来たか！\　・・・私の言ってる意味、\　わかってるよな？」\	"So you've carved your middle name!\\...You do know what I mean, right?"	dialogue
 s001_14654	014654	28		「その名を刻んでこい：」\	"Carve your middle name, Angela!"	dialogue
-s001_146A0	0146A0	12		「Ａ！」\		dialogue
+s001_146A0	0146A0	12		「Ａ！」\	"A!"	dialogue
 s001_146DC	0146DC	16		「Ｎの左！」\	"Left side of N!"	dialogue
 s001_1471C	01471C	16		「Ｎの右！」\	"Right side of N!"	dialogue
-s001_1475C	01475C	12		「Ｇ！」\		dialogue
+s001_1475C	01475C	12		「Ｇ！」\	"G!"	dialogue
 s001_14798	014798	16		「Ｅの上！」\	"Top of E!"	dialogue
 s001_147D8	0147D8	20		「Ｅの真ん中！」\	"Middle of E!"	dialogue
 s001_1481C	01481C	16		「Ｅの下！」\	"Bottom of E!"	dialogue
 s001_1485C	01485C	16		「Ｌの上！」\	"Top of L!"	dialogue
 s001_1489C	01489C	16		「Ｌの右！」\	"Right side of L!"	dialogue
-s001_148DC	0148DC	12		「Ａ！」\		dialogue
+s001_148DC	0148DC	12		「Ａ！」\	"A!"	dialogue
 s001_14910	014910	52		＊　紋章を盗んだ犯人！\アンジェラ「おおっ！？」\	* The thief who stole the crest!\Elise: "Whoa!?"	dialogue
 s001_1496C	01496C	104		☆　紋章を盗んだ犯人撃破！\アンジェラ「紋章は？！\　鏡の紋章！」\☆　この先！\アンジェラ「ホントねっ」\	☆ Crest thief defeated!\\Elise: "The crest?! The Mirror Crest!"\☆ Up ahead!\Elise: "Better be!"	dialogue
 s001_14A2C	014A2C	60		　何か落ちている・・・\\☆　「鏡の紋章」を見つけました　☆\	Something is lying here...\\☆ You found the Mirror Crest ☆	dialogue
@@ -400,7 +400,7 @@ s001_18E00	018E00	124	モエ	%X0004%nモエ%X0108「大きなお世話よ。\　
 s001_18E90	018E90	384	アンジェラ	%X0004%nアンジェラ%X0108「ははあ・・・\　あんた、わがまま上手ね？」\%X0004%nモエ%X0108「わがままなんか言ってません」\%X0004%nアンジェラ%X0108「だって、あたしを一人にして！　っていい\じゃない。そのネタ、もらっていい？」\%X0004%nモエ%X0108「何がネタよ」\%X0004%nアンジェラ%X0108「魔物をまとめて追い払うわがままネタ。\　戦ってみたら実は強かったって敵は、これで\追い払えばいいわね☆」\	[Elise] Well, well... You're pretty good at pouting, aren't you? [Moe] I am not pouting. [Elise] But "Leave me alone!" is great. Can I steal your material? [Moe] What do you mean, "material"? [Elise] A Pout to chase off a whole bunch of monsters at once. So when I start a fight and they turn out to be tough, I just use this to get rid of them☆	dialogue
 s001_19030	019030	72		%C001☆　わがまま「あたしを一人にして！」を\言えるようになりました。\	%C001☆ You can now use the Pout "Leave me alone!"	dialogue
 s001_1908C	01908C	128	モエ	%X0004%nモエ%X0108「何て腰ぬけな戦い方なの。\　強敵だからこそ倒すという気持ちがなければ、\彼に認めてもらうことはできません！」\	[Moe] What a spineless way to fight! He'll only acknowledge someone who wants to defeat a foe precisely because they're strong!	dialogue
-s001_19120	019120	124	アンジェラ	%X0004%nアンジェラ%X0108「・・・彼に認めてもらうって、何で\あたしの事情を知ってるの？」\%X0004%nモエ%X0108「えっ・・・」\	[Elise] ...Never acknowledge me? How do you know about me and him? [Moe] Huh...?	dialogue
+s001_19120	019120	124	アンジェラ	%X0004%nアンジェラ%X0108「・・・彼に認めてもらうって、何で\あたしの事情を知ってるの？」\%X0004%nモエ%X0108「えっ・・・」\	[Elise] ...Getting him to acknowledge me? Wait, how do you know about me and him? [Moe] Huh...?	dialogue
 s001_191B0	0191B0	164	モエ	%X0004%nモエ%X0108「い、いや、その・・・何でもないわ」\%X0004%nアンジェラ%X0108「もしかして、あんたの事情も同じなのかしら」\%X0004%nモエ%X0108「ち、違いますっ」\	[Moe] N-no, I just... It's nothing. [Elise] Wait, is it the same story with you? [Moe] I-it is not!	dialogue
 s001_19268	019268	104	モエ	%X0004%nモエ%X0108「あたしのことはほっといてっ、二度と\こんな場所で会わないことを望みます！\　じゃ！」\	[Moe] Just leave me be! I hope we never, ever meet in a place like this again! Bye!	dialogue
 s001_19320	019320	100		□□□□□□□□□□□□□□□□\□　　　　　氷の洞窟　　　　　□\□□□□□□□□□□□□□□□□\	□□□□□□□□□□□□□□□□\□         Ice Cave         □\□□□□□□□□□□□□□□□□	dialogue
@@ -487,11 +487,11 @@ s001_1C218	01C218	64		　何か落ちている・・・\　が、持ち物がい
 s001_1C270	01C270	56		　何か落ちていますが、持ち物がいっぱいで\拾えません。\	There's something on the ground, but your bag is too full to pick it up.	dialogue
 s001_1C2C0	01C2C0	68		＊　部屋の中で服を見つけましたが、\持ち物がいっぱいで持てません。\	* You found some clothes in the room, but your bag is too full to take them.	dialogue
 s001_1C31C	01C31C	92		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＮ　　■\「えいっ、ＯＦＦにしちゃえ☆」\\\	◎ Burglar Switch ◎\\①: ON ■\"Hiya! OFF you go☆"	dialogue
-s001_1C38C	01C38C	56		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＦＦ　□\	◎ Burglar Switch ◎\\      ①: OFF □	dialogue
+s001_1C38C	01C38C	56		　　◎　ドロボウスイッチ　◎\\　　　　　①：ＯＦＦ　□\	◎ Burglar Switch ◎\\①: OFF □	dialogue
 s001_1C3E4	01C3E4	84		　　　　警備システム：①\　　□　あなたはお客さま　□\　　　どうぞお通り下さい！\	Security System: ①\□ You are a guest □\Please come through!	dialogue
 s001_1C45C	01C45C	84		　　　　警備システム：①\　　■　あなたは不法侵入　■\　　　どうぞお帰り下さい！\	Security System: ①\■ You are a trespasser ■\Please go home!	dialogue
 s001_1C4C8	01C4C8	92		　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＮ　　■\「えいっ、ＯＦＦにしちゃえ☆」\\\	◎ Burglar Switch ◎\\②: ON ■\"Hiya! OFF you go☆"	dialogue
-s001_1C538	01C538	56		　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＦＦ　□\	◎ Burglar Switch ◎\\      ②: OFF □	dialogue
+s001_1C538	01C538	56		　　◎　ドロボウスイッチ　◎\\　　　　　②：ＯＦＦ　□\	◎ Burglar Switch ◎\\②: OFF □	dialogue
 s001_1C590	01C590	84		　　　　警備システム：②\　　□　あなたはお客さま　□\　　　どうぞお通り下さい！\	Security System: ②\□ You are a guest □\Please come through!	dialogue
 s001_1C608	01C608	84		　　　　警備システム：②\　　■　あなたは不法侵入　■\　　　どうぞお帰り下さい！\	Security System: ②\■ You are a trespasser ■\Please go home!	dialogue
 s001_1C674	01C674	92		　　◎　ドロボウスイッチ　◎\\　　　　　③：ＯＮ　　■\「えいっ、ＯＦＦにしちゃえ☆」\\\	◎ Burglar Switch ◎\\③: ON ■\"Hiya! OFF you go☆"	dialogue

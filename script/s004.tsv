@@ -237,7 +237,7 @@ s004_08638	008638	36		%T001冒険者「%T006なんと・・・！\	%T001Adventur
 s004_08670	008670	40		%T006　おみそれしました、%w010お嬢様。\	%T006I underestimated you, %w010my lady.	dialogue
 s004_086AC	0086AC	124		%T007　あなたは一流の冒険者であるようだ、%w060\　私はずっと、%w030\　あなたのような%w015素晴らしい女性を待っていたのです。\	%T007It seems you are a first-class adventurer. %w060All this time, %w030I have been waiting for %w015a wonderful woman like you.	dialogue
 s004_0873C	00873C	88		%T006　さあ、お嬢様、%w060\%T007　これからは私と共に%w030冒険の旅をいたしましょう」\	%T006Come, my lady. %w060%T007From now on, %w030let us journey and seek adventure together."	dialogue
-s004_087A8	0087A8	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015you thought he would say, but...	dialogue
+s004_087A8	0087A8	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015she thought he would say, but...	dialogue
 s004_087FC	0087FC	28		%T001冒険者「%T008はあ？\	%T001Adventurer: "%T008I beg your pardon?	dialogue
 s004_0882C	00882C	28		%T008　サキュバスクイン？\	%T008The Succubus Queen?	dialogue
 s004_0885C	00885C	68		%T007　あんなザコ同然の魔物を倒したから%w015どうだと言うのです。\	%T007You beat a monster who is no better than small fry. %w015And what of it?	dialogue
@@ -339,7 +339,7 @@ s004_0B1C0	00B1C0	36		%T001冒険者「%T006なんと・・・！\	%T001Adventur
 s004_0B1F8	00B1F8	40		%T006　おみそれしました、%w010お嬢様。\	%T006I underestimated you, %w010my lady.	dialogue
 s004_0B234	00B234	124		%T007　あなたは一流の冒険者であるようだ、%w060\　私はずっと、%w030\　あなたのような%w030素晴らしい女性を待っていたのです。\	%T007It seems you are a first-class adventurer. %w060All this time, %w030I have been waiting for %w030a wonderful woman like you.	dialogue
 s004_0B2C4	00B2C4	88		%T006　さあ、お嬢様、%w060\%T007　これからは私と共に%w030冒険の旅をいたしましょう」\	%T006Come, my lady. %w060%T007From now on, %w030let us journey and seek adventure together."	dialogue
-s004_0B330	00B330	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015you thought he would say, but...	dialogue
+s004_0B330	00B330	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015she thought he would say, but...	dialogue
 s004_0B384	00B384	56		%T001冒険者「%T010へえ、%w030クイーンエルフをねえ。\	%T001Adventurer: "%T010Well, well, %w030the Queen Elf, is it?	dialogue
 s004_0B3D0	00B3D0	64		%T001　%T010あれはね、%w030お嬢様と同じ性格の女なんですよ。\	%T001%T010She, you see, %w030is a woman with the very same personality as you, my lady.	dialogue
 s004_0B424	00B424	100		%T008　あたしは強いのよ、%w030えらいのよ、%w030\　と騒ぐばかりで、%w030%T006実力はからきしなんだ。\	%T008'I'm so strong, %w030I'm so great,' %w030she goes on, %w030%T006but she has no real skill whatsoever.	dialogue
@@ -446,7 +446,7 @@ s004_0E210	00E210	36		%T001冒険者「%T006なんと・・・！\	%T001Adventur
 s004_0E248	00E248	40		%T006　おみそれしました、%w010お嬢様。\	%T006I underestimated you, %w010my lady.	dialogue
 s004_0E284	00E284	132		%T008　あなたは一流の冒険者であるようだ、%w060\　私はずっと、%w030\　あなたのような%w030%T007素晴らしい女性を待っていたのです！\	%T008It seems you are a first-class adventurer. %w060All this time, %w030I have been waiting for %w030%T007a wonderful woman like you!	dialogue
 s004_0E31C	00E31C	100		%T006　さあ、お嬢様、%w060\%T007　これからは%w045私と共に%w045%T008冒険の旅をいたしましょう！」\	%T006Come, my lady. %w060%T007From now on, %w045let us journey %w045%T008and seek adventure together!"	dialogue
-s004_0E394	00E394	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015you thought he would say, but...	dialogue
+s004_0E394	00E394	48		%T008と%w015言ってくれるものと思っていたら。\	%T008That's what %w015she thought he would say, but...	dialogue
 s004_0E3E8	00E3E8	36		%T001冒険者「%T006・・・本当に？\	%T001Adventurer: "%T006...Is that so?	dialogue
 s004_0E420	00E420	88		%T008　ウソをついてはいけませんよ、%w030\　お嬢様にフーガの国まで行けるはずがない。\	%T008You mustn't tell lies. %w030You could never have reached Country Fugue, my lady.	dialogue
 s004_0E48C	00E48C	88		%T008　よしんば行けたとしても、%w030\　フーガの女狐を倒すなど、%w030とても、とても。\	%T008And even if you had, %w030defeating the Fugue Vixen would be %w030quite, quite impossible.	dialogue
@@ -462,12 +462,12 @@ s004_0E714	00E714	44		%T008　あなたも%w015女狐を狙ってましたの？
 s004_0E754	00E754	60		%T008　獲物を横取りしてしまったわ、%w060ごめんなさい・・・\	%T008I snatched your prey away from you. %w060I'm so sorry...	dialogue
 s004_0E7AC	00E7AC	24		%T004　って、こらあ！\	%T004Wait, HEY!	dialogue
 s004_0E7D8	00E7D8	48		%T008　あなたが狙う獲物、%w030倒してきたのよ？\	%T008The prey you were after? %w030I already beat it, okay?	dialogue
-s004_0E81C	00E81C	52		%T007　もう、あなたとあたしと、同じ腕じゃない！\	%T007That means you and I are already equally good!	dialogue
+s004_0E81C	00E81C	52		%T007　もう、あなたとあたしと、同じ腕じゃない！\	%T007That means I'm just as good as you are now!	dialogue
 s004_0E864	00E864	28		%T008　信用できない！？\	%T008You don't believe me!?	dialogue
 s004_0E894	00E894	76		%T008　あらそう、%w030だったら%w015\　あたしにも考えがありますからね！！」\	%T008Oh, is that so? %w030Well, in that case, %w015I've got a few ideas of my own!!"	dialogue
 s004_0E904	00E904	32		%T008などと大騒ぎして、翌日。\	%T008After making a great big fuss, the very next day...	dialogue
 s004_0E940	00E940	32		%T001アンジェラ「%T006ふん。\	%T001Elise: "%T006Hmph.	dialogue
-s004_0E974	00E974	80		%T007　同じ腕ってのが信用できないなら、%w030\　あんたを追い越してみせるわよ。\	%T007If you can't believe we're equally good, %w030then I'll just get better than you.	dialogue
+s004_0E974	00E974	80		%T007　同じ腕ってのが信用できないなら、%w030\　あんたを追い越してみせるわよ。\	%T007If you don't believe I'm just as good as you, %w030then I'll just have to outdo you!	dialogue
 s004_0E9D8	00E9D8	80		%T010　最強最悪の魔物を倒して、%w015\　史上最強の勇者に%T008なってみせるわ。\	%T010I'll beat the strongest, baddest monster ever %w015and be the strongest hero %T008in history.	dialogue
 s004_0EA3C	00EA3C	44		%T007　そうなってから慌てたって遅いわよ。\	%T007And by then it'll be too late to panic.	dialogue
 s004_0EA7C	00EA7C	88		%T007　あたしが今度の旅から帰ってきたら、%w015\　ひざまずいて詫びてもらおうかしら。\	%T007When I come back from this next journey, %w015maybe I'll make you apologize on your knees.	dialogue
@@ -523,7 +523,7 @@ s004_108CC	0108CC	72	アンジェラ	%X0004%nアンジェラ%X0108「よおし�
 s004_10950	010950	56		　幸運の地はロストだっけ、そっち行って\みるか・・・」\	The lucky place was Lost, right? Maybe I'll try going there...	dialogue
 s004_1099C	01099C	132		　幸運の地はロストだっけ。\　でもあそこの古代遺跡も探検しちゃった\しなー。\　地獄山のおばあさんにまた占ってもらおう\かしらね？」\	The lucky place was Lost, right? But I've already explored the ancient ruins there. Maybe I should have the old lady at Evil Mountain tell my fortune again?	dialogue
 s004_10A48	010A48	64		　幸運の地はホーンテッドだっけ、そっち\行ってみるか・・・」\	The lucky place was Haunted, right? Maybe I'll try going there...	dialogue
-s004_10A9C	010A9C	136		　幸運の地はホーンテッドだっけ。\　でもあそこの幽霊屋敷も探検しちゃった\しなー。\　地獄山のおばあさんにまた占ってもらおう\かしらね？」\	The lucky place was Haunted, right? But I've already explored the haunted mansion there. Maybe I should have the old lady at Evil Mountain tell my fortune again?	dialogue
+s004_10A9C	010A9C	136		　幸運の地はホーンテッドだっけ。\　でもあそこの幽霊屋敷も探検しちゃった\しなー。\　地獄山のおばあさんにまた占ってもらおう\かしらね？」\	The lucky place was Haunted, right? But I've already explored the Haunted Mansion there. Maybe I should have the old lady at Evil Mountain tell my fortune again?	dialogue
 s004_10B80	010B80	72	フリオ	%X0004%nフリオ%X0108「お姉さん！」\%X0004%nアンジェラ%X0108「あら。\	[Julio] Miss! [Elise] Oh.	dialogue
 s004_10BDC	010BDC	88		　帰れって言ったのにこやつは・・・\　明るいのね、まさかルードヴィッヒに\会えたとか？」\	I told you to go home, and here you are, you little... You're awfully cheerful. Don't tell me you found Ludwig?	dialogue
 s004_10C48	010C48	216	フリオ	%X0004%nフリオ%X0108「うん、賢者の森で見つけたんだ！」\%X0004%nアンジェラ%X0108「あんなとこで何をしていたの」\\%X0004%nフリオ%X0108「木の上から声がしたからすぐわかった。\　ほら、ルードヴィッヒだよ、紹介するよ♪」\	[Julio] Uh-huh, I found him in Sage Forest! [Elise] What was he doing in a place like that? [Julio] I heard his voice from up in a tree, so I knew right away. Look, this is Ludwig. Let me introduce you♪	dialogue
@@ -569,7 +569,7 @@ s004_11A88	011A88	52		%T006　ちょいと、%w015一言だけ言っておきた
 s004_11AD8	011AD8	24		%T006　良くやったな。\	%T006Well done.	dialogue
 s004_11B04	011B04	32		%T006　ごくろうさん―――」\	%T006Good work, kid--"	dialogue
 s004_11B40	011B40	32		%T001アンジェラ「%T008・・・？\	%T001Elise: "%T008...?	dialogue
-s004_11B74	011B74	28		%T008　うん、ありがと☆」\	%T008Uh, sure, thanks☆"	dialogue
+s004_11B74	011B74	28		%T008　うん、ありがと☆」\	%T008Yeah, thanks☆"	dialogue
 s004_11BAC	011BAC	68		%T008こうして世界は、%w030あなたのわがままによって救われました。\	%T008And so the world %w030was saved by your selfishness.	dialogue
 s004_11C04	011C04	120		%T009もしまた、%w030世界の平和をおびやかす魔物が現れたら、%w045\あなたは誰が止めるのも聞かずに退治しに行くでしょう。\	%T009If a monster ever %w030threatens world peace again, %w045you'll be off to slay it, no matter who tries to stop you.	dialogue
 s004_11C90	011C90	36		%T010あなたの世界を守るために。\	%T010To protect your world.	dialogue

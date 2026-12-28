@@ -13,7 +13,7 @@ r000_003_028	0001A8	8		匹	{blank}	r000_counter
 r000_003_036	0001B0	84		畑に現れるバクダンイモを退治する	Defeat the Bomb Potatoes that show up in the fields.	r000_description
 r000_004_000	00020C	28		山ブドウ狩り	Wild Grape Picking	r000_name
 r000_004_028	000228	8		房	{blank}	r000_counter
-r000_004_036	000230	84		森で山ブドウを集める	Gather wild grapes in the forest.	r000_description
+r000_004_036	000230	84		森で山ブドウを集める	Gather Wild Grapes in the forest.	r000_description
 r000_005_000	00028C	28		ネコマタ退治	Forked Cat Hunt	r000_name
 r000_005_028	0002A8	8		匹	{blank}	r000_counter
 r000_005_036	0002B0	84		花を盗みに来るネコマタを退治する	Defeat the Forked Cats that come to steal flowers.	r000_description
@@ -85,7 +85,7 @@ r000_027_028	000DA8	8		個	{blank}	r000_counter
 r000_027_036	000DB0	84		磨き粉に使うノコギリ石の結晶を荒地で集める	Gather Sawstone Crystals in the Wasteland to make polishing powder.	r000_description
 r000_028_000	000E0C	28		ユキオンナ退治	Snow Lady Hunt	r000_name
 r000_028_028	000E28	8		匹	{blank}	r000_counter
-r000_028_036	000E30	84		雪の森のユキオンナを退治する	Defeat the Snow Ladies in the snowy forest.	r000_description
+r000_028_036	000E30	84		雪の森のユキオンナを退治する	Defeat the Snow Ladies in the Snowy Forest.	r000_description
 r000_029_000	000E8C	28		フーガの女狐退治	Fugue Vixen Hunt	r000_name
 r000_029_028	000EA8	8		匹	{blank}	r000_counter
 r000_029_036	000EB0	84		期せずして現れたニンジャ軍団の首領、\フーガの女狐を退治する	Defeat the Fugue Vixen, leader of the ninja army that showed up out of nowhere.	r000_description
