@@ -1,0 +1,371 @@
+# Runs the Japanese scan of verify_build.py finds in the built game that are not text: file, offset, run, reason.
+# A change to the English around one of these can move it; check the bytes before listing a new one.
+SYSDIR/EBOOT.ELF	09C8D3	耀訌	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CA3B	簀討	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CABB	專計氈計	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CAD5	簧霏	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CAF5	訊氈託	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CB02	整牲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CB07	瑰慍慮	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CB39	牢牡	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CB5A	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CB9C	桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CBCC	獵数	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CC0D	散瑁	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CC15	汰獵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CC2D	散慓	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CC4D	散浄	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CC91	散瑕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CCCD	散桓	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09CCF1	飭可	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CD2F	醇繃	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CD35	ﾘ滑	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CD7D	師麪	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CD96	ヽ呪	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CDCC	帚怙腱	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CE0B	憫螽	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CE5C	孛剰	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CE68	鬆乾	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CE88	院漠	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CEAA	廈桓	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09CEC9	条雑	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09D739	恣田	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09D73A	だ葵	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09D76A	耀獵	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09D7A8	桴敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09D7F3	專特	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09D811	楓湧	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09DC5D	聽鰈聽	math constants and float tables
+SYSDIR/EBOOT.ELF	09DC9F	合堤	math constants and float tables
+SYSDIR/EBOOT.ELF	09E0F1	上逾	math constants and float tables
+SYSDIR/EBOOT.ELF	09E0FD	鷆愽	math constants and float tables
+SYSDIR/EBOOT.ELF	09E511	耀丿	math constants and float tables
+SYSDIR/EBOOT.ELF	09E600	芙攷	math constants and float tables
+SYSDIR/EBOOT.ELF	09E605	衫欽	math constants and float tables
+SYSDIR/EBOOT.ELF	09E674	芙攷	math constants and float tables
+SYSDIR/EBOOT.ELF	09E6C5	耀愿慴	math constants and float tables
+SYSDIR/EBOOT.ELF	09EA2B	浴摯敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09EA4F	畴敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09EA6F	畴敲映	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09EA85	華隆	math constants and float tables
+SYSDIR/EBOOT.ELF	09EA9C	摎狐	math constants and float tables
+SYSDIR/EBOOT.ELF	09EAD0	保甕	math constants and float tables
+SYSDIR/EBOOT.ELF	09EB6E	疏膵瓩	math constants and float tables
+SYSDIR/EBOOT.ELF	09EC09	腎氈	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	09EC21	腎氈腟	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	09EC7D	腎合	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	09EC9D	腎專	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	09ED61	普一	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09ED83	戀杵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	09EFB6	震賭	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09EFB9	顱軽	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F072	丈纂	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F235	苟須苞	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F329	茣氈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F3A5	茴氈茴	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F3AD	茴須茴	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F61B	須茵	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09F9E1	萱氈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	09FDED	蓉須蓉	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0485	薺合	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A05B9	蘢氈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0635	虧專	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0741	蝦專蝦	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0753	合蝸	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0777	鰈蝿	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0793	鰈蝿	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A07A1	螂專	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A089F	須蟻鰈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A08E5	蟶鰈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0913	氈蟹	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A091D	蟻鰈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0985	蟻鰈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A09CD	蟷鰈	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A09FD	袖合袖	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0A45	袗合袗合袗	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	0A0AAD	裨合裨	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	0A0AD9	裴鰈	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	0A0B2D	裼須褄專	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0A0C65	襄須	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E0E63	合視	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E0EDA	ﾐﾀｰ	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E1050	硅瑩	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E1092	耀偈	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E15AD	蹕合蹕合蹕專蹕專蹕	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E15C5	蹕氈蹕氈蹕	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E15F5	蹕鰈蹕鰈蹕	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E1899	膾專膿	jump table of 0881xxxx-0889xxxx addresses
+SYSDIR/EBOOT.ELF	0E1983	潮杵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E19ED	剔彙	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A0E	慥整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A4E	慥整桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A69	桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A7E	慣湮瑯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A85	瑳灯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1A8A	潭畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1AAA	慣湮瑯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1AB8	潭畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1ADF	位啄	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B09	晢異	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B10	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B2F	位啄	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B39	但呎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B59	晢湯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B61	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B7A	匠十	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1B7F	潭畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1BA8	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1BC9	汰獵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1BD0	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1BED	来慢	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1BF6	畤敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1C08	潰敷	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1C0E	慷瑩晟	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1C85	渠瑯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1C8A	畳灰	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1CD2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1CD3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D12	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D13	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D52	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D53	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D92	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1D93	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1DD2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1DD3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E12	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E13	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E52	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E53	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E92	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1E93	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1ED2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1ED3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F12	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F13	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F52	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F53	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F92	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1F93	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1FD2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E1FD3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2012	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2013	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2052	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2053	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2092	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2093	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E20D2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E20D3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2112	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2113	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2152	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2153	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2192	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2193	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E21D2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E21D3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2212	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2213	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2252	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2253	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2292	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2293	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E22D2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E22D3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2312	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2313	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2352	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2353	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2392	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2393	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E23D2	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E23D3	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2412	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2413	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2472	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2473	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2478	匯卅	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E249E	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E249F	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E24A4	匯卅	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E24CA	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E24CB	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E24D0	匯卅	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E250D	楳湧	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E253F	散慓	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E254C	桴敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E254F	慥つ	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2563	慥整桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2586	桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E259B	汰獵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25A9	慴畴	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25B3	砥椨	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25BB	慥整汐	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25D0	桴敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25D3	慥つ	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E25EF	来瑁	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2670	剥慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E268F	来畑	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2697	牴慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E26BB	来畑	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E26C3	牴慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E27A9	畢晦	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E27D3	来畑	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2802	牴慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2845	畢晦	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E284C	湯瑳	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2873	慥整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E28D6	却牴慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2902	却牴慥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2927	来慍	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2930	捶獅	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2977	来畑	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2983	獅楓	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2984	即穩	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E29AC	獅楓	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E29AD	即穩	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E29EA	畢彦	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E29F0	慥整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2A09	畢彦	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2A0F	慥整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2A2D	慥整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2A3D	桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2ACD	渠瑯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2AD2	畳灰	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2AF6	佯数	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2B1B	慴畴彳	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2B3B	圀剏	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2B70	偏久	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2C04	但呎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2CE7	慟瑣	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2CF5	慟瑣	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2D03	慟瑣	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2D64	匠協	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2DB2	ﾀ竿ｺ	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E2DB5	空蓿盤	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E2E86	佃彎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2E87	乏呟	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E2F39	菫合	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E2F59	華專華	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E3031	坏彎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E3053	合蕩	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E305D	蓊合	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E30D5	佃彎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E30D6	乏呟	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E32A0	牧摩	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E32AC	牧摩祟	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E54CC	囮卅	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E54E4	囮卅	binary constants of .rodata
+SYSDIR/EBOOT.ELF	0E5696	ｻ釿ﾑ	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E56BC	釿ﾑ	sample, colour and number tables
+SYSDIR/EBOOT.ELF	0E574F	彎猥	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E6933	昿晦昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E694F	昿晦昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E696B	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E6987	昿晦昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E69A3	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E69BF	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E69DB	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E69F7	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E6A0C	囮卆	math constants and float tables
+SYSDIR/EBOOT.ELF	0E6A2F	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E6B9F	昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E6C0D	耀昿晦	math constants and float tables
+SYSDIR/EBOOT.ELF	0E742A	佃彎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E742B	乏呟	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E74BF	囿楯散	bytes of an English message (0xFE line breaks) read as UTF-16
+SYSDIR/EBOOT.ELF	0E74CB	桔敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E74EA	匯問	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E74EB	体乕	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7534	吠浩	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7551	慄慴	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E75BA	映楡敬	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E75CB	敍潭	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E75D1	匠楴正	bytes of an English message (0xFE line breaks) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7603	敍潭	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7609	匠楴正	bytes of an English message (0xFE line breaks) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7611	楷桴	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E761A	慥瑳	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E761F	猥映敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7637	眠瑩	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7638	楷桴	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7673	一瑯	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7679	潮杵	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E767F	敍潭	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7685	匠楴正	bytes of an English message (0xFE line breaks) read as UTF-16
+SYSDIR/EBOOT.ELF	0E768E	慰散	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E76A5	慥瑳	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E76AA	猥映敲	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E76B6	敬整	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E7766	啄彎	ASCII C string (path or message) read as UTF-16
+SYSDIR/EBOOT.ELF	0E77A3	彎猥	ASCII C string (path or message) read as UTF-16
+TABLE/ALL_TBL.BIN.GZ/003	000097	耀膀	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/003	0001A0	紀絽	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/003	0001A1	絽絽	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/003	0002E0	簀繽	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00004E	乍児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000156	乍児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00025E	乍児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000366	乍児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00046E	乍児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000A9E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000BA6	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000CAE	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000DB6	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000EBE	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	000FC6	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001177	伊住	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001178	住住	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001280	偐偐	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001281	偐偐	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0014EE	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0015F6	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0016FE	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001806	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001818	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0018E2	核武	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0018E3	晨硫	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00190E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0019EA	核武	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0019EB	晨硫	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001A16	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001AF2	核武	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001AF3	晨硫	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001B1E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001B31	歳腱	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001B37	纃躍	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001BFA	核武	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001BFB	晨硫	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001C26	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001C38	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001F3E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	001F50	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002046	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00204B	慓遣	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002058	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002120	靹誘	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00214E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002153	慓遣	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002160	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00222A	誘訃	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002256	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00225B	慓遣	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002268	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002332	誘訃	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00235E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002370	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00243A	誘訃	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002466	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002478	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	00256E	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002580	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002676	位児卒	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	002688	獲畴	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0027C0	住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/009	0027C1	住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住住	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/017	00047D	吃合	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/017	00136D	切刈刈	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/017	001B4B	霄霈霈霈	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/031	0005DB	退攀	numeric record fields (grid and stat bytes)
+TABLE/ALL_TBL.BIN.GZ/032	0002DD	蜀蜀椀	numeric record fields (grid and stat bytes)

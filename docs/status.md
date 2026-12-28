@@ -34,11 +34,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `tools/verify_build.py`, polish list closed). verify_build: every byte of the ISO outside the changed files, their
   directory records and the volume size equals the dump; the build's write log (`build/*.writes`, ~170 MB) passes
   `tools/romdiff.py`; members change only in text slots, script strings and jump targets (same instruction), the pool
-  and condensed font entries, redrawn images and EBOOT hooks; all 6,956 rows with English are read back from every
-  copy; a scan without the extractor finds no Japanese (exceptions listed in the file). `tools/story_review.py` runs
-  the story pass for every chapter without a current verdict.
-- **Left from the phase 7 review (Minor, not fixed):** the description lint counts wrapped rows but not the width of
-  each line (and wraps at 150 px, insertion at 152); 23 non-Japanese source rows have no English and no keep reason.
+  and condensed font entries and redrawn images; the EBOOT is the hook patch word for word outside its text slots;
+  all 6,956 rows with English are read back from every copy; a scan without the extractor (two Japanese characters in
+  a row, both byte phases) finds nothing but the triaged false positives in `tools/jp_known.tsv`.
+  `tools/story_review.py` runs the story pass for every chapter without a current verdict.
+- **If the scan fails after a text edit:** an EBOOT English string moved under a `jp_known.tsv` line (its bytes read
+  as UTF-16 look like kanji). Check the bytes, then move the line.
+- **Left from the phase 7 reviews (Minor, not fixed):** the description lint counts wrapped rows but not the width of
+  each line (and wraps at 150 px, insertion at 152); 23 non-Japanese source rows have no English and no keep reason;
+  `verify_build.py` doesn't check the built XMB title's length field; the pre-commit check runs tests and lint only.
 - **Next (phase 8):** tour the changed scenes with the debug tool, visual QA verdicts through codex, `qa_gate.py`.
   The name-entry grid keeps its kana pages beside the Latin ones (input, not text): look at it in the game.
   `docs/polish.md` ends with 16 waived Minor notes; take them in only if their chapter changes anyway.

@@ -133,6 +133,38 @@ compare:
 SLACK = 14  # 16 + 8 (the space's advance), less 10 px so that ink stays off the pane's border
 
 
+# the two words each hook overwrites, in the dump
+DISPLACED = {0x08896C58: (0x27BDFFB0, 0xAFBF002C), 0x0889723C: (0x54A0000A, 0x8C8B0068),
+             0x0889732C: (0x54A0000A, 0x8C820068), WRAP[0]: (0x84A20008, 0x0043082A)}
+CODE = (0x54, 0x9C8AC)  # file offsets of the code
+
+
+def jump_target(word, at):
+    """Where the jump or branch `word` at address `at` goes, or None for any other instruction."""
+    op, rs, rt = word >> 26, word >> 21 & 31, word >> 16 & 31
+    if op in (2, 3):
+        return (at + 4 & 0xF0000000) | (word & 0x3FFFFFF) << 2
+    if op in (4, 5, 6, 7, 20, 21, 22, 23) or op == 1 and rt in (0, 1, 2, 3, 16, 17, 18, 19) \
+            or op in (17, 18) and rs == 8:
+        return at + 4 + (((word & 0xFFFF) ^ 0x8000) - 0x8000 << 2)
+    return None
+
+
+def check_hook_sites(elf):
+    """Each hook overwrites the two expected instructions, and nothing jumps to the second one."""
+    for entry, words in DISPLACED.items():
+        if struct.unpack_from("<II", elf, entry - BASE) != words:
+            raise ValueError(f"hook {entry:08X}: not the expected instructions")
+    inside = {entry + 4 for entry in DISPLACED}
+    for off in range(*CODE, 4):
+        word, = struct.unpack_from("<I", elf, off)
+        if jump_target(word, off + BASE) in inside:
+            raise ValueError(f"{off + BASE:08X} jumps into the middle of a hook")
+    for (word,) in struct.iter_unpack("<I", elf[CODE[1]:len(elf) & ~3]):  # pointer and jump tables
+        if word in inside:
+            raise ValueError(f"a data word points into the middle of a hook: {word:08X}")
+
+
 def assemble(source, address):
     ks = keystone.Ks(keystone.KS_ARCH_MIPS, keystone.KS_MODE_MIPS32 | keystone.KS_MODE_LITTLE_ENDIAN)
     code, _ = ks.asm(".set noreorder\n.set noat\n" + source, address)
@@ -141,6 +173,7 @@ def assemble(source, address):
 
 def patch_elf(elf):
     """The decrypted EBOOT with the hooks and their code cave."""
+    check_hook_sites(elf)
     out = bytearray(elf)
     code = assemble(EXPAND.format(limit=LIMIT), CAVE)
     hooks = [(entry, ENTRY.replace("EXPAND", hex(CAVE)) + original.replace(";", "\n"))

@@ -11,6 +11,7 @@ import extract
 import iso9660
 import rls
 import romdiff
+import strtokens
 import verify_build
 
 ICON, ROOM = "/PSP_GAME/ICON0.PNG", "/PSP_GAME/USRDIR/ROOM.BIN"
@@ -120,3 +121,43 @@ def test_scan_finds_japanese_without_the_extractor():
     assert verify_build.japanese_in(extract.RECORD + "005", bytes(16) + text)
     assert verify_build.japanese_in(extract.EVENT + "000_boss.rls", bytes(4) + "こんにちは".encode("cp932") + bytes(4))
     assert verify_build.japanese_in("FONT/FONT.BIN.GZ", text) is None
+    # an odd offset, no terminator, ASCII-looking bytes (どく), two kanji, punctuation after the run
+    for word in ("こんにちは", "どく", "賢さ", "吹雪", "逃げ出した…", "アップルパイ☆"):
+        for lead in (bytes(16), bytes(15)):
+            assert verify_build.japanese_in(extract.RECORD + "005", lead + word.encode("utf-16le") + b"A\0"), word
+
+
+def test_scan_hits_every_original_japanese_row():
+    missed = []
+    for paths, data, slots in extract.sources():
+        found = verify_build.japanese_runs(paths[0], data)
+        if found is None:  # PARAM.SFO is checked whole
+            continue
+        starts = [at for at, _ in found]
+        for slot in slots:
+            raw = slot.raw(data)
+            text = raw.decode(slot.encoding, errors="replace")
+            if len(verify_build.JAPANESE.findall(text)) >= 2 \
+                    and not any(slot.offset <= at < slot.offset + len(raw) for at in starts):
+                missed.append((slot.key, text))
+    assert not missed
+
+
+def test_built_eboot_needs_the_hooks():
+    elf = next(data for paths, data, _ in extract.sources() if extract.ELF in paths)
+    patched = strtokens.patch_elf(elf)
+    assert verify_build.text_problem(extract.ELF, elf, patched, [], {}) is None
+    cave = strtokens.CAVE - strtokens.BASE
+    broken = {"no hooks": elf, "unused cave space": bytearray(patched), "a hook's jump": bytearray(patched)}
+    broken["unused cave space"][cave + 0x400] ^= 1
+    broken["a hook's jump"][strtokens.WRAP[0] - strtokens.BASE] ^= 1
+    for name, built in broken.items():
+        assert verify_build.text_problem(extract.ELF, elf, bytes(built), [], {}), name
+    swallowed = bytearray(elf)  # `j` to the second word of the blit hook
+    struct.pack_into("<I", swallowed, 0x100, 0x08000000 | 0x08896C5C >> 2 & 0x3FFFFFF)
+    with pytest.raises(ValueError, match="middle of a hook"):
+        strtokens.patch_elf(bytes(swallowed))
+    moved = bytearray(elf)
+    moved[strtokens.WRAP[0] - strtokens.BASE] ^= 1
+    with pytest.raises(ValueError, match="expected instructions"):
+        strtokens.patch_elf(bytes(moved))

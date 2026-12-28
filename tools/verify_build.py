@@ -13,6 +13,7 @@ import mmap
 import re
 import struct
 import sys
+from functools import cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -226,11 +227,9 @@ def message_problem(old, new, slots, rows):
 
 def text_problem(path, old, new, slots, rows):
     if path == extract.ELF:
-        hooks = [entry for entry, _ in strtokens.HOOKS.values()] + [strtokens.WRAP[0]]
-        ranges = [(s.offset, s.offset + s.size) for s in slots if s.key in rows]
-        ranges += [(a - strtokens.BASE, a - strtokens.BASE + 8) for a in hooks]
-        ranges.append((strtokens.CAVE - strtokens.BASE, strtokens.CAVE_END - strtokens.BASE))
-        at = outside(old, new, ranges)
+        # the patched EBOOT word for word: hooks, their jumps, the cave and its unused rest
+        at = outside(strtokens.patch_elf(old), new, [(s.offset, s.offset + s.size) for s in slots if s.key in rows])
+        return at and f"differs from the hook patch outside its text slots at {at}"
     elif path == extract.SFO:
         keys, _, count = struct.unpack_from("<III", old, 8)
         entry = next(20 + 16 * i for i in range(count)
@@ -328,58 +327,107 @@ def counts_by_table(rows, sources, seen, problems):
     return {name: total for name, (total, _) in out.items()}
 
 
-# Independent of the extractor: NUL-terminated runs of text-like characters holding Japanese.
-RUN16 = re.compile("(?<![\\r\\n -~　-ヿ一-鿿＀-￯])[\\r\\n -~　-ヿ一-鿿＀-￯]+(?=\0)")
-RUN932 = re.compile(rb"(?:[\r\n -~]|[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+(?=\0)")
+# Independent of the extractor: two or more Japanese characters in a row, whatever stands around them (no terminator
+# needed). A middle dot or an event control code inside a run does not end it.
+def jis_japanese():
+    """The kana and kanji of JIS X 0208 (what the game can draw), with the marks that sit inside words."""
+    out = set()
+    for lead in (*range(0x81, 0xA0), *range(0xE0, 0xEB)):
+        for trail in range(0x40, 0xFD):
+            c = bytes((lead, trail)).decode("cp932", errors="ignore")
+            # an invalid pair can decode to the lone trail byte, a half-width kana
+            if len(c) == 1 and c < "｡" and (JAPANESE.match(c) or c in "ー々"):
+                out.add(c)
+    return "".join(sorted(out))
+
+
+def runs_of(chars):
+    return re.compile(f"[{chars}](?:(?:・|%[A-Za-z][0-9]{{0,3}})*[{chars}])+")
+
+
+RUN16 = runs_of(jis_japanese() + "ｦ-ﾟ")
+RUN932 = runs_of(jis_japanese())  # single half-width kana bytes are common in binary data
+STRING932 = re.compile(rb"(?:[\r\n -~\xa1-\xdf]|[\x81-\x9f\xe0-\xea][\x40-\x7e\x80-\xfc])+")
+KANA = re.compile("[ぁ-ゖァ-ヺｦ-ﾟ]")
+# the UTF-16 units of a built string: ASCII, condensed letters, string tokens
+ENGLISH = ((0, 0), (10, 10), (13, 13), (32, 126), (0xA000, 0xA0BF), (strtokens.FIRST, strtokens.LAST))
 MAPS = (0xA0E60, 0xE0E60)  # JIS <-> UTF-16 conversion tables of the EBOOT
 DATA = (0x9C8AC, 0xE7814)  # its read-only and data sections; code before them is not text
-# two-character pairs that are table values, not words (.data of the EBOOT)
-ELF_VALUES = {0x9CE5C, 0xE54CC, 0xE54E4, 0xE6A0C}
+KNOWN = Path(__file__).resolve().with_name("jp_known.tsv")  # false positives: file, offset, run, reason
 GRID = range(16, 21)  # the kana pages of the name-entry grid, message table 42: input, not text
 GRID_PATHS = ("042", "PROG_MESS_SMAIN.TBL")
 
 
-def japanese_in(path, data):
-    """[(offset, text)] in a decompressed text region, without the documented exceptions; None for other files."""
+def units(data, start, end):
+    return [int.from_bytes(data[i:i + 2], "little") for i in range(start, end, 2)]
+
+
+def straddle(data, at, end):
+    """Whether these bytes, read one byte earlier, are English: its halves spell kanji."""
+    return at > 0 and all(any(a <= u <= b for a, b in ENGLISH)
+                          for u in units(data, at - 1, min(end + 1, len(data))))
+
+
+def japanese_runs(path, data):
+    """[(offset, run)] in a decompressed text region, exceptions included; None for other files."""
     wide = narrow_ = False
-    lo, hi, skip = 0, len(data), []
+    lo, hi = 0, len(data)
     if path.startswith((extract.EVENT, extract.COPIES[extract.EVENT])):
         narrow_ = True
-    elif path.startswith((extract.RECORD, extract.COPIES[extract.RECORD])):
+    elif path.startswith((extract.RECORD, extract.COPIES[extract.RECORD], extract.MESSAGE,
+                          extract.COPIES[extract.MESSAGE], "TABLE_SUB_JP/PROG_MESS_")):
         wide = True
-    elif path.startswith((extract.MESSAGE, extract.COPIES[extract.MESSAGE], "TABLE_SUB_JP/PROG_MESS_")):
-        wide = True
-        if path.endswith(GRID_PATHS):
-            bounds = dtbl.message_offsets(data)
-            skip = [(bounds[GRID[0]], bounds[GRID[-1] + 1])]
     elif path == extract.ELF:
         wide = narrow_ = True
-        (lo, hi), skip = DATA, [MAPS, *((at, at + 1) for at in ELF_VALUES)]
-    elif path == extract.SFO:
-        text = data.decode("utf-8", errors="replace")
-        return [(0, text)] if JAPANESE.search(text) else []
+        lo, hi = DATA
     else:
         return None
     found = []
     if wide:
-        text = data[:hi].decode("utf-16le", errors="replace")
-        for m in RUN16.finditer(text, lo // 2):
-            at = 2 * m.start()
-            # ASCII bytes read in pairs look like kanji, and a real string is all in the game's JIS set
-            if len(JAPANESE.findall(m[0])) < 2 or all(b == 0 or b in b"\r\n" or 32 <= b < 127
-                                                      for b in data[at:2 * m.end()]):
-                continue
-            try:
-                m[0].encode("cp932")
-            except UnicodeEncodeError:
-                continue
-            found.append((at, m[0]))
+        for phase in (lo, lo + 1):  # text may sit at an odd offset
+            text = "".join(map(chr, units(data, phase, hi - 1)))
+            for m in RUN16.finditer(text):
+                at, end = phase + 2 * m.start(), phase + 2 * m.end()
+                if KANA.search(m[0]) or not straddle(data, at, end):
+                    found.append((at, m[0]))
     if narrow_:
-        for m in RUN932.finditer(data, lo, hi):
-            text = m[0].decode("cp932", errors="replace")
-            if len(JAPANESE.findall(text)) >= 2 and "�" not in text:
-                found.append((m.start(), text))
-    return [(at, text) for at, text in found if not any(a <= at < b for a, b in skip)]
+        for string in STRING932.finditer(data, lo, hi):
+            text = string[0].decode("cp932", errors="replace")
+            for m in RUN932.finditer(text):
+                found.append((string.start() + len(text[:m.start()].encode("cp932", errors="replace")), m[0]))
+    return sorted(found)
+
+
+@cache
+def known():
+    """{(path, offset, run)} of the triaged false positives."""
+    lines = KNOWN.read_text(encoding="utf-8").splitlines()
+    rows = [line.split("\t") for line in lines if line and not line.startswith("#")]
+    if any(len(row) != 4 or not row[3] for row in rows):
+        raise ValueError(f"{KNOWN.name}: a line without file, offset, run and reason")
+    return {(path, int(at, 16), run) for path, at, run, _ in rows}
+
+
+def japanese_in(path, data):
+    """[(offset, text)] without the documented exceptions; None for files that hold no text."""
+    if path == extract.SFO:
+        text = data.decode("utf-8", errors="replace")
+        return [(0, text)] if JAPANESE.search(text) else []
+    found = japanese_runs(path, data)
+    if found is None:
+        return None
+    skip = []
+    primary = path
+    for prefix, other in extract.COPIES.items():
+        if path.startswith(other):
+            primary = prefix + path[len(other):]
+    if path == extract.ELF:
+        skip = [MAPS]
+    elif path.endswith(GRID_PATHS) and not path.startswith((extract.RECORD, extract.COPIES[extract.RECORD])):
+        bounds = dtbl.message_offsets(data)
+        skip = [(bounds[GRID[0]], bounds[GRID[-1] + 1])]
+    return [(at, text) for at, text in found
+            if not any(a <= at < b for a, b in skip) and (primary, at, text) not in known()]
 
 
 def files(built, changed, problems):
@@ -419,7 +467,7 @@ def files(built, changed, problems):
         if found is not None:
             counts["scanned"] += 1
             problems += [f"{path} {at:#x}: Japanese in the text region: {text[:40]!r}" for at, text in found[:5]]
-        if was == now:
+        if was == now and path != extract.ELF:  # an unpatched EBOOT must fail
             if drawn != was:
                 problems.append(f"{path}: an image was not redrawn")
             continue
