@@ -2,7 +2,7 @@
 
 English fan translation of *Sekai wa Atashi de Mawatteru: Hikari to Yami no Princess* (世界はあたしでまわってる 光と闇のプリンセス) for PSP.
 
-This repository contains the translation and build tools. The v1.0 package is local and unpublished. You can also [build from source](#build-from-source).
+This repository contains the translation and build tools. Download the patch from [Releases](https://github.com/mtlgames/sekai-ha-atashi-de-mawatteru-en/releases/latest), or [build from source](#build-from-source).
 
 ## Apply the v1.0 patch
 

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release 1.0 verified locally, unpublished. `python -X utf8 tools/build.py` writes the English ISO, with a
+- **Phase:** 9. Release 1.0 published on GitHub on 2026-12-29 (D20). `python -X utf8 tools/build.py` writes the English ISO, with a
   signed EBOOT, all graphics and the ending movie.
 - **Done:** phase 0 (setup), phase 1 (recon: `docs/re/`, check `python -X utf8 tools/recon_check.py`). Script format
   fully parsed and rebuildable (`tools/rls.py`, 3726 strings); tables (`tools/dtbl.py`); font (`tools/fontbin.py`,
@@ -67,7 +67,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     parts passed, with zero stale scenes. 6,889 of 6,956 English rows were logged, 67 exceptions in `docs/text_unshown.tsv`.
   - Chapter playtests on the byte-identical `build/rc2.iso` are in `docs/bugs.md`. One minor page break retained
     (D19). The four page screenshots are from the final smoke and tour.
-- **Next:** no release tasks remain. Keep the package local under D6. Reruns need the QA records in `work/`.
+- **Next:** player reports (`gh issue list --label bug`). Reruns need the QA records in `work/`, which `clean.py` keeps.
+  After a clean, `build/` and downloaded emulators are gone: run `fetch_emu.py` (AGENTS.md, Fresh clone), then the build.
 - **Open risks:** never seen on a screen: the two save dialogs for a full or missing Memory Stick, the title in a real
   XMB, the name entry screen (the game never opens it). The Vixen's sign (483_35D78) is not legible in the game.
   Staff name readings are unverified (D15), most doubtful: 二十翔 Sho Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季
