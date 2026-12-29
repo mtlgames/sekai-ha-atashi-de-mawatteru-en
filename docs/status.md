@@ -68,7 +68,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Chapter playtests on the byte-identical `build/rc2.iso` are in `docs/bugs.md`. One minor page break retained
     (D19). The four page screenshots are from the final smoke and tour.
 - **Next:** player reports (`gh issue list --label bug`). Reruns need the QA records in `work/`, which `clean.py` keeps.
-  After a clean, `build/` and downloaded emulators are gone: run `fetch_emu.py` (AGENTS.md, Fresh clone), then the build.
+  Cleaned on 2026-12-29: `build/`, `work/unpacked/`, the tour frames, `tools/ppsspp/` and `tools/xdelta3/` are gone.
+  Before new work run `fetch_emu.py` for `ppsspp` and `xdelta3` (AGENTS.md, Fresh clone),
+  `python -X utf8 tools/arc.py x work/unpacked`, then the build (the ending movie is encoded again).
 - **Open risks:** never seen on a screen: the two save dialogs for a full or missing Memory Stick, the title in a real
   XMB, the name entry screen (the game never opens it). The Vixen's sign (483_35D78) is not legible in the game.
   Staff name readings are unverified (D15), most doubtful: 二十翔 Sho Hatachi, 平松功光 Isamitsu Hiramatsu, 川上夏季

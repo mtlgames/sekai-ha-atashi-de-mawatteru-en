@@ -1,8 +1,9 @@
 # Release playtests and bugs
 
 Candidate v1.0, SHA-1 `fe7625c1a9d06311355fdb55607d0df84027bb43`. The playtest copy
-`build/rc2.iso` and the regular build were compared byte for byte. Each session is under
-`work/playtest/final-<land>/`, including the route, states, screenshots and report.
+`build/rc2.iso` and the regular build were compared byte for byte. Each session's route and report are in
+`work/qa/playtest/final-<land>/` (not in git). Its states and screenshots, and the pictures named below, were deleted
+in the clean after the release: replay the route in `log.tsv` to get them back.
 
 | Chapter | Session | Coverage |
 |---|---|---|
